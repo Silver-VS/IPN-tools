@@ -852,7 +852,7 @@
     const formato=p.formato && (p.formato.url||d.documentos[p.formato.doc]?.url);
     return h('article', {'class':'guia-solucion'}, [h('small', {'class':'guia-rotulo',texto:tx(rotulo)}), h('h3', {texto:p.pregunta}),
       aplicaPregunta(p,s,d.orientacion) && aplicaDetalle(p,s,d) ? h('p', {'class':'guia-aplica',texto:aplicaDetalle(p,s,d)}) : null,
-      h('p',{'class':'guia-respuesta'},enLinea(p.respuesta,d)),
+      ...String(p.respuesta||'').split(/\n{2,}/).map(par=>h('p',{'class':'guia-respuesta'},enLinea(par,d))),
       (p.pasos||[]).length?h('section',{},[h('h4',{texto:t('sate.guia.que_hacer')}),h('ol',{'class':'guia-pasos'},p.pasos.map(paso=>h('li',{},[h('span',{},enLinea(paso,d))])))]):null,
       formato?enlaceExterno('guia-formato',formato,p.formato.texto||t('sate.guia.formato_titulo')):null,
       acciones,
@@ -1066,7 +1066,7 @@
     const tramite = p.ventanilla && cfg().tramites && cfg().tramites.includes(p.ventanilla) ? p.ventanilla : null;
     const fuentes = (p.fuentes || []).map(f => fuente(d, f, t)).filter(Boolean);
     const partes = [
-      h('p', { 'class': 'guia-respuesta' }, enLinea(p.respuesta, d)),
+      ...String(p.respuesta || '').split(/\n{2,}/).map(par => h('p', { 'class': 'guia-respuesta' }, enLinea(par, d))),
       (p.pasos || []).length ? h('section', { 'class': 'guia-bloque' }, [h('h4', { texto: t('sate.guia.que_hacer') }), h('ol', { 'class': 'guia-pasos' }, p.pasos.map(x => h('li', {}, [h('span', {}, enLinea(x, d))])))]) : null,
       acudir.length ? h('section', { 'class': 'guia-bloque' }, [h('h4', { texto: t('sate.guia.a_quien') }), h('ul', { 'class': 'guia-acudir' }, acudir.map(a => h('li', {}, [h('a', { href: rutaGuia('acudir', a.id), texto: a.nombre })])))]) : null,
       formato && formato.url || tramite ? h('section', { 'class': 'guia-bloque guia-acciones' }, [
