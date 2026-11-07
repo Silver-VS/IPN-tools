@@ -30,7 +30,9 @@ def nombre_visible(valor):
 def bloque(valor):
     if not isinstance(valor, dict) or valor.get('verificado') is False or not valor.get('texto'):
         return None
-    return {'t': texto(valor['texto']), 'p': valor.get('pagina')}
+    return {'t': texto(valor['texto']), 'literal': valor['texto'],
+            'texto_limpio': valor.get('texto_limpio') or texto(valor['texto']),
+            'p': valor.get('pagina')}
 
 
 def areas_mo(datos):
@@ -41,14 +43,17 @@ def areas_mo(datos):
         objetivo = bloque(area.get('objetivo'))
         funciones = [b for f in area.get('funciones', []) if (b := bloque(f))]
         resultado.append({'id': area.get('id') or area.get('clave'), 'nombre': texto(area['nombre']),
+                          'nombre_literal': area['nombre'],
                           'nivel': area.get('nivel'), 'depende_de': area.get('depende_de'),
+                          **({'tipo': area['tipo']} if area.get('tipo') else {}),
                           'pagina': area.get('pagina') or area.get('pagina_estructura'),
                           'objetivo': objetivo, 'funciones': funciones})
     return resultado
 
 
 def procedimientos_mp(datos):
-    return [{'clave': p.get('codigo'), 'nombre': texto(p['nombre']),
+    return [{'clave': p.get('codigo'), 'nombre': texto(p['nombre']), 'nombre_literal': p['nombre'],
+             'texto_limpio': p.get('nombre_limpio') or texto(p['nombre']),
              'objetivo': bloque(p.get('objetivo')), 'pagina': p.get('pagina'),
              'area': p.get('area') or p.get('area_responsable')}
             for p in datos.get('procedimientos', [])
@@ -86,9 +91,12 @@ def importar(origen=ORIGEN):
             if a['depende_de'] not in ids:
                 a['depende_de'] = None
         procedimientos = procedimientos_mp(mp)
-        escribir(DESTINO / (siglas + '.json'), {'areas': areas, 'procedimientos': procedimientos})
+        confianza = mo.get('confianza') or mp.get('confianza') or 'media'
+        escribir(DESTINO / (siglas + '.json'), {'confianza': confianza,
+                                                'areas': areas, 'procedimientos': procedimientos})
         info['archivo'] = siglas + '.json'
         info['fecha'] = texto(mo.get('fecha', {}).get('texto')) if isinstance(mo.get('fecha'), dict) else None
+        info['confianza'] = confianza
         info['conteos'] = {'areas': len(areas), 'funciones': sum(len(a['funciones']) for a in areas),
                            'procedimientos': len(procedimientos)}
         indice['unidades'].append(info)
@@ -123,9 +131,12 @@ def importar(origen=ORIGEN):
             'oficial': True,
             'fuente': {'documento': 'Manual de Organización' if info is not general else 'Manual de Organización General del IPN',
                        'url': info['pdf'].get('MO'), 'localizador': 'página física en cada objetivo, función o procedimiento'},
-            'campos': ['/areas/*/nombre', '/areas/*/objetivo/t', '/areas/*/funciones/*/t',
-                       '/procedimientos/*/nombre', '/procedimientos/*/objetivo/t',
-                       '/grupos/*/objetivo/t', '/grupos/*/funciones/*/t']}
+            'campos': ['/areas/*/nombre', '/areas/*/nombre_literal', '/areas/*/objetivo/t',
+                       '/areas/*/objetivo/literal', '/areas/*/funciones/*/t', '/areas/*/funciones/*/literal',
+                       '/procedimientos/*/nombre', '/procedimientos/*/nombre_literal',
+                       '/procedimientos/*/objetivo/t', '/procedimientos/*/objetivo/literal',
+                       '/grupos/*/objetivo/t', '/grupos/*/objetivo/literal',
+                       '/grupos/*/funciones/*/t', '/grupos/*/funciones/*/literal']}
     contenido_registro = json.dumps(registro, ensure_ascii=False, indent=2) + '\n'
     if inventario_oficial.read_text(encoding='utf-8') != contenido_registro:
         inventario_oficial.write_text(contenido_registro, encoding='utf-8')

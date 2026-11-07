@@ -760,12 +760,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/CANCUN.json": {
@@ -777,12 +784,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/CBG.json": {
@@ -794,12 +808,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/CDA.json": {
@@ -811,12 +832,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/CECYT1.json": {
@@ -828,12 +856,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/CECYT10.json": {
@@ -845,12 +880,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/CECYT11.json": {
@@ -862,12 +904,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/CECYT12.json": {
@@ -879,12 +928,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/CECYT14.json": {
@@ -896,12 +952,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/CECYT15.json": {
@@ -913,12 +976,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/CECYT16.json": {
@@ -930,12 +1000,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/CECYT17.json": {
@@ -947,12 +1024,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/CECYT18.json": {
@@ -964,12 +1048,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/CECYT19.json": {
@@ -981,12 +1072,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/CECYT2.json": {
@@ -998,12 +1096,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/CECYT3.json": {
@@ -1015,12 +1120,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/CECYT4.json": {
@@ -1032,12 +1144,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/CECYT5.json": {
@@ -1049,12 +1168,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/CECYT6.json": {
@@ -1066,12 +1192,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/CECYT7.json": {
@@ -1083,12 +1216,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/CECYT8.json": {
@@ -1100,12 +1240,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/CECYT9.json": {
@@ -1117,12 +1264,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/CENAC.json": {
@@ -1134,12 +1288,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/CEPROBI.json": {
@@ -1151,12 +1312,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/CET1.json": {
@@ -1168,12 +1336,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/CGPeII.json": {
@@ -1185,12 +1360,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/CIBA.json": {
@@ -1202,12 +1384,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/CIC.json": {
@@ -1219,12 +1408,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/CICATA-ALT.json": {
@@ -1236,12 +1432,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/CICATA-LEG.json": {
@@ -1253,12 +1456,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/CICATA-MOR.json": {
@@ -1270,12 +1480,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/CICIMAR.json": {
@@ -1287,12 +1504,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/CICS-MILPA.json": {
@@ -1304,12 +1528,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/CICS-STO.json": {
@@ -1321,12 +1552,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/CIDETEC.json": {
@@ -1338,12 +1576,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/CIECAS.json": {
@@ -1355,12 +1600,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/CII.json": {
@@ -1372,12 +1624,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/CIIDIR-DGO.json": {
@@ -1389,12 +1648,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/CIIDIR-MICH.json": {
@@ -1406,12 +1672,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/CIIDIR-OAX.json": {
@@ -1423,12 +1696,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/CIIDIR-SIN.json": {
@@ -1440,12 +1720,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/CIIEMAD.json": {
@@ -1457,12 +1744,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/CIITA-CHI.json": {
@@ -1474,12 +1768,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/CIITA-VER.json": {
@@ -1491,12 +1792,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/CIITEC.json": {
@@ -1508,12 +1816,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/CITEDI.json": {
@@ -1525,12 +1840,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/CMPL.json": {
@@ -1542,12 +1864,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/CNYMC.json": {
@@ -1559,12 +1888,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/COCENDI.json": {
@@ -1576,12 +1912,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/CPPS.json": {
@@ -1593,12 +1936,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/CULIACAN.json": {
@@ -1610,12 +1960,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/DAD.json": {
@@ -1627,12 +1984,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/DAE.json": {
@@ -1644,12 +2008,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/DAES.json": {
@@ -1661,12 +2032,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/DAJ.json": {
@@ -1678,12 +2056,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/DCH.json": {
@@ -1695,12 +2080,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/DCyC.json": {
@@ -1712,12 +2104,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/DDByP.json": {
@@ -1729,12 +2128,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/DDC.json": {
@@ -1746,12 +2152,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/DDICYT.json": {
@@ -1763,12 +2176,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/DDP.json": {
@@ -1780,12 +2200,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/DECANATO.json": {
@@ -1797,12 +2224,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/DEMS.json": {
@@ -1814,12 +2248,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/DES.json": {
@@ -1831,12 +2272,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/DESS.json": {
@@ -1848,12 +2296,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/DEVIR.json": {
@@ -1865,12 +2320,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/DFIE.json": {
@@ -1882,12 +2344,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/DFLEX.json": {
@@ -1899,12 +2368,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/DG.json": {
@@ -1916,12 +2392,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/DIET.json": {
@@ -1933,12 +2416,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/DII.json": {
@@ -1950,12 +2440,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/DINV.json": {
@@ -1967,12 +2464,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/DPOSG.json": {
@@ -1984,12 +2488,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/DPyO.json": {
@@ -2001,12 +2512,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/DPyP.json": {
@@ -2018,12 +2536,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/DRF.json": {
@@ -2035,12 +2560,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/DRI.json": {
@@ -2052,12 +2584,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/DRMyS.json": {
@@ -2069,12 +2608,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/DSETT.json": {
@@ -2086,12 +2632,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/DSG.json": {
@@ -2103,12 +2656,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/DSI.json": {
@@ -2120,12 +2680,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/DURANGO.json": {
@@ -2137,12 +2704,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/DVyDR.json": {
@@ -2154,12 +2728,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/ENByA.json": {
@@ -2171,12 +2752,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/ENCB.json": {
@@ -2188,12 +2776,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/ENMH.json": {
@@ -2205,12 +2800,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/ER-XHIPN.json": {
@@ -2222,12 +2824,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/ESCA-STO.json": {
@@ -2239,12 +2848,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/ESCA-TEP.json": {
@@ -2256,12 +2872,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/ESCOM.json": {
@@ -2273,12 +2896,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/ESE.json": {
@@ -2290,12 +2920,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/ESEO.json": {
@@ -2307,12 +2944,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/ESFM.json": {
@@ -2324,12 +2968,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/ESIA-TEC.json": {
@@ -2341,12 +2992,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/ESIA-TIC.json": {
@@ -2358,12 +3016,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/ESIME-AZC.json": {
@@ -2375,12 +3040,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/ESIME-CULH.json": {
@@ -2392,12 +3064,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/ESIME-TIC.json": {
@@ -2409,12 +3088,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/ESIME-ZAC.json": {
@@ -2426,12 +3112,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/ESIQIE.json": {
@@ -2443,12 +3136,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/ESIT.json": {
@@ -2460,12 +3160,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/ESM.json": {
@@ -2477,12 +3184,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/EST.json": {
@@ -2494,12 +3208,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/MAZATLAN.json": {
@@ -2511,12 +3232,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/MOCHIS.json": {
@@ -2528,12 +3256,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/MORELIA.json": {
@@ -2545,12 +3280,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/OAG.json": {
@@ -2562,12 +3304,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/OAXACA.json": {
@@ -2579,12 +3328,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/SA.json": {
@@ -2596,12 +3352,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/SADMIN.json": {
@@ -2613,12 +3376,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/SECGRAL.json": {
@@ -2630,12 +3400,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/SIeIS.json": {
@@ -2647,12 +3424,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/SIyP.json": {
@@ -2664,12 +3448,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/SONORA.json": {
@@ -2681,12 +3472,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/SSE.json": {
@@ -2698,12 +3496,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/TAMPICO.json": {
@@ -2715,12 +3520,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/TECNOPOLI.json": {
@@ -2732,12 +3544,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/TIJUANA.json": {
@@ -2749,12 +3568,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/TLAXCALA.json": {
@@ -2766,12 +3592,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/UPGPG.json": {
@@ -2783,12 +3616,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/UPIBI.json": {
@@ -2800,12 +3640,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/UPIEM.json": {
@@ -2817,12 +3664,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/UPIIC.json": {
@@ -2834,12 +3688,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/UPIIG.json": {
@@ -2851,12 +3712,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/UPIIH.json": {
@@ -2868,12 +3736,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/UPIIP.json": {
@@ -2885,12 +3760,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/UPIIT.json": {
@@ -2902,12 +3784,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/UPIITA.json": {
@@ -2919,12 +3808,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/UPIIZ.json": {
@@ -2936,12 +3832,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     },
     "data/manuales/IPN-general.json": {
@@ -2953,12 +3856,19 @@
       },
       "campos": [
         "/areas/*/nombre",
+        "/areas/*/nombre_literal",
         "/areas/*/objetivo/t",
+        "/areas/*/objetivo/literal",
         "/areas/*/funciones/*/t",
+        "/areas/*/funciones/*/literal",
         "/procedimientos/*/nombre",
+        "/procedimientos/*/nombre_literal",
         "/procedimientos/*/objetivo/t",
+        "/procedimientos/*/objetivo/literal",
         "/grupos/*/objetivo/t",
-        "/grupos/*/funciones/*/t"
+        "/grupos/*/objetivo/literal",
+        "/grupos/*/funciones/*/t",
+        "/grupos/*/funciones/*/literal"
       ]
     }
   }

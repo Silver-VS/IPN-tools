@@ -2050,11 +2050,12 @@
     ]);
     selector.value = predeterminado;
     const resumen = h('p', {role:'status', 'aria-live':'polite', 'class':'guia-resumen'});
+    const avisoConfianza = h('p', {'class':'guia-manual-confianza'});
     const cuerpo = h('div', {'class':'guia-directorio'});
     const barra = h('div', {'class':'guia-manual-barra'}, [h('label', {}, [h('span', {texto:tx('elegir_unidad')}), selector])]);
     let actual = null, seleccionado = null, consulta = '', secuencia = 0;
     const buscar = SateUI.buscador({etiqueta:tx('necesidad'), marcador:tx('necesidad'), id:'guia-necesidad', alCambiar:q => { consulta=q; pintar(); }});
-    raizGuia.append(cab.nodo, h('div', {'class':'guia-apartado'}, [barra, buscar.raiz, resumen, cuerpo]));
+    raizGuia.append(cab.nodo, h('div', {'class':'guia-apartado'}, [barra, buscar.raiz, avisoConfianza, resumen, cuerpo]));
 
     function ficha(area) {
       const mapa = new Map(actual.areas.map(a => [a.id,a]));
@@ -2073,14 +2074,15 @@
       const dependiente = padre ? h('button', {type:'button', 'class':'guia-elegir', texto:padre.nombre}) : null;
       if (padre) dependiente.addEventListener('click', () => elegir(padre));
       const procedimientos = actual.procedimientos.filter(p => p.area && norm(p.area) === norm(area.nombre));
+      if (actual.confianza === 'baja') return h('article', {'class':'guia-ficha'}, [h('h3', {'data-oficial':doc, texto:area.nombre}), padre ? campo(tx('depende'), [dependiente]) : null]);
       return h('article', {'class':'guia-ficha'}, [
         h('h3', {'data-oficial':doc, texto:area.nombre}),
         h('dl', {}, [
           padre ? campo(tx('depende'), [dependiente]) : null,
           curada?.para || curada?.orientacion ? campo(tx('orientacion'), [h('p', {}, enLinea(curada.orientacion?.texto || curada.para, d))]) : null,
-          objetivo ? campo(tx('objetivo'), [h('p', {'data-oficial':doc, texto:objetivo.t}), cita('MO', objetivo.p)]) : null,
-          funciones.length ? campo(tx('funciones'), [cita('MO', funciones[0].p, tx('cita_bloque_mo').replace('{paginas}', rangoPaginas(funciones))), h('ul', {'class':'guia-funciones'}, funciones.map(f => h('li', {}, [h('p', {'data-oficial':doc, texto:f.t}), cita('MO',f.p, tx('pagina').replace('{pagina}',f.p))])))]) : null,
-          procedimientos.length ? campo(tx('procedimientos'), [cita('MP', procedimientos[0].pagina, tx('cita_bloque_mp').replace('{paginas}', rangoPaginas(procedimientos.map(p => ({p:p.pagina}))))), h('ul', {'class':'guia-procedimientos'}, procedimientos.map(p => h('li', {}, [h('strong', {'data-oficial':'mp', texto:p.nombre}), p.objetivo ? h('p', {'data-oficial':'mp', texto:p.objetivo.t}) : null, cita('MP',p.pagina, tx('pagina').replace('{pagina}',p.pagina))])))]) : null,
+          objetivo ? campo(tx('objetivo'), [h('p', {'data-oficial':doc, texto:objetivo.texto_limpio || objetivo.t}), cita('MO', objetivo.p)]) : null,
+          funciones.length ? campo(tx('funciones'), [cita('MO', funciones[0].p, tx('cita_bloque_mo').replace('{paginas}', rangoPaginas(funciones))), h('ul', {'class':'guia-funciones'}, funciones.map(f => h('li', {}, [h('p', {'data-oficial':doc, texto:f.texto_limpio || f.t}), cita('MO',f.p, tx('pagina').replace('{pagina}',f.p))])))]) : null,
+          procedimientos.length ? campo(tx('procedimientos'), [cita('MP', procedimientos[0].pagina, tx('cita_bloque_mp').replace('{paginas}', rangoPaginas(procedimientos.map(p => ({p:p.pagina}))))), h('ul', {'class':'guia-procedimientos'}, procedimientos.map(p => h('li', {}, [h('strong', {'data-oficial':'mp', texto:p.nombre}), p.objetivo ? h('p', {'data-oficial':'mp', texto:p.objetivo.texto_limpio || p.objetivo.t}) : null, cita('MP',p.pagina, tx('pagina').replace('{pagina}',p.pagina))])))]) : null,
           preguntas.length ? campo(tx('preguntas'), [h('ul', {}, preguntas.map(p => h('li', {}, [h('a', {href:rutaGuia(p.apartado,p.id), texto:p.pregunta})])))]) : null
         ])
       ]);
@@ -2097,15 +2099,18 @@
       if (!actual) return;
       const mapa = new Map(actual.areas.map(a => [a.id,a]));
       const palabras = terminos(consulta);
-      const coincide = a => palabras.every(w => norm([a.nombre, ...a.funciones.map(f => f.t), ...(actual.grupos?.[a.grupo]?.funciones || []).map(f => f.t)].join(' ')).includes(w));
-      const encontrados = palabras.length ? actual.areas.filter(coincide) : actual.areas;
+      const organos = actual.areas.filter(a => a.tipo === 'organo_colegiado');
+      const areasEstructura = actual.areas.filter(a => a.tipo !== 'organo_colegiado');
+      const coincide = a => palabras.every(w => norm(actual.confianza === 'baja' ? a.nombre : [a.nombre, ...a.funciones.map(f => f.texto_limpio || f.t), ...(actual.grupos?.[a.grupo]?.funciones || []).map(f => f.texto_limpio || f.t)].join(' ')).includes(w));
+      const encontrados = palabras.length ? areasEstructura.filter(coincide) : areasEstructura;
+      const cantidad = encontrados.length + organos.filter(coincide).length;
       const visibles = new Set(encontrados.map(a => a.id));
       if (palabras.length) for (const a of encontrados) {
         let padre = a.depende_de;
         while (padre && !visibles.has(padre)) { visibles.add(padre); padre = mapa.get(padre)?.depende_de; }
       }
       const hijos = new Map();
-      for (const a of actual.areas) {
+      for (const a of areasEstructura) {
         if (!visibles.has(a.id)) continue;
         const padre = mapa.has(a.depende_de) ? a.depende_de : null;
         if (!hijos.has(padre)) hijos.set(padre, []);
@@ -2122,10 +2127,15 @@
         return h('li', {}, [h('details', {open:palabras.length > 0 || (mog ? profundidad < 2 : profundidad === 0)}, [
           h('summary', {}, [boton]), h('ul', {}, descendientes.map(rama))])]);
       }
-      const lista = h('div', {'class':'guia-arbol'}, [h('ul', {}, (hijos.get(null) || []).map(rama))]);
+      const botonesOrganos = organos.filter(coincide).map(a => {
+        const boton = h('button', {type:'button', 'class':'guia-elegir', texto:a.nombre, 'data-oficial':'mog', 'aria-current':seleccionado === a.id ? 'true' : null});
+        boton.addEventListener('click', () => elegir(a));
+        return h('li', {}, [boton]);
+      });
+      const lista = h('div', {'class':'guia-arbol'}, [h('ul', {}, (hijos.get(null) || []).map(rama)), organos.length ? h('section', {}, [h('h3', {texto:tx('organos_colegiados')}), h('ul', {}, botonesOrganos)]) : null]);
       const area = mapa.get(seleccionado);
       cuerpo.replaceChildren(lista, h('aside', {'class':'guia-ficha-panel'}, area ? [ficha(area)] : []));
-      resumen.textContent = t(encontrados.length ? 'sate.guia.detalle_instancias' : 'sate.guia.sin_resultados_preguntas', {n:encontrados.length});
+      resumen.textContent = t(cantidad ? 'sate.guia.detalle_instancias' : 'sate.guia.sin_resultados_preguntas', {n:cantidad});
     }
     async function cambiar() {
       const mi = ++secuencia;
@@ -2134,7 +2144,10 @@
       try {
         const datosManual = await leer(info.archivo);
         if (mi !== secuencia) return;
+        datosManual.confianza = info.confianza;
         actual = datosManual;
+        const aviso = ['baja','media'].includes(info.confianza) ? [h('span', {texto:tx('confianza_revision')}), info.pdf.MO || info.pdf.MP ? h('a', {href:info.pdf.MO || info.pdf.MP, target:'_blank', rel:'noopener noreferrer', texto:tx('fuente_manual')}) : null].filter(Boolean) : [];
+        avisoConfianza.replaceChildren(...aviso);
         seleccionado = selector.value === predeterminado ? datosManual.areas.find(a => norm(a.nombre) === norm(d.acudir.find(x => x.id === abrirId)?.nombre))?.id : null;
         seleccionado ||= datosManual.areas.find(a => !a.depende_de)?.id;
         pintar();

@@ -124,6 +124,8 @@
 .guia-manual-barra label{display:grid;gap:var(--ipn-esp-2);min-width:0;flex:1 1 22rem;color:var(--ipn-tenue);font-size:var(--ipn-tamano-s)}
 .guia-manual-selector{box-sizing:border-box;width:100%;min-height:var(--ipn-control-alto);padding:var(--ipn-esp-2) var(--ipn-esp-3);border:1px solid var(--ipn-borde-control);border-radius:var(--ipn-radio-control);background:var(--ipn-superficie);color:var(--ipn-texto);font:inherit}
 .guia-manual-selector:focus-visible{outline:2px solid var(--ipn-acento);outline-offset:2px}
+.guia-manual-confianza{display:flex;flex-wrap:wrap;gap:var(--ipn-esp-2);margin:0;color:var(--ipn-tenue);font-size:var(--ipn-tamano-xs)}
+.guia-manual-confianza a{color:inherit}
 .guia-arbol>ul{margin-left:0;padding-left:0;border:0}
 .guia-funciones,.guia-procedimientos{display:grid;gap:var(--ipn-esp-3);padding-left:var(--ipn-esp-5)}
 .guia-funciones li p,.guia-procedimientos li p{margin:0}

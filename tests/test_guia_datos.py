@@ -215,9 +215,13 @@ class TestPreguntas(unittest.TestCase):
             for vetada in ('¡ups!', 'algo salió mal'):
                 self.assertNotIn(vetada, crudo.lower())
 
-    def test_baja_temporal_texto_del_dueno(self):
+    def test_baja_temporal_separa_norma_y_practica_institucional(self):
         p = next(x for x in COMUN['preguntas'] if x['id'] == 'baja-temporal')
-        self.assertIn('hasta dos periodos semestrales completos en toda tu trayectoria; no tienen que ser seguidos', p['respuesta'])
+        self.assertIn('art. 55', p['respuesta'])
+        self.assertIn('art. 49', p['respuesta'])
+        self.assertIn('En la práctica del Instituto', p['respuesta'])
+        self.assertIn('El reglamento no establece ese cómputo', p['respuesta'])
+        self.assertNotIn('hasta dos periodos semestrales completos en toda tu trayectoria; no tienen que ser seguidos', p['respuesta'])
 
 
 if __name__ == '__main__':

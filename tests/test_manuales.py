@@ -37,13 +37,18 @@ class ManualesTest(unittest.TestCase):
         for entrada in [*indice['unidades'], indice['general']]:
             with self.subTest(siglas=entrada['siglas']):
                 datos = json.loads((CARPETA / entrada['archivo']).read_text(encoding='utf-8'))
+                if entrada is not indice['general']:
+                    self.assertIn(datos.get('confianza'), {'baja', 'media', 'alta'})
                 ids = {a['id'] for a in datos['areas']}
                 self.assertEqual(len(ids), len(datos['areas']))
                 for area in datos['areas']:
                     self.assertTrue(area['nombre'])
+                    self.assertTrue(area['nombre_literal'])
                     self.assertTrue(area['depende_de'] is None or area['depende_de'] in ids)
                     for funcion in area['funciones']:
                         self.assertTrue(funcion['t'])
+                        self.assertTrue(funcion['literal'])
+                        self.assertTrue(funcion['texto_limpio'])
                         self.assertIsInstance(funcion['p'], int)
                 for grupo in datos.get('grupos', {}).values():
                     for funcion in grupo['funciones']:
@@ -65,6 +70,8 @@ class ManualesTest(unittest.TestCase):
                 self.assertIn(area['grupo'], mog['grupos'])
             if area.get('en_estructura') is False:
                 self.assertIsNone(area['depende_de'])
+        organos = [a for a in mog['areas'] if a.get('tipo') == 'organo_colegiado']
+        self.assertEqual(len(organos), 3)
 
 
 if __name__ == '__main__':
