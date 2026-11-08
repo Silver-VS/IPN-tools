@@ -273,7 +273,7 @@
   },
   "carga_minima": {
    "termino": "carga mínima",
-   "definicion": "El número mínimo de créditos que debes inscribir en cada periodo para no atrasarte tanto que ya no alcances a terminar. Se calcula dividiendo los créditos totales del plan entre los periodos de su duración máxima.",
+   "definicion": "El resultado de dividir los créditos totales del programa académico entre los periodos escolares de la duración máxima del plan de estudios.",
    "fuente": {
     "doc": "rge",
     "arts": [
@@ -283,7 +283,7 @@
   },
   "carga_media": {
    "termino": "carga media",
-   "definicion": "El número de créditos por periodo con el que terminarías justo en la duración que marca tu plan. Se calcula dividiendo los créditos totales entre los periodos de la duración del plan. Es el tope que no puedes rebasar cuando tienes adeudos.",
+   "definicion": "El resultado de dividir los créditos totales del programa académico entre los periodos escolares de la duración establecida en el plan de estudios.",
    "fuente": {
     "doc": "rge",
     "arts": [
@@ -294,7 +294,7 @@
   },
   "carga_maxima": {
    "termino": "carga máxima",
-   "definicion": "El número máximo de créditos que puedes inscribir en un periodo. Se calcula dividiendo los créditos totales del plan entre los periodos de su duración mínima.",
+   "definicion": "El resultado de dividir los créditos totales del programa académico entre los periodos escolares de la duración mínima del plan de estudios.",
    "fuente": {
     "doc": "rge",
     "arts": [
@@ -457,13 +457,13 @@
   },
   "modalidad": {
    "termino": "modalidad educativa",
-   "definicion": "La forma en que se imparte un programa: escolarizada (en aulas, talleres y laboratorios con horarios fijos), no escolarizada o mixta.",
+   "definicion": "La forma en que se organizan, distribuyen y desarrollan los planes y programas de estudio. La modalidad no escolarizada se desarrolla fuera de las aulas, talleres y laboratorios, y no necesariamente comprende horarios determinados.",
    "fuente": {
     "doc": "rge",
     "arts": [
      "19",
-     "20",
-     "21",
+      "20",
+      "21",
      "22"
     ]
    }
@@ -496,7 +496,7 @@
   },
   "servicio_social": {
    "termino": "servicio social",
-   "definicion": "La actividad obligatoria y temporal que realizas, en beneficio de la sociedad, para poder titularte. Se hace en programas registrados y dura un mínimo de seis meses.",
+   "definicion": "La actividad obligatoria y temporal que realizas, en beneficio de la sociedad, para poder titularte. Dura de seis meses a dos años y comprende al menos 480 horas.",
    "fuente": {
     "doc": "servicio_social",
     "arts": [
@@ -1163,7 +1163,7 @@
    "id": "carga-minima-media-maxima",
    "apartado": "situacion",
    "pregunta": "¿Qué son la carga mínima, media y máxima de créditos?",
-   "respuesta": "Son tres límites de créditos por periodo que salen de tu [[g:plan_estudios|plan de estudios]]: la [[g:carga_minima|mínima]] divide los créditos totales entre los periodos de la duración máxima del plan, la [[g:carga_media|media]] entre los de la duración del plan y la [[g:carga_maxima|máxima]] entre los de la duración mínima ([[a:rge:3|art. 3 del RGE]]). Tu plan indica cada una ([[a:rge:31|art. 31, fracc. VI]]). Por ejemplo, con un plan ilustrativo de 240 créditos y 8 semestres de duración (12 como máximo), la carga mínima sería 20 y la media 30; las cifras reales están en tu plan y en el Mapa curricular.",
+   "respuesta": "Las tres cargas se calculan con los créditos totales del programa y la duración mínima, establecida o máxima del plan: la carga mínima corresponde a la duración máxima, la media a la duración establecida y la máxima a la duración mínima ([[a:rge:3|art. 3 del RGE]]). Consulta las cifras aplicables en tu plan de estudios; pueden variar entre planes. Para reinscribirte, se aplican reglas distintas según tu situación escolar ([[a:rge:52|art. 52]]).",
    "pasos": [
     "Busca en tu plan de estudios las tres cargas.",
     "Úsalas para decidir cuántas materias inscribes cada periodo.",
@@ -1176,10 +1176,11 @@
    "fuentes": [
     {
      "doc": "rge",
-     "articulo": "3 y 31",
+     "articulo": "3, 31 y 52",
      "arts": [
       "3",
-      "31"
+      "31",
+      "52"
      ]
     }
    ],
@@ -1480,11 +1481,11 @@
    "id": "que-son-ets",
    "apartado": "tramites",
    "pregunta": "¿Qué es la ETS y dónde puedo presentarla?",
-   "respuesta": "La [[g:ets|Evaluación a Título de Suficiencia (ETS)]] es un examen de todo el contenido de una materia que presentas cuando no la acreditaste de manera ordinaria ni extraordinaria ([[a:rge:3|art. 3 del RGE]]). Puedes presentarla en tu unidad o en otra unidad del IPN que ofrezca esa materia ([[a:rge:48|art. 48]]). Las fechas generales están en el calendario académico; las de inscripción y aplicación las publica tu unidad.",
+   "respuesta": "La [[g:ets|Evaluación a Título de Suficiencia (ETS)]] comprende todos los contenidos del programa de estudios de una unidad de aprendizaje. Si no la acreditaste de manera ordinaria o extraordinaria, puedes optar por esta evaluación en tu unidad académica o en otra del IPN que la ofrezca, conforme al programa de estudios ([[a:rge:3|art. 3]]; [[a:rge:48|art. 48 del RGE]]).",
    "pasos": [
-    "Consulta el calendario académico del IPN y lo que publica tu unidad.",
-    "Inscríbete y cubre el pago en las fechas que indique tu unidad.",
-    "Presenta la evaluación y revisa tu kárdex unos días después."
+    "Consulta el programa de estudios de la unidad de aprendizaje.",
+    "Pregunta en tu unidad académica por la oferta de ETS.",
+    "Confirma con Gestión Escolar los requisitos y fechas aplicables."
    ],
    "acudir": [
     "gestion_escolar"
@@ -1726,7 +1727,7 @@
    "id": "servicio-social",
    "apartado": "tramites",
    "pregunta": "¿Qué necesito para empezar el servicio social?",
-   "respuesta": "En licenciatura necesitas tener acreditado al menos el 70 % de los créditos de tu plan al registrar el inicio de tu [[g:servicio_social|servicio social]]; si estás en situación regular con menos créditos, la Comisión de Servicio Social de tu unidad puede autorizar una excepción si ve posible que superes ese 70 % al terminar ([[a:servicio_social:11|art. 11, fracc. II, del Reglamento de Servicio Social]]). Dura mínimo seis meses y máximo dos años, y no puede ser menor de 480 horas ([[a:servicio_social:50|art. 50]]). Los programas los registran las instituciones en el SISS ([[a:servicio_social:21|art. 21]]).",
+   "respuesta": "En nivel superior, para iniciar tu [[g:servicio_social|servicio social]] debes tener acreditado al menos el 70 % de los créditos del plan. Si estás en situación escolar regular y aún no alcanzas ese porcentaje, la Comisión puede autorizar una excepción si considera que podrás superarlo al terminar el servicio ([[a:servicio_social:11|art. 11, fracc. II, del Reglamento de Servicio Social]]). El servicio dura de seis meses a dos años y comprende al menos 480 horas ([[a:servicio_social:50|art. 50]]).",
    "pasos": [
     "Revisa tu avance de créditos: debes tener al menos el 70 %, salvo que se autorice una excepción.",
     "Pregunta en tu unidad por los programas de servicio social disponibles y por el área que da seguimiento.",
@@ -1765,7 +1766,7 @@
    "id": "titulacion",
    "apartado": "tramites",
    "pregunta": "¿Cómo me titulo?",
-   "respuesta": "Para titularte primero tienes que ser [[g:pasante|pasante]]: haber acreditado todas las unidades de aprendizaje de tu plan y haber prestado el servicio social ([[a:titulacion:3|art. 3 del Reglamento de Titulación Profesional]]). Después eliges una de las opciones que enumera el reglamento ([[a:titulacion:5|art. 5]]), por ejemplo tesis, memoria de experiencia profesional, seminario de titulación o escolaridad (promedio mínimo de 9 sin haber reprobado ninguna materia, [[a:titulacion:13|art. 13]]), y registras tu opción en la Subdirección Académica de tu unidad ([[a:titulacion:17|art. 17]]). Tienes un máximo de tres oportunidades para titularte ([[a:titulacion:18|art. 18]]); no todas las opciones aplican a tu nivel, así que confirma cuáles en tu unidad.",
+   "respuesta": "Una vez que tengas la calidad de [[g:pasante|pasante]], puedes elegir entre las opciones de titulación del reglamento: proyecto de investigación, tesis, memoria de experiencia profesional, examen de conocimiento por áreas, créditos de posgrado, estudios de licenciatura, seminario de titulación, escolaridad, curricular, práctica profesional o programa especial ([[a:titulacion:5|art. 5 del Reglamento de Titulación Profesional]]). Confirma en tu unidad cuáles opciones corresponden a tu nivel y sus requisitos.",
    "pasos": [
     "Verifica que ya acreditaste todas tus materias y que liberaste el servicio social.",
     "Elige la opción que se ajusta a tu caso.",
@@ -1801,6 +1802,36 @@
     "examen profesional"
    ],
    "etapa": "7"
+  },
+  {
+   "id": "tutorias",
+   "apartado": "situacion",
+   "pregunta": "¿Qué es un tutor?",
+   "respuesta": "El RGE define al tutor como personal académico asignado para acompañarte, orientarte y asesorarte durante tu trayectoria escolar, con la finalidad de que concluyas satisfactoriamente tus estudios ([[a:rge:3|art. 3 del RGE]]).",
+   "pasos": ["Consulta esta definición en el artículo 3 del RGE."],
+   "fuentes": [{"doc": "rge", "articulo": "3", "arts": ["3"]}],
+   "palabras": ["tutor", "tutoría", "tutorías", "acompañamiento"],
+   "etapa": "1"
+  },
+  {
+   "id": "decano",
+   "apartado": "situacion",
+   "pregunta": "¿Cómo se elige al maestro decano y qué funciones tiene?",
+   "respuesta": "El Consejo Técnico Consultivo Escolar elige al maestro decano entre profesores de mayor antigüedad, de tiempo completo y con categoría dictaminada de profesor titular. Tiene funciones de asesoría, consulta y orientación académica ([[a:ri:151|art. 151 del Reglamento Interno]]).",
+   "pasos": ["Consulta el artículo 151 del Reglamento Interno para revisar la elección y las funciones."],
+   "fuentes": [{"doc": "ri", "articulo": "151", "arts": ["151"]}],
+   "palabras": ["decano", "maestro decano", "elección", "funciones"],
+   "etapa": "1"
+  },
+  {
+   "id": "modalidad-no-escolarizada",
+   "apartado": "situacion",
+   "pregunta": "¿Qué significa modalidad no escolarizada en Polivirtual?",
+   "respuesta": "El RGE define la modalidad no escolarizada como la que se desarrolla fuera de aulas, talleres y laboratorios, y que no necesariamente comprende horarios determinados ([[a:rge:21|art. 21 del RGE]]).",
+   "pasos": ["Consulta la definición en el artículo 21 del RGE."],
+   "fuentes": [{"doc": "rge", "articulo": "21", "arts": ["21"]}],
+   "palabras": ["modalidad no escolarizada", "Polivirtual", "virtual", "a distancia"],
+   "etapa": "1"
   }
  ],
  "etapas": [
