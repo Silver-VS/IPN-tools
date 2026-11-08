@@ -951,31 +951,36 @@ html[data-vista=cupos] .brand h1{font-size:var(--ipn-tamano-l);line-height:1.25}
     <div class="est-eqv" id="est-eqv" hidden></div>
     <div id="hor-desfase"></div>
     <section class="filters filtros-d" id="filters" aria-label="Filtros">
+      <div class="filter-rows">
+      <button class="btn ftoggle" id="b-filt" type="button" aria-expanded="false" aria-controls="filters">Filtros</button>
       <div class="field" id="sate-oferta-periodo"><span>Periodo de la oferta</span><div class="seg" role="group" aria-label="Periodo">
         <button data-per="proximo">Próximo</button><button data-per="actual">Actual</button>
       </div></div>
-      <div class="field search">
-        <span id="q-lbl">Buscar</span>
-        <input id="f-q" type="search" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="ac" aria-labelledby="q-lbl" placeholder="Materia, clave, profesor o grupo" autocomplete="off">
-        <ul class="ac" id="ac" role="listbox" hidden></ul>
-      </div>
       <div class="field"><span id="f-turno-l" data-htexto="d_turno_titulo">Turno</span><div class="seg" id="f-turno" role="group" aria-labelledby="f-turno-l"></div></div>
       <div class="field"><span>Nivel</span><div class="chips" id="f-nivel"></div></div>
-      <div class="field"><span data-htexto="d_dia_titulo">Día</span><div class="chips" id="f-dia" role="group"></div></div>
-      <div class="field" id="g-window"><div class="trange"><label class="field"><span data-htexto="d_entrada"></span><select id="g-from" aria-label="Llegar desde"></select></label><label class="field"><span data-htexto="d_salida"></span><select id="g-to" aria-label="Salir a más tardar"></select></label></div></div>
-      <label class="field"><span>Excluir profesores</span><input type="text" id="g-avoid" list="proflist" autocomplete="off"></label>
-      <div class="field"><span data-htexto="d_otros_titulo">Otros criterios</span><div class="filtros-checks">
-        <label class="check"><input type="checkbox" id="f-cupo"> <span data-htexto="solo_cupo">Solo con cupo</span></label>
-        <label class="check"><input type="checkbox" id="f-curs"> <span data-htexto="d_cursables">Solo cursables</span></label>
-        <label class="check"><input type="checkbox" id="f-want"> <span id="f-want-l">Solo las elegidas en el Mapa curricular</span></label>
-        <label class="check"><input type="checkbox" id="f-done" checked> <span data-htexto="ocultar_acreditadas">Ocultar las ya acreditadas</span></label>
-      </div><small id="f-cupo-ayuda" aria-live="polite"></small></div>
       <div class="field"><span>Ver por</span><div class="seg" role="group" aria-label="Agrupar oferta">
         <button data-view="materia">Materia</button><button data-view="grupo">Grupo</button>
       </div></div>
+      <div class="filter-options">
+      <div class="field"><span data-htexto="d_dia_titulo">Día</span><div class="chips" id="f-dia" role="group"></div></div>
+      <div class="field" id="g-window"><div class="trange"><label class="field"><span data-htexto="d_entrada"></span><select id="g-from" aria-label="Llegar desde"></select></label><label class="field"><span data-htexto="d_salida"></span><select id="g-to" aria-label="Salir a más tardar"></select></label></div></div>
+      <label class="field"><span>Excluir profesores</span><input type="text" id="g-avoid" list="proflist" autocomplete="off"></label>
+      <label class="check"><input type="checkbox" id="f-curs"> <span data-htexto="d_cursables">Solo cursables</span></label>
+      <label class="check"><input type="checkbox" id="f-want"> <span id="f-want-l">Solo las elegidas en el Mapa curricular</span></label>
+      <div class="filter-check-pair">
+        <label class="check"><input type="checkbox" id="f-cupo"> <span data-htexto="solo_cupo">Solo con cupo</span></label>
+        <label class="check"><input type="checkbox" id="f-done" checked> <span data-htexto="ocultar_acreditadas">Ocultar las ya acreditadas</span></label>
+      </div><small id="f-cupo-ayuda" aria-live="polite"></small>
       <div hidden>
         <input type="checkbox" id="f-hide"><input type="checkbox" id="f-fit">
         <button type="button" id="b-reset" title="Regresa a su valor inicial los filtros de la oferta, los profesores excluidos, el horario en la escuela y las preferencias del generador, y quita las marcas «Sí / Quizá / No». No borra tus horarios.">Restablecer filtros</button>
+      </div>
+      </div>
+      </div>
+      <div class="field search filter-search">
+        <span id="q-lbl">Buscar materias, grupos o profesores</span>
+        <input id="f-q" type="search" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="ac" aria-labelledby="q-lbl" placeholder="Materia, clave, profesor o grupo" autocomplete="off">
+        <ul class="ac" id="ac" role="listbox" hidden></ul>
       </div>
       <div class="active" id="active"></div>
     </section>
