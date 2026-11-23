@@ -1175,7 +1175,10 @@ body.sate-flotante #v-tray{padding-bottom:calc(var(--sate-plan-alto,var(--ipn-es
 .kx-promedios .kpi[hidden]{display:none}
 
 /* R37: proyección de egreso dentro de Trayectoria. */
-.ritmo{display:grid;gap:var(--ipn-esp-5);margin-block:var(--ipn-esp-6);padding-block:var(--ipn-esp-5);border-block:1px solid var(--ipn-linea);min-width:0}
+.ritmo{display:grid;gap:var(--ipn-esp-5);margin-block:var(--ipn-esp-6);padding-block:var(--ipn-esp-5);border-block:1px solid var(--ipn-linea);min-width:0;scroll-margin-top:calc(var(--sate-barra-alto) + var(--ipn-esp-5))}
+.ritmo-cabecera h3{scroll-margin-top:calc(var(--sate-barra-alto) + var(--ipn-esp-5))}
+.kpi-enlace{color:inherit;text-decoration-thickness:1px;text-underline-offset:.15em}
+.ch-wide>#ritmo-contenedor{min-width:0}
 .ritmo-cabecera h3{margin:0;font-size:var(--ipn-tamano-l)}
 .ritmo-cabecera p,.ritmo-explicacion p,.ritmo-linea>p{margin:var(--ipn-esp-1) 0 0;color:var(--ipn-tenue)}
 .ritmo-resumen{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--ipn-esp-5)}

@@ -1,3 +1,10 @@
+# R37-RITMO2
+- «Tu ritmo» quedó integrado bajo «Tu camino en la carrera»: conserva una sola barra de créditos y una sola fecha de egreso; el KPI enlaza al bloque.
+- La línea muestra periodos académicos, el conteo hasta el egreso y las marcas de egreso y máximo SAES. El título respeta la barra fija y las etiquetas de carga dejan espacio para su explicación.
+- Comprobado: suite completa, 255 pruebas y 1093 subpruebas; Playwright con perfil ficticio, cinco anchos y ambos temas, sin desbordes, solapamientos ni errores de consola.
+- Capturas renovadas en `r37-ritmo-capturas/ritmo-{1440,1024,800,375,320}-{claro,oscuro}.png`.
+- Sin commit ni push.
+
 # R37-RITMO
 - Integré «Tu ritmo» en Trayectoria/Desempeño, debajo de los indicadores; conservé los demás cálculos.
 - La fecha y línea de tiempo usan el promedio de hasta tres periodos históricos; escenarios explicados en bloques desplegables.
