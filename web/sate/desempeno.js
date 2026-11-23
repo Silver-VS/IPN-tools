@@ -11,6 +11,8 @@ const cargarPlot=()=>window.Plot?Promise.resolve():PLOT_P||(PLOT_P=LIB_PLOT.redu
   };document.head.appendChild(s)})),Promise.resolve()));
 
 let ST_RENDER=0;
+let RITMO_ESCENARIO='ritmo',RITMO_CARGA=null;
+let RGE_CITAS=null,RGE_CITAS_PROMESA=null;
 const trayectoriaAbierta=(id,inicial=false)=>store.get('trayectoria.seccion.'+id,id==='kardex'||!MQ_PHONE.matches&&inicial);
 const KX_FILTRO={};
 const kardexFiltro=()=>({periodo:'*',estado:'*',...store.get('trayectoria.kardex.'+S.car,{}),...KX_FILTRO[S.car]});
@@ -100,6 +102,61 @@ function metaResumen(D,H,incluyeActual){
     <p class="mt-e${M.supera?' warn':''}">${estado}${M.bajoMin?' Es menos que la carga mínima; requiere autorización.':''} ${info('Promedio de créditos que necesitas aprobar por periodo, no una lista exacta de materias. Tu carga autorizada puede cambiar cada periodo; los periodos se estiman con tu cita de reinscripción y tu kárdex.')}</p>`;
 }
 
+function datosRitmo(D,A){
+  const historicos=D.porPer.filter(p=>!p.sim&&(D.actual==null||p.per<D.actual)).map(p=>({cr:p.cr,sim:false}));
+  const calculo=SateUI.calcularRitmo(historicos,D.falta,A.avance?.cursados,A.carga?.duracion_max);
+  const autorizada=SAES.autorizada(A), duracion=A.carga?.duracion_max, cursados=A.avance?.cursados;
+  const disponibles=duracion!=null&&cursados!=null&&Number.isFinite(+duracion)&&Number.isFinite(+cursados)?+duracion-(+cursados):null;
+  const minimo=D.falta>0&&disponibles>0?D.falta/disponibles:null;
+  const maximo=Number.isFinite(autorizada)&&autorizada>0?autorizada:null;
+  const pasoDato=v=>{const parte=Math.round(Math.abs(v%1)*100)/100;if(!parte)return 1;if(Math.abs(parte-.5)<.001)return .5;if(Math.abs(parte-.25)<.001||Math.abs(parte-.75)<.001)return .25;const s=String(v);return 10**-Math.min(s.includes('.')?s.length-s.indexOf('.')-1:0,3)};
+  const paso=Math.min(...[minimo,maximo].filter(v=>v!=null).map(pasoDato));
+  const rango=minimo!=null&&maximo!=null&&minimo<=maximo?{min:minimo,max:maximo,step:paso}:null;
+  const claves=A.en_curso??(A.horario_inscrito||[]).map(h=>h[1]);
+  const creditosCurso=claves.length&&claves.every(k=>cur()[k]?.[1]!=null)?claves.reduce((s,k)=>s+(+cur()[k][1]),0):null;
+  return {...calculo,historicos,rango,disponibles,creditosCurso};
+}
+function htmlCitasRitmo(citas){
+  const tx=k=>esc(SATE.texto('sate.trayectoria.ritmo.'+k));
+  return [citas?.a48?`<p><a href="#/${UNIDAD}/guia/reglamentos/rge/art-48">${tx('guia48')}</a><q data-oficial="rge">${esc(citas.a48)}</q></p>`:'',citas?.a52?`<p><a href="#/${UNIDAD}/guia/reglamentos/rge/art-52">${tx('guia52')}</a><q data-oficial="rge">${esc(citas.a52)}</q></p>`:''].join('')||tx('citas_cargando');
+}
+async function citasRitmo(){
+  try{
+    const doc=await SATE.json('datos/reglamentos/rge.json'),a48=doc.articulos.find(a=>a.n==='48'),a52=doc.articulos.find(a=>a.n==='52');
+    return {a48:a48?.fracciones?.find(f=>f.fr==='I')?.texto||'',a52:a52?.texto?.split(/(?<=\.)\s/)[0]||''};
+  }catch(e){console.error('SATE: no se pudieron cargar las citas del RGE',{unidad:UNIDAD,ruta:location.hash,error:e.message});return {a48:'',a52:''}}
+}
+function htmlTuRitmo(D,A,citas,datos,esc,fmtCr){
+  const tx=(k,v)=>esc(SATE.texto('sate.trayectoria.ritmo.'+k,v));
+  const escenario=RITMO_ESCENARIO, falta=D.falta, meta=D.meta, actual=datos.creditosCurso;
+  const ritmo=datos.ritmo, nBase=datos.nper;
+  const escenarios={ritmo:{n:nBase,per:D.fin,ritmo,pendientes:falta,rebasa:datos.rebasa,explica:ritmo==null?tx('esc_ritmo_sin_dato'):tx('esc_ritmo',{n:datos.ritmoN,ritmo:fmtCr(ritmo),falta:falta==null?tx('sin_dato'):fmtCr(falta)})},
+    aprueba:{n:null,per:null,ritmo:null,pendientes:null,explica:tx('esc_aprueba_sin_dato')},
+    mantiene:{n:null,per:null,ritmo:null,pendientes:falta,explica:tx('esc_mantiene_sin_dato')},
+    control:{n:null,per:null,ritmo:RITMO_CARGA,pendientes:falta,explica:tx('esc_control_sin_dato')}};
+  if(escenario==='aprueba'&&Number.isFinite(+falta)&&actual!=null&&datos.historicos.length){
+    const pendientes=Math.max(0,falta-actual),hist=[...datos.historicos.slice(-2),{cr:actual,sim:false}],r=SateUI.calcularRitmo(hist,pendientes,A.avance?.cursados,A.carga?.duracion_max);
+    escenarios.aprueba={...r,per:r.nper===0?D.actual:meta+r.nper,ritmo:r.ritmo,pendientes,explica:tx('esc_aprueba',{creditos:fmtCr(actual),faltan:fmtCr(pendientes),ritmo:r.ritmo==null?'—':fmtCr(r.ritmo),n:r.nper??'—'})};
+  }
+  const cargaConstante=actual;
+  if(escenario==='mantiene'&&Number.isFinite(+falta)&&cargaConstante>0){const r=SateUI.calcularRitmo([{cr:cargaConstante}],falta,A.avance?.cursados,A.carga?.duracion_max);escenarios.mantiene={...r,per:meta+r.nper-1,ritmo:cargaConstante,pendientes:falta,explica:tx('esc_mantiene',{creditos:fmtCr(cargaConstante),faltan:fmtCr(falta),n:r.nper})}}
+  if(escenario==='control'&&Number.isFinite(+falta)&&RITMO_CARGA>0){const r=SateUI.calcularRitmo([{cr:RITMO_CARGA}],falta,A.avance?.cursados,A.carga?.duracion_max);escenarios.control={...r,per:meta+r.nper-1,ritmo:RITMO_CARGA,pendientes:falta,explica:tx('esc_control',{creditos:fmtCr(RITMO_CARGA),faltan:fmtCr(falta),n:r.nper})}}
+  const s=escenarios[escenario]||escenarios.ritmo,n=s.n,per=s.per;
+  const horizonte=Math.max(1,Math.min(40,Math.max(n??0,datos.disponibles??0)));
+  const linea=Array.from({length:horizonte},(_,i)=>`<li class="ritmo-marca${n!=null&&i+1===n?' ritmo-fin':''}${datos.disponibles!=null&&i+1===datos.disponibles?' ritmo-limite':''}"><span>${i+1}</span></li>`).join('');
+  const current=escenario==='control'?RITMO_CARGA:escenario==='mantiene'?cargaConstante:null;
+  const helpRange=datos.rango?tx('rango_disponible',{min:fmtCr(datos.rango.min),max:fmtCr(datos.rango.max),paso:fmtCr(datos.rango.step)}):tx('rango_sin_dato');
+  const progreso=D.total>0&&D.obt!=null?Math.max(0,Math.min(100,D.obt/D.total*100)):null;
+  return `<section class="ritmo" aria-labelledby="ritmo-titulo"><header class="ritmo-cabecera"><h3 id="ritmo-titulo">${tx('titulo')}</h3><p>${tx('bajada')}</p></header>
+    ${progreso!=null?`<div class="ritmo-creditos"><p>${tx('creditos_avance',{obtenidos:fmtCr(D.obt),total:fmtCr(D.total),faltan:D.falta==null?'—':fmtCr(D.falta)})}</p><div class="ritmo-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${progreso.toFixed(1)}" aria-label="${tx('creditos_aria',{porcentaje:Math.round(progreso)})}"><i style="width:${progreso.toFixed(1)}%"></i></div></div>`:''}
+    <div class="ritmo-resumen"><div><span>${tx('fecha')}</span><strong>${per!=null?esc(perName(per)):tx('fecha_sin_dato')}</strong><small>${n!=null?tx('periodos',{n}):tx('periodos_sin_dato')}</small></div><div><span>${tx('promedio')}</span><strong>${ritmo!=null?`${fmtCr(ritmo)} ${tx('creditos_por_periodo')}`:tx('ritmo_sin_dato')}</strong><small>${tx('promedio_n',{n:datos.ritmoN})}</small></div></div>
+    <div class="ritmo-linea" role="img" aria-label="${tx('linea_aria',{n:horizonte})}"><ol>${linea}</ol><p>${datos.disponibles!=null?tx('limite',{n:datos.disponibles}):tx('limite_sin_dato')}</p></div>
+    <section class="ritmo-escenarios" aria-labelledby="ritmo-escenarios-titulo"><h4 id="ritmo-escenarios-titulo">${tx('escenarios')}</h4><div class="ritmo-opciones" role="group" aria-label="${tx('escenarios')}">${[['ritmo','op_ritmo'],['aprueba','op_aprueba'],['mantiene','op_mantiene']].map(([id,k])=>`<button type="button" class="btn" data-ritmo-escenario="${id}" aria-pressed="${escenario===id}">${tx(k)}</button>`).join('')}</div><div class="ritmo-explicacion" id="ritmo-explicacion" aria-live="polite"><p>${s.explica}</p>${s.n!=null?`<p>${tx('resultado',{n:s.n,periodo:per!=null?perName(per):tx('fecha_sin_dato'),ritmo:fmtCr(s.ritmo??0)})}</p>`:''}${s.rebasa?`<p class="ritmo-aviso">${tx('plazo_rebasado')}</p>`:''}</div></section>
+    <details class="sate-desp ritmo-ayuda"><summary>${tx('control_titulo')}</summary><div class="sate-desp__cuerpo"><p>${helpRange}</p>${datos.rango?`<label for="ritmo-carga">${tx('control_etiqueta')}</label><div class="ritmo-control"><input id="ritmo-carga" type="range" min="${datos.rango.min}" max="${datos.rango.max}" step="${datos.rango.step}" value="${current??Math.min(datos.rango.max,Math.max(datos.rango.min,datos.rango.min))}"><output id="ritmo-carga-valor">${current!=null?fmtCr(current):fmtCr(datos.rango.min)} ${tx('creditos_por_periodo')}</output></div>`:''}<p>${tx('control_ayuda')}</p></div></details>
+    <details class="sate-desp ritmo-ayuda"><summary>${tx('orientacion')}</summary><div class="sate-desp__cuerpo"><p>${tx('orientacion_texto')} <a href="#/${UNIDAD}/mapa">${tx('mapa')}</a></p><p>${tx('plazo_texto')} <a href="#/${UNIDAD}/guia/reglamentos/rge/art-52">${tx('guia52')}</a></p><div class="ritmo-citas" id="ritmo-citas">${htmlCitasRitmo(citas)}</div></div></details>
+    <details class="sate-desp ritmo-ayuda"><summary>${tx('significado')}</summary><div class="sate-desp__cuerpo"><p>${tx('significado_texto',{n:datos.ritmoN})}</p></div></details></section>`;
+}
+
 const pmEst=x=>x==null?'':x<=6?'cualquier calificación aprobatoria te alcanza':x>10?'no alcanzable':`<b>${x.toFixed(2)}</b>`;
 const pmEscala=x=>x==null||x>10||x<6?'':`<span class="k-regla pm-regla" aria-hidden="true"><i style="left:${(x-6)/4*100}%"></i><em>6</em><em>10</em></span>`;
 
@@ -187,14 +244,18 @@ async function renderStatsVista(){
   const box=$('#kstats');
   if(!isPersonal()||SATE.actual?.pestana!=='trayectoria')return;
   const D=statsDatos(), A=ALUMNO;
+  const citas=RGE_CITAS||{};
+  const datos=datosRitmo(D,A);
+  if(datos.rango)RITMO_CARGA=Math.min(datos.rango.max,Math.max(datos.rango.min,RITMO_CARGA??datos.rango.min));
   const Dde=blk=>usaSim(blk)===SIM.on?D:conSim(usaSim(blk),statsDatos), Dc=Dde('camino'), Dk=Dde('kardex'), Da=Dde('areas');
   
   const f2=v=>v==null||!isFinite(v)?'—':(+v).toFixed(2), sg=v=>v==null?'':(v>=0?'+':'')+v.toFixed(2);
   const plazo=plazoReferencia(A), dur=plazo.dur, cursados=A.avance?.cursados, limite0=plazo.max&&cursados!=null&&D.actual!=null?1:null, totalPer=D.nper!=null&&cursados!=null?D.fin!=null&&D.actual!=null?cursados+D.fin-D.actual:cursados:null;
   // Conserva el nodo y sus eventos al reconstruir las gráficas.
   const focoSim=$('#desempeno-simulacion').contains(document.activeElement)?document.activeElement:null;
+  const focoRitmo=document.activeElement?.id==='ritmo-carga';
   $('#sate-trayectoria').appendChild($('#desempeno-simulacion'));
-  box.innerHTML=`${D.avisos.length?`<p class="st-note">${D.avisos.map(esc).join(' ')}</p>`:''}${SateUI.indicadoresTrayectoria(D,{esc,fmtCr,info,SATE})}
+  box.innerHTML=`${D.avisos.length?`<p class="st-note">${D.avisos.map(esc).join(' ')}</p>`:''}${SateUI.indicadoresTrayectoria(D,{esc,fmtCr,info,SATE})}<div id="ritmo-contenedor">${htmlTuRitmo(D,A,citas,datos,esc,fmtCr)}</div>
     <header class="kx-cabecera"><h3>${esc(SATE.texto('sate.trayectoria.kardex_calificaciones'))}</h3><div class="kpis kx-promedios">${[['oficial','prom_oficial'],['acreditadas','prom_acreditadas'],['proyeccion','prom_proyeccion']].map(([id,key])=>`<div class="kpi"><span>${esc(SATE.texto('sate.trayectoria.kardex_'+key))}</span><div class="kpi-v"><b id="kx-prom-${id}"></b></div></div>`).join('')}</div></header>
     <section class="trayectoria-kardex-curso" aria-labelledby="kx-curso-titulo"><h3 id="kx-curso-titulo">${esc(SATE.texto('sate.trayectoria.kardex_curso'))}</h3>${kardexCurso()}</section>
     <details class="trayectoria-plegable" id="trayectoria-kardex"><summary>${esc(SATE.texto('sate.trayectoria.kardex'))}</summary><div class="kx-bloque">
@@ -215,6 +276,8 @@ async function renderStatsVista(){
     <details class="trayectoria-plegable" id="trayectoria-observaciones"><summary>${esc(SATE.texto('sate.trayectoria.observaciones'))}</summary><div class="kanal" id="kanal"></div></details>
     ${D.rows.some(r=>r.eqv)?`<p class="st-note">${D.rows.filter(r=>r.eqv).length} ${D.rows.filter(r=>r.eqv).length===1?'materia reconocida':'materias reconocidas'} por equivalencia, revalidación o dictamen (${D.crEqv==null?'créditos incompletos':fmtCr(D.crEqv)+' créditos'}) ${info('Equivalencia: materia de otra carrera o plan del IPN (por ejemplo, cambio de carrera). Revalidación: materia cursada en otra institución, incluida la movilidad académica nacional o internacional. Dictamen: reconocimiento por resolución académica. Todas cuentan en tus promedios, áreas y créditos; como el SAES las registra al reconocerlas y no en el periodo en que se cursaron, no entran en el promedio por periodo ni en tu ritmo de créditos.')}</p>`:''}`;
   $('#trayectoria-sim-slot').appendChild($('#desempeno-simulacion'));
+  if(focoRitmo)$('#ritmo-carga')?.focus({preventScroll:true});
+  if(!RGE_CITAS_PROMESA){RGE_CITAS_PROMESA=citasRitmo().then(c=>{RGE_CITAS=c;if(SATE.actual?.pestana==='trayectoria'&&$('#ritmo-citas'))$('#ritmo-citas').innerHTML=htmlCitasRitmo(c)});}
   montarAyudasCreditos();
   if(focoSim)focoSim.focus();
   prepararSeccion($('#trayectoria-escenario'),'escenario');
@@ -265,6 +328,9 @@ const cambiarMeta=e=>{
   $('#meta-periodos').setAttribute('aria-invalid',String(!metaCreditos(D,cfg.periodos,cfg.actual).valida));
 };
 $('#kstats').addEventListener('input',cambiarMeta);
+$('#kstats').addEventListener('input',e=>{if(e.target.id!=='ritmo-carga')return;RITMO_CARGA=+e.target.value;RITMO_ESCENARIO='control';$('#ritmo-carga-valor').textContent=fmtCr(RITMO_CARGA)+' '+SATE.texto('sate.trayectoria.ritmo.creditos_por_periodo')});
+$('#kstats').addEventListener('change',e=>{if(e.target.id==='ritmo-carga')renderStats()});
+$('#kstats').addEventListener('click',e=>{const b=e.target.closest('[data-ritmo-escenario]');if(!b)return;RITMO_ESCENARIO=b.dataset.ritmoEscenario;renderStats()});
 $('#kstats').addEventListener('click',e=>{
   const mover=e.target.closest('[data-kx-mover]');if(mover){const lista=$('#kx-periodos'),items=[...lista.querySelectorAll('.kx-periodo')],idx=items.findIndex(x=>x.getAttribute('aria-pressed')==='true'),next=items[Math.max(0,Math.min(items.length-1,idx+(+mover.dataset.kxMover)))];next?.click();return}
   const boton=e.target.closest('[data-kx-periodo],[data-kx-estado]');if(!boton)return;

@@ -39,7 +39,7 @@ for(const unidad of ['upiita','escom','upibi']){
       if(s.src.includes('plot-0.6.17'))c.Plot={plot:op=>{trazados++;graficas.push(op);return nodo()},ruleY:(datos,op)=>({tipo:'recta',datos,op}),dot:(datos,op)=>({tipo:'puntos',datos,op}),ruleX:(datos,op)=>({tipo:'media',datos,op})};
       s.onload();
     })}}};
-  const SATE={texto,actual:{pestana:'mapa'},modulos:{},pestana(id,m){this.modulos[id]=m},error:e=>{throw e},nucleoListo:async a=>{api=a},
+  const SATE={texto,json:async ruta=>{assert.equal(ruta,'datos/reglamentos/rge.json');return JSON.parse(leer('data/reglamentos/rge.json'))},actual:{pestana:'mapa'},modulos:{},pestana(id,m){this.modulos[id]=m},error:e=>{throw e},nucleoListo:async a=>{api=a},
     repintar(){api.renderTop();return this.modulos[this.actual.pestana]?.mostrar()},ir(){},identidadSaes(){}};
   c=vm.createContext({console,document,SATE,SateUI:{cerrarModal(){}},SATE_DATA:{...JSON.parse(leer(`web/dist/sate/datos/${unidad}/nucleo.json`)),periodos:{actual:[],proximo:[]},asig:[],prof:[]},SATE_UNIDAD:unidad,
     URL,URLSearchParams,Blob,performance,localStorage:almacen(),sessionStorage:almacen(),location:{hash:'#/'+unidad+'/mapa',search:'',pathname:'/sate/index.html'},history:{replaceState(){}},
@@ -82,7 +82,13 @@ for(const unidad of ['upiita','escom','upibi']){
   mod.ocultar();SATE.actual.pestana='mapa';vaciarCuadros();await pendiente;
   assert.equal(solicitudes.length,0);
   SATE.actual.pestana='trayectoria';pendiente=mod.mostrar();vaciarCuadros();await pendiente;
+  await vm.runInContext('RGE_CITAS_PROMESA',c);
   assert.equal(solicitudes.length,0,'F: secciones cerradas no cargan Plot');
+  const htmlRitmo=document.querySelector('#kstats').innerHTML;
+  assert.match(htmlRitmo,/Tu ritmo/,'Tu ritmo se integra en Desempeño');
+  assert.doesNotMatch(htmlRitmo,/dato de ejemplo|perfil de muestra/i,'La vista usa el perfil sintético ya cargado');
+  assert.match(vm.runInContext('RGE_CITAS.a48',c),/Optar por acreditarlas mediante evaluación a título de suficiencia/,'Cita literal del artículo 48 leída desde JSON');
+  assert.match(vm.runInContext('RGE_CITAS.a52',c),/dividir el total de los créditos faltantes/,'Cita literal del artículo 52 leída desde JSON');
   assert.equal(document.querySelector('#trayectoria-kardex').open,true,'R8: tira de periodos visible también en teléfono');
   for(const id of ['escenario','areas','observaciones'])assert.equal(document.querySelector('#trayectoria-'+id).open,false,'F: teléfono cerrado '+id);
   const areas=document.querySelector('#trayectoria-areas');
@@ -104,7 +110,7 @@ for(const unidad of ['upiita','escom','upibi']){
   assert.match(vm.runInContext('kardexCurso()',c),/^<ul class="kx-curso-lista">/,'R9: si grupo y parciales faltan, el curso se muestra como lista compacta');
   assert.match(vm.runInContext('kardexCurso()',c),/<li><span class="kx-curso-materia"><b>[^<]+<\/b> [^<]+<\/span><span>/,'R10: clave y nombre agrupados antes de los créditos');
   assert.match(document.querySelector('#kstats').innerHTML,/<div class="kpi"><span>[^<]+<\/span><div class="kpi-v"><b id="kx-prom-oficial">/,'R10: promedio con el componente común de indicadores');
-  assert.match(document.querySelector('#kstats').innerHTML,/<div class="kx-chips"><button[^>]+id="kx-todos"[^>]+class="chip"/,'R10: todos los periodos comparte fila y componente con los filtros');
+  assert.match(document.querySelector('#kstats').innerHTML,/<div class="kx-periodos-nav">[\s\S]*?id="kx-todos" class="kx-reinicio"/,'R10: control de todos los periodos junto a la navegación de la tira');
   vm.runInContext("ALUMNO.en_curso=[Object.keys(cur())[0]];ALUMNO.horario_inscrito=[['7FV1',ALUMNO.en_curso[0],cur()[ALUMNO.en_curso[0]][0],[],[]]];ALUMNO.horario_inscrito[0].p1=8",c);
   const cursoConDatos=vm.runInContext('kardexCurso()',c);
   assert.match(cursoConDatos,/<th scope="col">Grupo<\/th>/,'R9: aparece una columna con datos');

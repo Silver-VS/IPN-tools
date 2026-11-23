@@ -1,0 +1,11 @@
+# R37-RITMO
+- Integré «Tu ritmo» en Trayectoria/Desempeño, debajo de los indicadores; conservé los demás cálculos.
+- La fecha y línea de tiempo usan el promedio de hasta tres periodos históricos; escenarios explicados en bloques desplegables.
+- El rango de carga se deriva de créditos pendientes, duración máxima y carga autorizada del Lector; sin límites SAES no aparece un control inventado.
+- Las citas literales se cargan desde `data/reglamentos/rge.json`; la prueba verifica los artículos 48 y 52.
+- Pruebas existentes: 1056 recolectadas antes; 1057 después. Suite final: 255 aprobadas, 802 omitidas, 1093 subpruebas.
+- Nuevas pruebas: sin periodos, un periodo, ritmo cero, plazo rebasado; QA de citas y perfil sin datos.
+- Playwright: perfil sintético; claro/oscuro; 1440, 1024, 914, 800, 375 y 320 px; sin desborde ni errores de consola.
+- Capturas: `r37-ritmo-capturas/ritmo-{1440,375}-{claro,oscuro}.png`. Servidores detenidos por PID 68356 y 34660.
+- El shell rechazó limpiar `.pytest-temp*`; quedan como artefactos locales de prueba.
+- Pendiente: revisión del dueño. Sin commit ni push.

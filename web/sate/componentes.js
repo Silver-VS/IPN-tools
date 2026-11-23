@@ -821,6 +821,14 @@ function cuadriculaHorario(all,op){
   return items;
 }
 
+function calcularRitmo(periodos,falta,cursados,duracionMax){
+  const recientes=(periodos||[]).filter(p=>!p.sim&&p.cr!=null&&String(p.cr).trim()!==''&&Number.isFinite(+p.cr)&&+p.cr>=0).slice(-3);
+  const ritmo=recientes.length?recientes.reduce((s,p)=>s+(+p.cr),0)/recientes.length:null;
+  const saldo=falta==null?null:+falta,duracion=duracionMax==null?null:+duracionMax;
+  const nper=saldo===0?0:Number.isFinite(saldo)&&saldo>0&&ritmo>0?Math.ceil(saldo/ritmo):null;
+  const total=nper!=null&&cursados!=null&&Number.isFinite(+cursados)?+cursados+nper:null;
+  return {ritmo,ritmoN:recientes.length,nper,total,rebasa:total!=null&&duracion!=null&&Number.isFinite(duracion)&&total>duracion};
+}
 function indicadoresTrayectoria(D,{esc,fmtCr,info,SATE}){
   const f2=v=>v==null||!isFinite(v)?'—':(+v).toFixed(2);
   const kpi=(lbl,val,viz,sub='',ayuda='',cls='')=>`<div class="kpi"><span>${lbl}${ayuda?' '+info(ayuda):''}</span><div class="kpi-v"><b class="${cls}">${val}</b>${viz||''}</div>${sub?`<small>${sub}</small>`:''}</div>`;
@@ -891,7 +899,7 @@ function leyendaGrafica(items,esc){
   return `<span class="ley">${items.map(([t,c,x])=>`<span><svg viewBox="0 0 22 14" width="22" height="14" aria-hidden="true" fill="none">${m(t,c)}</svg>${esc(x)}</span>`).join('')}</span>`;
 }
 
-  raiz.SateUI = { avisoMateria, definicion: (texto, titulo, definicion) => ayuda('', {}, {texto, titulo, definicion}), leyendaGrafica, indicadoresTrayectoria, fichasKardex, caminoTrayectoria, bandasMapa:rowBands, minimapaCurricular, cajaMateria, resalteCaja, cuadriculaHorario, usarTextos: usarTextos, usarAlmacen: usarAlmacen, chips: chips, recorteCalendario: recorteCalendario, aviso: aviso, avisos: avisos, modal: modal, cerrarModal: cerrar,
+  raiz.SateUI = { avisoMateria, definicion: (texto, titulo, definicion) => ayuda('', {}, {texto, titulo, definicion}), leyendaGrafica, indicadoresTrayectoria, calcularRitmo, fichasKardex, caminoTrayectoria, bandasMapa:rowBands, minimapaCurricular, cajaMateria, resalteCaja, cuadriculaHorario, usarTextos: usarTextos, usarAlmacen: usarAlmacen, chips: chips, recorteCalendario: recorteCalendario, aviso: aviso, avisos: avisos, modal: modal, cerrarModal: cerrar,
     abrirVentana: abrirVentana, cerrarVentana: cerrarVentana, cerrarVentanas: cerrarTodo,
     ayuda: ayuda, desplegable: desplegable, pestanas: pestanas, iconoPestana: iconoPestana, barraInferior: barraInferior,
     volver: volver, migas: migas, tarjetaNav: tarjetaNav, buscador: buscador, segmentado: segmentado, pregunta: pregunta, revelar: revelar };

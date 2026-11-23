@@ -1174,6 +1174,50 @@ body.sate-flotante #v-tray{padding-bottom:calc(var(--sate-plan-alto,var(--ipn-es
 .kx-nota sub{font-size:inherit;font-weight:400}
 .kx-promedios .kpi[hidden]{display:none}
 
+/* R37: proyección de egreso dentro de Trayectoria. */
+.ritmo{display:grid;gap:var(--ipn-esp-5);margin-block:var(--ipn-esp-6);padding-block:var(--ipn-esp-5);border-block:1px solid var(--ipn-linea);min-width:0}
+.ritmo-cabecera h3{margin:0;font-size:var(--ipn-tamano-l)}
+.ritmo-cabecera p,.ritmo-explicacion p,.ritmo-linea>p{margin:var(--ipn-esp-1) 0 0;color:var(--ipn-tenue)}
+.ritmo-resumen{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--ipn-esp-5)}
+.ritmo-creditos{display:grid;gap:var(--ipn-esp-2);min-width:0}
+.ritmo-creditos p{margin:0;color:var(--ipn-tenue)}
+.ritmo-bar{height:var(--ipn-esp-2);overflow:hidden;border:1px solid var(--ipn-linea);border-radius:var(--ipn-radio-superficie);background:var(--ipn-hundido)}
+.ritmo-bar i{display:block;height:100%;background:var(--ipn-acento)}
+.ritmo-resumen>div{display:grid;gap:var(--ipn-esp-1);min-width:0}
+.ritmo-resumen span,.ritmo-resumen small{color:var(--ipn-tenue)}
+.ritmo-resumen strong{font-size:var(--ipn-tamano-xl);line-height:1.25;overflow-wrap:anywhere}
+.ritmo-linea{min-width:0;padding:var(--ipn-esp-4);background:var(--ipn-hundido);border:1px solid var(--ipn-linea);border-radius:var(--ipn-radio-superficie)}
+.ritmo-linea ol{display:flex;align-items:flex-start;gap:var(--ipn-esp-2);margin:0;padding:0;list-style:none;overflow-wrap:anywhere}
+.ritmo-marca{display:grid;justify-items:center;gap:var(--ipn-esp-1);flex:1 1 0;min-width:0;text-align:center;color:var(--ipn-tenue);font-size:var(--ipn-tamano-xs)}
+.ritmo-marca::before{content:"";width:var(--ipn-esp-3);height:var(--ipn-esp-3);border:1px solid var(--ipn-linea);border-radius:50%;background:var(--ipn-superficie)}
+.ritmo-marca.ritmo-fin::before{border-color:var(--ipn-acento);background:var(--ipn-acento)}
+.ritmo-marca.ritmo-limite::before{border-style:dashed;border-color:var(--ipn-aviso)}
+.ritmo-marca.ritmo-fin.ritmo-limite::before{background:var(--ipn-acento);outline:1px dashed var(--ipn-aviso);outline-offset:var(--ipn-esp-1)}
+.ritmo-escenarios{display:grid;gap:var(--ipn-esp-3);min-width:0}
+.ritmo-escenarios h4{margin:0;font-size:var(--ipn-tamano-m)}
+.ritmo-opciones{display:flex;flex-wrap:wrap;gap:var(--ipn-esp-2)}
+.ritmo-opciones .btn{flex:1 1 12rem;white-space:normal}
+.ritmo-explicacion{display:grid;gap:var(--ipn-esp-1);padding:var(--ipn-esp-3);background:var(--ipn-hundido);border:1px solid var(--ipn-linea);border-radius:var(--ipn-radio-superficie)}
+.ritmo-explicacion p{margin:0;overflow-wrap:anywhere}
+.ritmo-explicacion .ritmo-aviso{color:var(--ipn-aviso)}
+.ritmo-ayuda{min-width:0}
+.ritmo-control{display:grid;grid-template-columns:minmax(0,1fr) minmax(12rem,auto);align-items:center;gap:var(--ipn-esp-4);margin-block:var(--ipn-esp-3)}
+.ritmo-control input{width:100%;accent-color:var(--ipn-acento)}
+.ritmo-control output{font-weight:600;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.ritmo-citas{display:grid;gap:var(--ipn-esp-3);margin-top:var(--ipn-esp-3)}
+.ritmo-citas p{display:grid;gap:var(--ipn-esp-1);margin:0;line-height:1.55}
+.ritmo-citas q{color:var(--ipn-tenue);overflow-wrap:anywhere}
+@media(max-width:639px){
+  .ritmo{gap:var(--ipn-esp-4);margin-block:var(--ipn-esp-5);padding-block:var(--ipn-esp-4)}
+  .ritmo-resumen{grid-template-columns:minmax(0,1fr);gap:var(--ipn-esp-3)}
+  .ritmo-resumen strong{font-size:var(--ipn-tamano-l)}
+  .ritmo-linea{padding:var(--ipn-esp-3)}
+  .ritmo-linea ol{display:grid;gap:0;padding-left:var(--ipn-esp-2)}
+  .ritmo-marca{grid-template-columns:var(--ipn-esp-4) minmax(0,1fr);justify-items:start;align-items:center;text-align:left;min-height:var(--ipn-esp-5)}
+  .ritmo-control{grid-template-columns:minmax(0,1fr);gap:var(--ipn-esp-2)}
+  .ritmo-opciones .btn{flex-basis:100%}
+}
+
 /* Ventanilla: tarjetas de trámite como rectángulos contiguos en rejilla (líneas de 1 px compartidas) */
 .tramite-rejilla{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;margin-top:var(--ipn-esp-4);background:var(--ipn-linea);border:1px solid var(--ipn-linea);border-radius:var(--ipn-radio-superficie);overflow:hidden}
 @media(max-width:639px){.tramite-rejilla{grid-template-columns:minmax(0,1fr)}}
