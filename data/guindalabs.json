@@ -42,13 +42,13 @@
     },
     {
       "nombre": "Estudio Octave",
-      "url": "octave-web/",
+      "url": "octave/",
       "texto": "Calcula con Octave directamente en el navegador.",
       "figura": "diorama-octave.svg"
     },
     {
       "nombre": "Clases",
-      "url": "clases/opamps/",
+      "url": "index.html#clases",
       "texto": "Explora Equilibrio químico y Amplificadores operacionales.",
       "figura": "diorama-clases.svg"
     }
