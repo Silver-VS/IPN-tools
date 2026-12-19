@@ -1,18 +1,72 @@
 {
   "aula": "/prueba/aula-c/",
   "productos": [
-    {"id":"sate","nombre":"SATE","url":"../sate/index.html","figura":"diorama-escritorio-ingenieria.svg","texto":"Consulta tu mapa curricular y arma horarios para UPIITA y UPIBI.","estado":"Disponible"},
-    {"id":"aula","nombre":"AULA-C","url":"aula","figura":"diorama-lab-fisicoquimica.svg","texto":"Aprende haciendo: explora el laboratorio, calcula y compara en el navegador.","estado":"Disponible"},
-    {"id":"folio","nombre":"Folio","url":"folio","figura":"diorama-latex.svg","texto":"Escribe reportes en LaTeX y compílalos en tu navegador.","estado":"Disponible"}
+    {
+      "id": "sate",
+      "nombre": "SATE",
+      "url": "../sate/index.html",
+      "figura": "diorama-escritorio-ingenieria.svg",
+      "texto": "Consulta tu mapa curricular y arma horarios para UPIITA y UPIBI.",
+      "estado": "Disponible"
+    },
+    {
+      "id": "aula",
+      "nombre": "AULA-C",
+      "url": "aula",
+      "figura": "diorama-lab-fisicoquimica.svg",
+      "texto": "Aprende haciendo: explora el laboratorio, calcula y compara en el navegador.",
+      "estado": "Disponible"
+    },
+    {
+      "id": "folio",
+      "nombre": "Folio",
+      "url": "folio-doc/",
+      "figura": "diorama-escritorio-ingenieria.svg",
+      "texto": "Redacta reportes científicos en un documento tipo Word con cálculos y citas.",
+      "estado": "Disponible"
+    }
   ],
   "estudios": [
-    {"nombre":"Clases","url":"clases/opamps/","texto":"Amplificadores operacionales"},
-    {"nombre":"Lecciones","url":"lecciones/","texto":"Aprende con ejercicios y ejemplos"},
-    {"nombre":"Octave","url":"octave-web/","texto":"Calcula con Octave en el navegador","figura":"diorama-octave.svg"}
+    {
+      "nombre": "Laboratorios",
+      "url": "lab/",
+      "texto": "Simula circuitos y explora mediciones en el laboratorio.",
+      "figura": "diorama-lab-fisicoquimica.svg"
+    },
+    {
+      "nombre": "Estudio LaTeX",
+      "url": "folio/",
+      "texto": "Escribe y compila documentos LaTeX en el navegador.",
+      "figura": "diorama-latex.svg"
+    },
+    {
+      "nombre": "Estudio Octave",
+      "url": "octave-web/",
+      "texto": "Calcula con Octave directamente en el navegador.",
+      "figura": "diorama-octave.svg"
+    },
+    {
+      "nombre": "Clases",
+      "url": "clases/opamps/",
+      "texto": "Explora Equilibrio químico y Amplificadores operacionales.",
+      "figura": "diorama-escritorio-ingenieria.svg"
+    }
   ],
   "sate": [
-    {"nombre":"Horarios","url":"../horarios.html","texto":"Elige unidad y arma una semana sin traslapes"},
-    {"nombre":"Cupos","url":"../sate/index.html?vista=cupos","texto":"Consulta lugares disponibles"},
-    {"nombre":"Guía","url":"../sate/index.html?sateGuia=1#/upiita/guia","texto":"Encuentra orientación y trámites"}
+    {
+      "nombre": "Horarios",
+      "url": "../horarios.html",
+      "texto": "Elige unidad y arma una semana sin traslapes"
+    },
+    {
+      "nombre": "Cupos",
+      "url": "../sate/index.html?vista=cupos",
+      "texto": "Consulta lugares disponibles"
+    },
+    {
+      "nombre": "Guía",
+      "url": "../sate/index.html?sateGuia=1#/upiita/guia",
+      "texto": "Encuentra orientación y trámites"
+    }
   ]
 }
