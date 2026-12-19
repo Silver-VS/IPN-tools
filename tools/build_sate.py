@@ -908,7 +908,7 @@ def main(solo_datos=False):
     (destino_landing / "index.html").write_text(aplicar(pagina_landing, "guindalabs/index"), encoding="utf-8")
     recursos_landing = destino_landing / "recursos"
     recursos_landing.mkdir(exist_ok=True)
-    for figura in (ROOT / "referencia-r46").glob("diorama-*.svg"):
+    for figura in (landing / "recursos").glob("diorama-*.svg"):
         shutil.copy(figura, recursos_landing / figura.name)
     for f in ("revision.html", "privacidad.html", "condiciones.html", "migrar.html"):
         pagina = (ROOT / "web" / f).read_text(encoding="utf-8")

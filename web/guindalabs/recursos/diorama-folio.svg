@@ -1,0 +1,192 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" id="folio-root">
+  <!-- Ground Drop Shadow -->
+  <polygon id="folio-ground-shadow-outer" points="400,565 110,418 400,275 690,418" fill="#2B2B2B" fill-opacity="0.14"/>
+  <polygon id="folio-ground-shadow-inner" points="400,552 130,416 400,285 670,416" fill="#2B2B2B" fill-opacity="0.10"/>
+
+  <!-- Isometric Cutaway Block: Bottom Layer (Tinta #2B2B2B) -->
+  <polygon id="folio-strata-b-l1" points="130,382 400,518 400,545 130,409" fill="#2B2B2B"/>
+  <polygon id="folio-strata-b-l2" points="130,382 265,450 265,477 130,409" fill="#232323"/>
+  <polygon id="folio-strata-b-l3" points="265,450 400,518 400,545 265,477" fill="#323232"/>
+  <polygon id="folio-strata-b-r1" points="400,518 670,382 670,409 400,545" fill="#1E1E1E"/>
+  <polygon id="folio-strata-b-r2" points="400,518 535,450 535,477 400,545" fill="#252525"/>
+
+  <!-- Isometric Cutaway Block: Middle Layer (Guinda #7A1F45) -->
+  <polygon id="folio-strata-m-l1" points="130,352 400,488 400,518 130,382" fill="#7A1F45"/>
+  <polygon id="folio-strata-m-l2" points="130,352 220,397 220,427 130,382" fill="#68193A"/>
+  <polygon id="folio-strata-m-l3" points="220,397 310,442 310,472 220,427" fill="#7A1F45"/>
+  <polygon id="folio-strata-m-l4" points="310,442 400,488 400,518 310,472" fill="#88244E"/>
+  <polygon id="folio-strata-m-r1" points="400,488 670,352 670,382 400,518" fill="#5A1532"/>
+  <polygon id="folio-strata-m-r2" points="490,442 580,397 580,427 490,472" fill="#661839"/>
+
+  <!-- Isometric Cutaway Block: Sub-Surface Layer (Gris Piedra #8E8A84) -->
+  <polygon id="folio-strata-s-l1" points="130,330 400,466 400,488 130,352" fill="#8E8A84"/>
+  <polygon id="folio-strata-s-l2" points="130,330 265,398 265,420 130,352" fill="#9A9690"/>
+  <polygon id="folio-strata-s-r1" points="400,466 670,330 670,352 400,488" fill="#75716C"/>
+  <polygon id="folio-strata-s-r2" points="535,398 670,330 670,352 535,420" fill="#6B6863"/>
+
+  <!-- Embedded Accent Traces in Strata -->
+  <polygon id="folio-strata-acc-1" points="180,377 195,385 195,391 180,383" fill="#C98A2B"/>
+  <polygon id="folio-strata-acc-2" points="245,410 285,430 285,435 245,415" fill="#C98A2B"/>
+  <polygon id="folio-strata-acc-3" points="455,460 505,435 505,441 455,466" fill="#C98A84" fill-opacity="0.35"/>
+  <polygon id="folio-strata-acc-4" points="545,415 575,400 575,406 545,421" fill="#C98A2B"/>
+
+  <!-- Isometric Cutaway Block: Desk Top Slab (Arena #E9DCC6 Low-Poly Facets) -->
+  <polygon id="folio-slab-base" points="130,312 400,176 670,312 400,448" fill="#E9DCC6"/>
+  <polygon id="folio-slab-f1" points="130,312 265,244 400,312 265,380" fill="#EFE4D2"/>
+  <polygon id="folio-slab-f2" points="265,244 400,176 535,244 400,312" fill="#F3E9D8"/>
+  <polygon id="folio-slab-f3" points="400,312 535,244 670,312 535,380" fill="#E5D7BF"/>
+  <polygon id="folio-slab-f4" points="265,380 400,312 535,380 400,448" fill="#DFD0B7"/>
+  <!-- Top Slab Rim -->
+  <polygon id="folio-slab-rim-l" points="130,312 400,448 400,466 130,330" fill="#D8C8AE"/>
+  <polygon id="folio-slab-rim-r" points="400,448 670,312 670,330 400,466" fill="#C4B399"/>
+
+  <!-- Subtle Desk Blotter Pad -->
+  <polygon id="folio-mat-outer" points="235,332 410,244 555,317 380,405" fill="#8E8A84" fill-opacity="0.14"/>
+  <polygon id="folio-mat-inner" points="242,332 410,248 548,317 380,401" fill="#E9DCC6" fill-opacity="0.45"/>
+
+  <!-- ==================== 1. BOUND STACK OF SHEETS / PILA ENCUADERNADA (Back-Left) ==================== -->
+  <!-- Bound Stack Shadow -->
+  <polygon id="folio-book-shadow" points="196,294 295,244 356,275 257,325" fill="#2B2B2B" fill-opacity="0.18"/>
+  <!-- Bottom Cover Edge -->
+  <polygon id="folio-book-bot-l" points="200,282 256,310 256,316 200,288" fill="#5A1532"/>
+  <polygon id="folio-book-bot-r" points="256,310 348,264 348,270 256,316" fill="#420F24"/>
+  <!-- Thick Paper Block (Visible Page Strata) -->
+  <polygon id="folio-pages-l" points="202,262 256,289 256,310 202,283" fill="#EFE4D2"/>
+  <polygon id="folio-pages-r" points="256,289 346,244 346,265 256,310" fill="#D5C5AC"/>
+  <line id="folio-page-line-1" x1="256" y1="296" x2="346" y2="251" stroke="#B8A890" stroke-width="1"/>
+  <line id="folio-page-line-2" x1="256" y1="303" x2="346" y2="258" stroke="#B8A890" stroke-width="1"/>
+  <!-- Top Bound Cover (Arena Cardstock with Guinda Cloth Spine) -->
+  <polygon id="folio-cover-top" points="200,260 292,214 348,242 256,288" fill="#FAF3E6"/>
+  <polygon id="folio-cover-facet" points="228,274 292,214 348,242 256,288" fill="#F3E9D8"/>
+  <!-- Guinda Cloth Binding Spine (Back-Left Edge) -->
+  <polygon id="folio-spine-top" points="200,260 292,214 304,220 212,266" fill="#7A1F45"/>
+  <polygon id="folio-spine-side" points="200,260 212,266 212,288 200,282" fill="#68193A"/>
+  <!-- Abstract Title Label on Bound Volume -->
+  <polygon id="folio-book-lbl" points="252,254 294,233 310,241 268,262" fill="#DFD0B7"/>
+  <polygon id="folio-book-lbl-bar" points="258,255 290,239 294,241 262,257" fill="#7A1F45"/>
+  <!-- Ámbar Ribbon Bookmark Emerging from Pages -->
+  <polygon id="folio-ribbon-1" points="236,300 245,305 236,317 227,312" fill="#C98A2B"/>
+  <polygon id="folio-ribbon-2" points="227,312 236,317 232,320" fill="#9E6A1E"/>
+
+  <!-- ==================== 2. LARGE VOLUMETRIC SCIENTIFIC PAPER SHEET (Center) ==================== -->
+  <!-- Main Sheet Drop Shadow -->
+  <polygon id="folio-sheet-shadow" points="272,358 432,278 558,341 398,421" fill="#2B2B2B" fill-opacity="0.18"/>
+
+  <!-- Volumetric Sheet Side Thickness (Slab of Heavy Cotton Paper with Gentle Lift) -->
+  <polygon id="folio-sheet-edge-l" points="268,344 392,406 392,415 268,353" fill="#D8C8AE"/>
+  <polygon id="folio-sheet-edge-r" points="392,406 550,327 550,336 392,415" fill="#B8A890"/>
+
+  <!-- Large Volumetric Top Face (Low-Poly Faceted Camber) -->
+  <polygon id="folio-sheet-f1" points="268,344 426,265 488,296 330,375" fill="#FAF3E6"/>
+  <polygon id="folio-sheet-f2" points="330,375 488,296 550,327 392,406" fill="#F4EAD8"/>
+  <!-- Rolled / Lifted Top-Right Corner Facet for Extra Volume -->
+  <polygon id="folio-sheet-curl-under" points="488,296 550,327 532,329" fill="#DFD0B7"/>
+  <polygon id="folio-sheet-curl-top" points="518,311 544,320 530,328" fill="#EFE4D2"/>
+
+  <!-- Document Header Band (Guinda Accent + Abstract Title Bars) -->
+  <polygon id="folio-hdr-accent" points="408,284 428,274 516,318 496,328" fill="#7A1F45"/>
+  <polygon id="folio-title-bar-1" points="394,292 456,323 451,326 389,295" fill="#2B2B2B"/>
+  <polygon id="folio-title-bar-2" points="385,297 429,319 425,321 381,299" fill="#8E8A84"/>
+
+  <!-- Upper Grey Ruling Lines (Renglones Grises) -->
+  <polygon id="folio-line-1" points="372,305 466,352 462,354 368,307" fill="#8E8A84"/>
+  <polygon id="folio-line-2" points="363,310 457,357 453,359 359,312" fill="#8E8A84"/>
+  <polygon id="folio-line-3" points="354,315 424,350 420,352 350,317" fill="#9A9690"/>
+
+  <!-- ===== Equation Block: Polygonal Integral Sign + Fraction & Term Bars ===== -->
+  <!-- Subtle Equation Box Highlight -->
+  <polygon id="folio-eq-bg" points="334,325 384,300 434,325 384,350" fill="#EFE4D2"/>
+
+  <!-- Simple Polygonal Integral Sign (∫ built strictly with crisp polygons) -->
+  <!-- Upper Hook -->
+  <polygon id="folio-int-top" points="373,311 381,307 383,310 376,313" fill="#7A1F45"/>
+  <!-- Diagonal Stem -->
+  <polygon id="folio-int-stem" points="373,311 377,312 361,326 357,325" fill="#7A1F45"/>
+  <!-- Lower Hook -->
+  <polygon id="folio-int-bot" points="352,328 359,324 361,326 354,330" fill="#7A1F45"/>
+  <!-- Integration Limit Micro-Bars -->
+  <polygon id="folio-int-lim-hi" points="384,307 389,309 387,311 382,309" fill="#C98A2B"/>
+  <polygon id="folio-int-lim-lo" points="356,330 361,332 359,334 354,332" fill="#C98A2B"/>
+
+  <!-- Equation Bars Next to Integral (Numerator, Fraction Bar, Denominator, Equals, Result) -->
+  <!-- Numerator Bar -->
+  <polygon id="folio-eq-num" points="379,317 397,326 394,328 376,319" fill="#2B2B2B"/>
+  <!-- Main Fraction Division Bar -->
+  <polygon id="folio-eq-frac" points="372,320 396,332 394,333 370,321" fill="#7A1F45"/>
+  <!-- Denominator Bar -->
+  <polygon id="folio-eq-den" points="370,324 386,332 383,334 367,326" fill="#8E8A84"/>
+  <!-- Equals Sign (Two Parallel Polygon Bars) -->
+  <polygon id="folio-eq-eq1" points="399,332 406,336 404,337 397,333" fill="#2B2B2B"/>
+  <polygon id="folio-eq-eq2" points="396,334 403,338 401,339 394,335" fill="#2B2B2B"/>
+  <!-- Result Term Bar (Ámbar Accent) -->
+  <polygon id="folio-eq-res" points="408,337 424,345 421,347 405,339" fill="#C98A2B"/>
+
+  <!-- ===== Small Graph with Curve on Lower-Right of Sheet ===== -->
+  <polygon id="folio-chart-bg" points="376,368 420,346 466,369 422,391" fill="#EFE4D2"/>
+  <!-- Isometric Axes -->
+  <polyline id="folio-chart-axes" points="419,349 381,368 422,389" fill="none" stroke="#2B2B2B" stroke-width="1.6" stroke-linecap="round"/>
+  <!-- Subtle Grid Lines -->
+  <line id="folio-chart-g1" x1="394" y1="361" x2="435" y2="382" stroke="#8E8A84" stroke-width="0.7" stroke-opacity="0.55"/>
+  <line id="folio-chart-g2" x1="407" y1="355" x2="448" y2="376" stroke="#8E8A84" stroke-width="0.7" stroke-opacity="0.55"/>
+  <!-- Scientific Curve (Guinda Peak & Ámbar Baseline Fit) -->
+  <polyline id="folio-chart-curve-1" points="387,368 401,363 414,354 425,355 436,366 452,374" fill="none" stroke="#7A1F45" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline id="folio-chart-curve-2" points="385,370 406,366 428,371 449,377" fill="none" stroke="#C98A2B" stroke-width="1.5" stroke-linecap="round"/>
+
+  <!-- Lower-Left Grey Ruling Lines Beside Graph -->
+  <polygon id="folio-line-4" points="322,340 368,363 364,365 318,342" fill="#8E8A84"/>
+  <polygon id="folio-line-5" points="313,345 359,368 355,370 309,347" fill="#8E8A84"/>
+  <polygon id="folio-line-6" points="304,350 350,373 346,375 300,352" fill="#9A9690"/>
+  <polygon id="folio-line-7" points="295,355 331,373 327,375 291,357" fill="#C98A2B"/>
+
+  <!-- ==================== 3. EYEGLASSES / ANTEOJOS (Back-Right) ==================== -->
+  <!-- Eyeglasses Shadow -->
+  <polygon id="folio-glass-shadow" points="442,258 518,220 562,242 486,280" fill="#2B2B2B" fill-opacity="0.16"/>
+
+  <!-- Left & Right Temple Arms (Folded Angled Backwards) -->
+  <polygon id="folio-arm-l" points="446,246 488,214 493,216 451,248" fill="#2B2B2B"/>
+  <polygon id="folio-arm-r" points="496,271 538,239 543,241 501,273" fill="#1E1E1E"/>
+  <!-- Temple Tips (Guinda Accents) -->
+  <polygon id="folio-arm-tip-l" points="482,218 488,214 493,216 487,220" fill="#7A1F45"/>
+  <polygon id="folio-arm-tip-r" points="532,243 538,239 543,241 537,245" fill="#7A1F45"/>
+
+  <!-- Left Lens Frame (Hexagonal Low-Poly Rim in Tinta) -->
+  <polygon id="folio-frame-l-out" points="444,248 462,239 476,246 474,258 456,267 442,260" fill="#2B2B2B"/>
+  <!-- Left Lens Glass (Translucent Arena/Grey Tint + Crisp Facet Glint) -->
+  <polygon id="folio-lens-l" points="448,250 462,243 472,248 470,256 456,263 446,258" fill="#FAF3E6" fill-opacity="0.72"/>
+  <polygon id="folio-lens-l-glint" points="452,248 460,244 463,246 455,254" fill="#FFFFFF" fill-opacity="0.45"/>
+
+  <!-- Nose Bridge (Ámbar Metal Arch) -->
+  <polygon id="folio-bridge" points="474,249 484,254 482,258 472,253" fill="#C98A2B"/>
+
+  <!-- Right Lens Frame (Hexagonal Low-Poly Rim in Tinta) -->
+  <polygon id="folio-frame-r-out" points="482,255 500,246 514,253 512,265 494,274 480,267" fill="#2B2B2B"/>
+  <!-- Right Lens Glass -->
+  <polygon id="folio-lens-r" points="486,257 500,250 510,255 508,263 494,270 484,265" fill="#FAF3E6" fill-opacity="0.72"/>
+  <polygon id="folio-lens-r-glint" points="490,255 498,251 501,253 493,261" fill="#FFFFFF" fill-opacity="0.45"/>
+
+  <!-- ==================== 4. FOUNTAIN PEN / PLUMA ESTILOGRÁFICA (Foreground Right) ==================== -->
+  <!-- Pen Drop Shadow -->
+  <polygon id="folio-pen-shadow" points="444,414 548,362 560,368 456,420" fill="#2B2B2B" fill-opacity="0.18"/>
+
+  <!-- Fountain Pen Barrel (Faceted Hexagonal Guinda & Tinta Body) -->
+  <polygon id="folio-pen-top" points="468,396 544,358 549,361 473,399" fill="#88244E"/>
+  <polygon id="folio-pen-side" points="473,399 549,361 551,366 475,404" fill="#5A1532"/>
+  <!-- Barrel End Finial (Tinta) -->
+  <polygon id="folio-pen-end" points="544,358 552,355 556,358 549,361" fill="#2B2B2B"/>
+  <!-- Gold / Ámbar Center Ring & Clip -->
+  <polygon id="folio-pen-ring" points="502,379 507,376 513,381 508,384" fill="#C98A2B"/>
+  <polygon id="folio-pen-clip" points="512,372 540,358 542,360 514,374" fill="#C98A2B"/>
+  <!-- Grip Section (Tinta Taper) -->
+  <polygon id="folio-pen-grip-t" points="456,403 468,396 473,399 460,406" fill="#2B2B2B"/>
+  <polygon id="folio-pen-grip-s" points="460,406 473,399 475,404 462,409" fill="#1E1E1E"/>
+  <!-- Fountain Pen Polygonal Nib (Plumilla Estilográfica in Ámbar with Breather Hole) -->
+  <polygon id="folio-nib-l" points="440,413 456,403 460,406" fill="#E3A842"/>
+  <polygon id="folio-nib-r" points="440,413 460,406 462,409" fill="#C98A2B"/>
+  <polygon id="folio-nib-slit" points="442,412 452,407 453,408 443,413" fill="#2B2B2B"/>
+
+  <!-- Uncapped Pen Cap Resting Nearby (Top-Right Accent) -->
+  <polygon id="folio-cap-shadow" points="548,308 588,288 598,293 558,313" fill="#2B2B2B" fill-opacity="0.16"/>
+  <polygon id="folio-cap-top" points="546,302 582,284 588,287 552,305" fill="#2B2B2B"/>
+  <polygon id="folio-cap-side" points="552,305 588,287 590,292 554,310" fill="#1E1E1E"/>
+  <polygon id="folio-cap-band" points="546,302 551,299 557,303 552,306" fill="#C98A2B"/>
+</svg>

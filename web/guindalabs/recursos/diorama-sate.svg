@@ -1,0 +1,244 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" id="sate-root">
+  <!-- Ground Drop Shadow -->
+  <polygon id="sate-ground-shadow-outer" points="400,565 110,418 400,275 690,418" fill="#2B2B2B" fill-opacity="0.14"/>
+  <polygon id="sate-ground-shadow-inner" points="400,552 130,416 400,285 670,416" fill="#2B2B2B" fill-opacity="0.10"/>
+
+  <!-- Isometric Cutaway Block: Bottom Layer (Tinta #2B2B2B) -->
+  <polygon id="sate-strata-b-l1" points="130,382 400,518 400,545 130,409" fill="#2B2B2B"/>
+  <polygon id="sate-strata-b-l2" points="130,382 265,450 265,477 130,409" fill="#232323"/>
+  <polygon id="sate-strata-b-l3" points="265,450 400,518 400,545 265,477" fill="#323232"/>
+  <polygon id="sate-strata-b-r1" points="400,518 670,382 670,409 400,545" fill="#1E1E1E"/>
+  <polygon id="sate-strata-b-r2" points="400,518 535,450 535,477 400,545" fill="#252525"/>
+
+  <!-- Isometric Cutaway Block: Middle Layer (Guinda #7A1F45) -->
+  <polygon id="sate-strata-m-l1" points="130,352 400,488 400,518 130,382" fill="#7A1F45"/>
+  <polygon id="sate-strata-m-l2" points="130,352 220,397 220,427 130,382" fill="#68193A"/>
+  <polygon id="sate-strata-m-l3" points="220,397 310,442 310,472 220,427" fill="#7A1F45"/>
+  <polygon id="sate-strata-m-l4" points="310,442 400,488 400,518 310,472" fill="#88244E"/>
+  <polygon id="sate-strata-m-r1" points="400,488 670,352 670,382 400,518" fill="#5A1532"/>
+  <polygon id="sate-strata-m-r2" points="490,442 580,397 580,427 490,472" fill="#661839"/>
+
+  <!-- Isometric Cutaway Block: Sub-Surface Layer (Gris Piedra #8E8A84) -->
+  <polygon id="sate-strata-s-l1" points="130,330 400,466 400,488 130,352" fill="#8E8A84"/>
+  <polygon id="sate-strata-s-l2" points="130,330 265,398 265,420 130,352" fill="#9A9690"/>
+  <polygon id="sate-strata-s-r1" points="400,466 670,330 670,352 400,488" fill="#75716C"/>
+  <polygon id="sate-strata-s-r2" points="535,398 670,330 670,352 535,420" fill="#6B6863"/>
+
+  <!-- Embedded Accent Traces in Strata -->
+  <polygon id="sate-strata-acc-1" points="180,377 195,385 195,391 180,383" fill="#C98A2B"/>
+  <polygon id="sate-strata-acc-2" points="245,410 285,430 285,435 245,415" fill="#C98A2B"/>
+  <polygon id="sate-strata-acc-3" points="455,460 505,435 505,441 455,466" fill="#C98A84" fill-opacity="0.35"/>
+  <polygon id="sate-strata-acc-4" points="545,415 575,400 575,406 545,421" fill="#C98A2B"/>
+
+  <!-- Isometric Cutaway Block: Desk Top Slab (Arena #E9DCC6 Low-Poly Facets) -->
+  <polygon id="sate-slab-base" points="130,312 400,176 670,312 400,448" fill="#E9DCC6"/>
+  <polygon id="sate-slab-f1" points="130,312 265,244 400,312 265,380" fill="#EFE4D2"/>
+  <polygon id="sate-slab-f2" points="265,244 400,176 535,244 400,312" fill="#F3E9D8"/>
+  <polygon id="sate-slab-f3" points="400,312 535,244 670,312 535,380" fill="#E5D7BF"/>
+  <polygon id="sate-slab-f4" points="265,380 400,312 535,380 400,448" fill="#DFD0B7"/>
+  <!-- Top Slab Rim -->
+  <polygon id="sate-slab-rim-l" points="130,312 400,448 400,466 130,330" fill="#D8C8AE"/>
+  <polygon id="sate-slab-rim-r" points="400,448 670,312 670,330 400,466" fill="#C4B399"/>
+
+  <!-- Subtle Desk Mat Strip -->
+  <polygon id="sate-mat-outer" points="240,348 395,270 525,335 370,413" fill="#8E8A84" fill-opacity="0.14"/>
+  <polygon id="sate-mat-inner" points="246,348 395,273 519,335 370,410" fill="#E9DCC6" fill-opacity="0.45"/>
+
+  <!-- ==================== 1. TILTED CURRICULUM MAP BOARD (Back-Center / Left) ==================== -->
+  <!-- Board Drop Shadow -->
+  <polygon id="sate-board-shadow" points="235,304 425,209 470,232 280,327" fill="#2B2B2B" fill-opacity="0.18"/>
+  <!-- Rear Support Struts -->
+  <polygon id="sate-strut-l" points="270,210 282,204 295,268 283,274" fill="#5E5B57"/>
+  <polygon id="sate-strut-r" points="385,152 397,146 410,210 398,216" fill="#5E5B57"/>
+
+  <!-- Board Back Thickness & Side Edges -->
+  <polygon id="sate-board-back" points="232,204 416,112 440,214 256,306" fill="#2B2B2B"/>
+  <polygon id="sate-board-top-rim" points="232,204 416,112 424,116 240,208" fill="#424242"/>
+  <polygon id="sate-board-left-rim" points="232,204 240,208 264,310 256,306" fill="#323232"/>
+  <!-- Board Front Frame -->
+  <polygon id="sate-board-frame" points="240,208 424,116 448,218 264,310" fill="#2B2B2B"/>
+  <polygon id="sate-board-bottom-ledge" points="264,310 448,218 454,221 270,313" fill="#7A1F45"/>
+
+  <!-- Board Recessed Arena Canvas (Faceted) -->
+  <polygon id="sate-canvas-base" points="248,211 418,126 439,215 269,300" fill="#FAF3E6"/>
+  <polygon id="sate-canvas-facet" points="248,211 333,168 354,257 269,300" fill="#F4EAD8"/>
+
+  <!-- Semester Column Header Strips (4 Semesters) -->
+  <polygon id="sate-sem-hdr-1" points="256,213 288,197 290,204 258,220" fill="#7A1F45"/>
+  <polygon id="sate-sem-hdr-2" points="298,192 330,176 332,183 300,199" fill="#7A1F45"/>
+  <polygon id="sate-sem-hdr-3" points="340,171 372,155 374,162 342,178" fill="#8E8A84"/>
+  <polygon id="sate-sem-hdr-4" points="382,150 414,134 416,141 384,157" fill="#C98A2B"/>
+
+  <!-- Subtle Column Divider Lines -->
+  <line id="sate-col-div-1" x1="294" y1="195" x2="311" y2="269" stroke="#D8C8AE" stroke-width="1"/>
+  <line id="sate-col-div-2" x1="336" y1="174" x2="353" y2="248" stroke="#D8C8AE" stroke-width="1"/>
+  <line id="sate-col-div-3" x1="378" y1="153" x2="395" y2="227" stroke="#D8C8AE" stroke-width="1"/>
+
+  <!-- Prerequisite Arrows Connecting Semester Blocks -->
+  <!-- Sem 1 to Sem 2 -->
+  <polyline id="sate-arr-1" points="292,216 303,210" fill="none" stroke="#2B2B2B" stroke-width="1.8"/>
+  <polygon id="sate-arr-1-head" points="301,208 306,209 302,214" fill="#2B2B2B"/>
+  <polyline id="sate-arr-2" points="297,239 308,233" fill="none" stroke="#2B2B2B" stroke-width="1.8"/>
+  <polygon id="sate-arr-2-head" points="306,231 311,232 307,237" fill="#2B2B2B"/>
+  <polyline id="sate-arr-3" points="293,219 299,227 308,232" fill="none" stroke="#7A1F45" stroke-width="1.5"/>
+
+  <!-- Sem 2 to Sem 3 -->
+  <polyline id="sate-arr-4" points="334,195 345,189" fill="none" stroke="#2B2B2B" stroke-width="1.8"/>
+  <polygon id="sate-arr-4-head" points="343,187 348,188 344,193" fill="#2B2B2B"/>
+  <polyline id="sate-arr-5" points="339,218 350,212" fill="none" stroke="#C98A2B" stroke-width="1.8"/>
+  <polygon id="sate-arr-5-head" points="348,210 353,211 349,216" fill="#C98A2B"/>
+  <polyline id="sate-arr-6" points="344,241 355,235" fill="none" stroke="#2B2B2B" stroke-width="1.8"/>
+  <polygon id="sate-arr-6-head" points="353,233 358,234 354,239" fill="#2B2B2B"/>
+
+  <!-- Sem 3 to Sem 4 -->
+  <polyline id="sate-arr-7" points="376,174 387,168" fill="none" stroke="#7A1F45" stroke-width="1.8"/>
+  <polygon id="sate-arr-7-head" points="385,166 390,167 386,172" fill="#7A1F45"/>
+  <polyline id="sate-arr-8" points="381,197 392,191" fill="none" stroke="#C98A2B" stroke-width="1.8"/>
+  <polygon id="sate-arr-8-head" points="390,189 395,190 391,195" fill="#C98A2B"/>
+  <polyline id="sate-arr-9" points="386,220 393,205 396,196" fill="none" stroke="#2B2B2B" stroke-width="1.5"/>
+
+  <!-- Curriculum Grid Blocks (4 columns x 3 rows, 3D raised tiles) -->
+  <!-- Column 1 (Completed - Guinda & Ámbar) -->
+  <polygon id="sate-blk-1-1-sd" points="261,226 293,210 296,223 264,239" fill="#5A1532"/>
+  <polygon id="sate-blk-1-1" points="259,225 291,209 294,222 262,238" fill="#7A1F45"/>
+  <polygon id="sate-blk-1-2-sd" points="266,249 298,233 301,246 269,262" fill="#9E6A1E"/>
+  <polygon id="sate-blk-1-2" points="264,248 296,232 299,245 267,261" fill="#C98A2B"/>
+  <polygon id="sate-blk-1-3-sd" points="271,272 303,256 306,269 274,285" fill="#5A1532"/>
+  <polygon id="sate-blk-1-3" points="269,271 301,255 304,268 272,284" fill="#88244E"/>
+
+  <!-- Column 2 (Active - Guinda, Ámbar, Gris) -->
+  <polygon id="sate-blk-2-1-sd" points="303,205 335,189 338,202 306,218" fill="#5A1532"/>
+  <polygon id="sate-blk-2-1" points="301,204 333,188 336,201 304,217" fill="#7A1F45"/>
+  <polygon id="sate-blk-2-2-sd" points="308,228 340,212 343,225 311,241" fill="#9E6A1E"/>
+  <polygon id="sate-blk-2-2" points="306,227 338,211 341,224 309,240" fill="#C98A2B"/>
+  <polygon id="sate-blk-2-3-sd" points="313,251 345,235 348,248 316,264" fill="#5E5B57"/>
+  <polygon id="sate-blk-2-3" points="311,250 343,234 346,247 314,263" fill="#8E8A84"/>
+
+  <!-- Column 3 (Planned - Ámbar, Gris, Arena Oscura) -->
+  <polygon id="sate-blk-3-1-sd" points="345,184 377,168 380,181 348,197" fill="#9E6A1E"/>
+  <polygon id="sate-blk-3-1" points="343,183 375,167 378,180 346,196" fill="#C98A2B"/>
+  <polygon id="sate-blk-3-2-sd" points="350,207 382,191 385,204 353,220" fill="#5E5B57"/>
+  <polygon id="sate-blk-3-2" points="348,206 380,190 383,203 351,219" fill="#8E8A84"/>
+  <polygon id="sate-blk-3-3-sd" points="355,230 387,214 390,227 358,243" fill="#B8A890"/>
+  <polygon id="sate-blk-3-3" points="353,229 385,213 388,226 356,242" fill="#D8C8AE"/>
+
+  <!-- Column 4 (Capstone Semester - Tinta, Guinda, Arena) -->
+  <polygon id="sate-blk-4-1-sd" points="387,163 419,147 422,160 390,176" fill="#1E1E1E"/>
+  <polygon id="sate-blk-4-1" points="385,162 417,146 420,159 388,175" fill="#2B2B2B"/>
+  <polygon id="sate-blk-4-2-sd" points="392,186 424,170 427,183 395,199" fill="#5A1532"/>
+  <polygon id="sate-blk-4-2" points="390,185 422,169 425,182 393,198" fill="#7A1F45"/>
+  <polygon id="sate-blk-4-3-sd" points="397,209 429,193 432,206 400,222" fill="#B8A890"/>
+  <polygon id="sate-blk-4-3" points="395,208 427,192 430,205 398,221" fill="#D8C8AE"/>
+
+  <!-- ==================== 2. GOAL FLAG / BANDERITA DE META (Back-Right) ==================== -->
+  <!-- Flag Base Shadow -->
+  <polygon id="sate-flag-shadow" points="468,262 508,242 536,256 496,276" fill="#2B2B2B" fill-opacity="0.18"/>
+  <!-- Pedestal Step 1 (Tinta Hexagonal Prism) -->
+  <polygon id="sate-ped-1-top" points="475,250 495,240 518,246 522,256 502,266 479,260" fill="#3A3A3A"/>
+  <polygon id="sate-ped-1-l" points="475,250 479,260 502,266 502,274 479,268 475,258" fill="#2B2B2B"/>
+  <polygon id="sate-ped-1-r" points="502,266 522,256 522,264 502,274" fill="#1E1E1E"/>
+  <!-- Pedestal Step 2 (Ámbar Collar) -->
+  <polygon id="sate-ped-2-top" points="485,245 497,239 510,243 512,249 500,255 487,251" fill="#D99B38"/>
+  <polygon id="sate-ped-2-side" points="487,251 500,255 512,249 512,255 500,261 487,257" fill="#C98A2B"/>
+  <!-- Flagpole (Crisp Faceted Mast) -->
+  <polygon id="sate-pole-l" points="497,138 500,139 500,247 497,246" fill="#9E9A94"/>
+  <polygon id="sate-pole-r" points="500,139 503,138 503,246 500,247" fill="#6F6C67"/>
+  <!-- Pole Finial (Ámbar Diamond) -->
+  <polygon id="sate-finial-l" points="500,127 495,134 500,139" fill="#E3A842"/>
+  <polygon id="sate-finial-r" points="500,127 505,134 500,139" fill="#C98A2B"/>
+  <!-- Low-Poly Pennant / Banderita (Faceted Wave in Guinda & Ámbar) -->
+  <polygon id="sate-flag-f1" points="503,140 535,152 532,175 503,167" fill="#88244E"/>
+  <polygon id="sate-flag-f2" points="535,152 566,147 548,167 532,175" fill="#7A1F45"/>
+  <polygon id="sate-flag-f3" points="566,147 575,158 548,167" fill="#5A1532"/>
+  <polygon id="sate-flag-stripe" points="503,151 534,161 533,166 503,156" fill="#C98A2B"/>
+
+  <!-- Path Milestones on Desk Leading from Schedule to Goal Flag -->
+  <polygon id="sate-step-1" points="454,296 464,291 471,295 461,300" fill="#C98A2B"/>
+  <polygon id="sate-step-2" points="470,282 480,277 487,281 477,286" fill="#7A1F45"/>
+
+  <!-- ==================== 3. WEEKLY SCHEDULE PAD (Foreground Center) ==================== -->
+  <!-- Pad Shadow -->
+  <polygon id="sate-pad-shadow" points="315,365 425,310 518,356 408,411" fill="#2B2B2B" fill-opacity="0.17"/>
+  <!-- Pad Cardboard Backing & Thickness -->
+  <polygon id="sate-pad-side-l" points="312,354 404,400 404,407 312,361" fill="#C4B399"/>
+  <polygon id="sate-pad-side-r" points="404,400 510,347 510,354 404,407" fill="#A89880"/>
+  <!-- Top Sheet of Weekly Planner -->
+  <polygon id="sate-pad-top" points="312,354 418,301 510,347 404,400" fill="#FAF3E6"/>
+  <polygon id="sate-pad-top-f2" points="358,377 418,301 510,347 404,400" fill="#F4EAD8"/>
+  <!-- Top Binding Spine (Tinta) -->
+  <polygon id="sate-pad-spine" points="312,354 418,301 428,306 322,359" fill="#2B2B2B"/>
+  <!-- 5 Day Column Headers (Mon-Fri) -->
+  <polygon id="sate-day-1" points="330,358 346,350 352,353 336,361" fill="#7A1F45"/>
+  <polygon id="sate-day-2" points="350,348 366,340 372,343 356,351" fill="#7A1F45"/>
+  <polygon id="sate-day-3" points="370,338 386,330 392,333 376,341" fill="#7A1F45"/>
+  <polygon id="sate-day-4" points="390,328 406,320 412,323 396,331" fill="#7A1F45"/>
+  <polygon id="sate-day-5" points="410,318 426,310 432,313 416,321" fill="#C98A2B"/>
+
+  <!-- Weekly Grid Lines -->
+  <line id="sate-wgrid-1" x1="354" y1="354" x2="416" y2="385" stroke="#D8C8AE" stroke-width="0.9"/>
+  <line id="sate-wgrid-2" x1="374" y1="344" x2="436" y2="375" stroke="#D8C8AE" stroke-width="0.9"/>
+  <line id="sate-wgrid-3" x1="394" y1="334" x2="456" y2="365" stroke="#D8C8AE" stroke-width="0.9"/>
+  <line id="sate-wgrid-4" x1="414" y1="324" x2="476" y2="355" stroke="#D8C8AE" stroke-width="0.9"/>
+
+  <!-- Raised Class Time-Blocks on Weekly Calendar -->
+  <!-- Day 1 Blocks -->
+  <polygon id="sate-cls-1a" points="342,364 356,357 368,363 354,370" fill="#7A1F45"/>
+  <polygon id="sate-cls-1b" points="364,375 378,368 390,374 376,381" fill="#8E8A84"/>
+  <!-- Day 2 Blocks -->
+  <polygon id="sate-cls-2a" points="370,358 384,351 400,359 386,366" fill="#C98A2B"/>
+  <!-- Day 3 Blocks -->
+  <polygon id="sate-cls-3a" points="382,344 396,337 408,343 394,350" fill="#7A1F45"/>
+  <polygon id="sate-cls-3b" points="404,355 418,348 432,355 418,362" fill="#2B2B2B"/>
+  <!-- Day 4 Blocks -->
+  <polygon id="sate-cls-4a" points="410,338 424,331 440,339 426,346" fill="#C98A2B"/>
+  <!-- Day 5 Blocks -->
+  <polygon id="sate-cls-5a" points="422,324 436,317 450,324 436,331" fill="#88244E"/>
+  <polygon id="sate-cls-5b" points="446,336 460,329 474,336 460,343" fill="#8E8A84"/>
+
+  <!-- Drafting Marker Pen Resting Next to Weekly Schedule -->
+  <polygon id="sate-pen-body" points="436,406 482,383 486,385 440,408" fill="#2B2B2B"/>
+  <polygon id="sate-pen-cap" points="436,406 450,399 454,401 440,408" fill="#7A1F45"/>
+  <polygon id="sate-pen-tip" points="482,383 489,382 486,385" fill="#C98A2B"/>
+
+  <!-- ==================== 4. FACETED STUDENT BACKPACK / MOCHILA (Right) ==================== -->
+  <!-- Backpack Shadow -->
+  <polygon id="sate-bag-shadow" points="496,326 560,294 616,322 552,354" fill="#2B2B2B" fill-opacity="0.20"/>
+
+  <!-- Shoulder Straps (Peeking Behind/Left) -->
+  <polygon id="sate-strap-1" points="505,274 514,270 512,318 503,322" fill="#2B2B2B"/>
+  <polygon id="sate-strap-2" points="522,265 531,261 529,308 520,312" fill="#1E1E1E"/>
+
+  <!-- Backpack Main Body (Low-Poly Guinda Facets) -->
+  <!-- Left Side Panel -->
+  <polygon id="sate-bag-left-1" points="512,266 544,282 544,334 512,318" fill="#7A1F45"/>
+  <polygon id="sate-bag-left-2" points="512,266 528,274 528,326 512,318" fill="#88244E"/>
+  <!-- Bottom Base Trim (Tinta Leather Reinforcement) -->
+  <polygon id="sate-bag-base-l" points="512,310 544,326 544,336 512,320" fill="#2B2B2B"/>
+  <polygon id="sate-bag-base-r" points="544,326 588,304 588,314 544,336" fill="#1E1E1E"/>
+
+  <!-- Front-Right Main Face -->
+  <polygon id="sate-bag-front" points="544,282 588,260 588,306 544,328" fill="#5A1532"/>
+  <!-- Top Dome / Flap of Backpack -->
+  <polygon id="sate-bag-dome-l" points="512,266 552,246 562,256 544,282" fill="#8B244F"/>
+  <polygon id="sate-bag-dome-r" points="552,246 584,250 588,260 544,282" fill="#68193A"/>
+  <polygon id="sate-bag-dome-top" points="526,254 552,241 576,249 548,263" fill="#962856"/>
+
+  <!-- Top Grab Loop Handle -->
+  <polygon id="sate-bag-handle" points="538,246 554,238 559,241 543,249" fill="#2B2B2B"/>
+
+  <!-- Front Outer Pocket (Arena Canvas Contrast Pocket) -->
+  <polygon id="sate-pkt-top" points="548,292 582,275 592,280 558,297" fill="#EFE4D2"/>
+  <polygon id="sate-pkt-l" points="548,292 558,297 558,322 548,317" fill="#DFD0B7"/>
+  <polygon id="sate-pkt-r" points="558,297 592,280 592,305 558,322" fill="#C4B399"/>
+  <!-- Zipper Strip & Ámbar Buckle Clasp -->
+  <polygon id="sate-pkt-zip" points="556,294 588,278 590,280 558,296" fill="#2B2B2B"/>
+  <polygon id="sate-buckle-1" points="569,282 576,278 576,288 569,292" fill="#C98A2B"/>
+
+  <!-- Side Pocket with Rolled Map / Ruler Sticking Out -->
+  <polygon id="sate-tube" points="576,254 586,249 592,253 582,258" fill="#FAF3E6"/>
+  <polygon id="sate-tube-band" points="579,255 587,251 589,253 581,257" fill="#C98A2B"/>
+
+  <!-- Foreground Micro-Details: Sticky Note Tabs on Left Corner -->
+  <polygon id="sate-tab-1" points="212,334 232,324 246,331 226,341" fill="#C98A2B"/>
+  <polygon id="sate-tab-2" points="228,344 248,334 262,341 242,351" fill="#7A1F45"/>
+</svg>
