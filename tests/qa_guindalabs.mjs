@@ -10,7 +10,7 @@ const out = path.resolve('capturas-portada');
 await mkdir(out, {recursive:true});
 const browser = await chromium.launch({headless:true});
 try {
-  for (const viewport of [{width:1440,height:900,label:'1440x900'},{width:375,height:812,label:'375x812'}]) {
+  for (const viewport of [{width:1440,height:900,label:'1440x900'},{width:1024,height:768,label:'1024x768'},{width:768,height:1024,label:'768x1024'},{width:375,height:812,label:'375x812'}]) {
     for (const theme of ['light','dark']) {
       const page = await browser.newPage({viewport:{width:viewport.width,height:viewport.height},colorScheme:theme});
       const errors=[];
@@ -29,6 +29,9 @@ try {
       assert.equal(await page.locator('.vista-real img').count(),3,'capturas reales en los tres productos');
       await page.waitForFunction(()=>[...document.querySelectorAll('.vista-real img')].every(x=>x.complete&&x.naturalWidth>0));
       assert.equal(await page.locator('header nav a[href="#institucion"]').count(),1,'institución con el mismo estilo del menú');
+      assert.equal(await page.locator('header nav a[href="#aula"]').evaluate(el=>getComputedStyle(el).whiteSpace),'nowrap','AULA-C no se parte');
+      assert.equal(await page.locator('header nav a[href="#institucion"]').evaluate(el=>getComputedStyle(el).whiteSpace),'nowrap','Para la institución no se parte');
+      assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true,'sin desbordamiento horizontal de página');
       assert.equal(await page.locator('.producto .miniatura strong').count(),0,'sin estado duplicado bajo el diorama');
       assert.equal(await page.locator('.producto img').evaluateAll(xs=>xs.every(x=>x.complete&&x.naturalWidth>0)),true,'dioramas disponibles');
       const links=await page.locator('a[href]').evaluateAll(xs=>xs.map(a=>a.href));
@@ -43,6 +46,8 @@ try {
           assert.equal(new Set(widths).size,1,`${selector}: anchos iguales`);
         }
       }
+      if(viewport.width>=900) assert.equal(await page.locator('#estudios a').evaluateAll(xs=>new Set(xs.map(x=>Math.round(x.getBoundingClientRect().top))).size),1,'AULA-C ocupa una fila de cuatro tarjetas');
+      if(viewport.width===768) assert.equal(await page.locator('#estudios a').evaluateAll(xs=>new Set(xs.map(x=>Math.round(x.getBoundingClientRect().top))).size),2,'AULA-C se acomoda en dos filas de dos');
       for(const href of links.filter(h=>new URL(h).origin===new URL(base).origin&&!h.includes('/prueba/aula-c/'))) {
         // El servidor local sirve el contenido de /prueba/ desde su raíz.
         const localHref=href.replace('/prueba/','/');

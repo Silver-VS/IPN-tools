@@ -1,12 +1,13 @@
 {
   "aula": "/prueba/aula-c/",
+  "unidades": ["UPIITA", "UPIBI"],
   "productos": [
     {
       "id": "sate",
       "nombre": "SATE",
       "url": "../sate/index.html",
       "figura": "diorama-sate.svg",
-      "texto": "Consulta tu mapa curricular y arma horarios para UPIITA, ESCOM y UPIBI.",
+      "texto": "Consulta tu mapa curricular y arma horarios para {unidades}.",
       "captura": "captura-sate.png"
     },
     {
@@ -56,19 +57,16 @@
     {
       "nombre": "Horarios",
       "url": "../horarios.html",
-      "figura": "diorama-sate.svg",
       "texto": "Elige unidad y arma una semana sin traslapes"
     },
     {
       "nombre": "Cupos",
       "url": "../sate/index.html?vista=cupos",
-      "figura": "diorama-sate.svg",
       "texto": "Consulta lugares disponibles"
     },
     {
       "nombre": "Guía",
       "url": "../sate/index.html?sateGuia=1#/upiita/guia",
-      "figura": "diorama-sate.svg",
       "texto": "Encuentra orientación y trámites"
     }
   ]
