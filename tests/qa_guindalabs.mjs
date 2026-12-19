@@ -20,9 +20,15 @@ try {
       assert.equal(response.status(),200);
       assert.equal(await page.locator('h1').innerText(),'Herramientas para planear tu trayectoria, escribir tus reportes y aprender haciendo, sin instalar nada');
       assert.equal(await page.locator('.producto').count(),3);
+      assert.equal(await page.locator('.producto .estado').count(),0,'solo los productos en preparación llevan estado');
+      assert.equal(await page.locator('.hero p').count(),0,'el titular queda sin subtítulo redundante');
+      assert.equal(await page.locator('#sate-links a').count(),3);
       assert.equal(await page.locator('#estudios a').count(),4);
       assert.deepEqual(await page.locator('#estudios a b').allTextContents(),['Laboratorios','Estudio LaTeX','Estudio Octave','Clases']);
       assert.equal(await page.locator('#estudios a img').count(),4);
+      assert.equal(await page.locator('.vista-real img').count(),3,'capturas reales en los tres productos');
+      await page.waitForFunction(()=>[...document.querySelectorAll('.vista-real img')].every(x=>x.complete&&x.naturalWidth>0));
+      assert.equal(await page.locator('header nav a[href="#institucion"]').count(),1,'institución con el mismo estilo del menú');
       assert.equal(await page.locator('.producto .miniatura strong').count(),0,'sin estado duplicado bajo el diorama');
       assert.equal(await page.locator('.producto img').evaluateAll(xs=>xs.every(x=>x.complete&&x.naturalWidth>0)),true,'dioramas disponibles');
       const links=await page.locator('a[href]').evaluateAll(xs=>xs.map(a=>a.href));
@@ -44,6 +50,13 @@ try {
         assert.ok(res.status()<400,`${href} -> ${res.status()}`);
       }
       await page.evaluate(t=>{document.documentElement.dataset.theme=t},theme);
+      assert.equal(await page.locator('#tema').getAttribute('aria-label'),`Cambiar a tema ${theme==='light'?'oscuro':'claro'}`);
+      assert.equal(await page.locator('#tema').getAttribute('aria-pressed'),String(theme==='dark'));
+      await page.locator('#tema').click();
+      assert.equal(await page.locator('#tema').getAttribute('aria-pressed'),String(theme!=='dark'),'el interruptor cambia de tema');
+      await page.locator('#tema').click();
+      const gap=await page.evaluate(()=>Math.round(document.documentElement.scrollHeight-document.querySelector('footer').getBoundingClientRect().bottom));
+      assert.ok(gap<=1,`sin hueco después del pie: ${gap}px`);
       await page.screenshot({path:path.join(out,`${viewport.label}-${theme}.png`),fullPage:true});
       assert.deepEqual(errors,[],`${viewport.label} ${theme}: errores de consola`);
       await page.close();

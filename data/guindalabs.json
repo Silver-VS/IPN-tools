@@ -6,8 +6,8 @@
       "nombre": "SATE",
       "url": "../sate/index.html",
       "figura": "diorama-sate.svg",
-      "texto": "Consulta tu mapa curricular y arma horarios para UPIITA y UPIBI.",
-      "estado": "Disponible"
+      "texto": "Consulta tu mapa curricular y arma horarios para UPIITA, ESCOM y UPIBI.",
+      "captura": "captura-sate.png"
     },
     {
       "id": "aula",
@@ -15,7 +15,7 @@
       "url": "aula",
       "figura": "diorama-lab-fisicoquimica.svg",
       "texto": "Aprende haciendo: explora el laboratorio, calcula y compara en el navegador.",
-      "estado": "Disponible"
+      "captura": "captura-aula-c.png"
     },
     {
       "id": "folio",
@@ -23,7 +23,7 @@
       "url": "folio-doc/",
       "figura": "diorama-folio.svg",
       "texto": "Redacta reportes científicos en un documento tipo Word con cálculos y citas.",
-      "estado": "Disponible"
+      "captura": "captura-folio.png"
     }
   ],
   "estudios": [
@@ -56,16 +56,19 @@
     {
       "nombre": "Horarios",
       "url": "../horarios.html",
+      "figura": "diorama-sate.svg",
       "texto": "Elige unidad y arma una semana sin traslapes"
     },
     {
       "nombre": "Cupos",
       "url": "../sate/index.html?vista=cupos",
+      "figura": "diorama-sate.svg",
       "texto": "Consulta lugares disponibles"
     },
     {
       "nombre": "Guía",
       "url": "../sate/index.html?sateGuia=1#/upiita/guia",
+      "figura": "diorama-sate.svg",
       "texto": "Encuentra orientación y trámites"
     }
   ]
