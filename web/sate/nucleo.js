@@ -1225,7 +1225,7 @@ document.addEventListener('click',e=>{
   if(d.fmover){const otro=planAsignado(d.fmover);if(otro!=null)conSim(usaSim('sugg'),()=>conPlan(()=>toggleBox0(d.fmover,true),1-otro));return}
   if(d.mview){S.mview=d.mview;store.set('mview',S.mview);renderTray();return}
   if(d.cview){S.cview=d.cview;store.set('cview',S.cview);renderCal();return}
-  if(t.id==='b-filt'){const f=t.closest('.filter-rows');f.classList.toggle('open');t.setAttribute('aria-expanded',String(f.classList.contains('open')));return}
+  if(t.id==='b-filt'){const f=$('#filters');f.classList.toggle('open');t.setAttribute('aria-expanded',String(f.classList.contains('open')));return}
   if(t.id==='b-mobnote'){store.set('mobnote',1);$('#mobnote').hidden=true;return}
   if(d.tab){SATE.ir(d.tab==='hor'?'horarios':'mapa')}
   else if(d.per){S.per=d.per;store.set('per',S.per);S.hover=null;S.chips=[];S.gen=null;render()}

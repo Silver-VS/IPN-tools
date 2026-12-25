@@ -9,6 +9,12 @@ const shell=readFileSync('web/sate/cascaron.html','utf8');
 assert.ok(!shell.includes('id="f-more"'),'Sin «Más filtros» desplegable');
 for(const id of ['f-turno','f-nivel','f-dia','f-cupo','f-curs','g-from','g-to','d-traslapes','d-traslape-lista','d-activos'])assert.ok(shell.includes('id="'+id+'"'),id+' a la vista');
 assert.ok(!/id="f-turno"[^>]*class="chips"/.test(shell)&&/class="seg" id="f-turno"/.test(shell),'Turno es un segmentado');
+// R47: bloques de la misma altura, Nivel y Día en dos renglones, y el buscador aparte, después del panel.
+const panel=shell.slice(shell.indexOf('id="filtros-panel"'),shell.indexOf('filtros-buscar'));
+assert.equal((panel.match(/class="filtros-bloque"/g)||[]).length,5,'Cinco bloques contiguos');
+assert.ok(!panel.includes('id="f-q"')&&shell.indexOf('id="f-q"')>shell.indexOf('id="filtros-panel"'),'El buscador va debajo del bloque');
+for(const id of ['f-nivel','f-dia'])assert.match(panel,new RegExp('class="chips filtros-matriz" id="'+id+'"'));
+assert.match(src,/--filtros-columnas',Math\.max\(1,Math\.ceil\(n\/2\)\)/,'Siempre dos renglones, sin importar cuántos niveles tenga la unidad');
 assert.ok(!src.includes("createElement('dialog')"),'Sin diálogo de filtros');
 class Nodo{
   constructor(){this.children=[];this.hidden=false;this.dataset={};this.value='';this.checked=false}

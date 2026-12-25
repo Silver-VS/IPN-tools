@@ -328,7 +328,6 @@ a.saes-bm,a.saes-bm:visited,a.saes-bm:hover,.sate-modal__cuerpo a.saes-bm{color:
 .mt-m.nec{border-color:var(--ipn-acento)}.mt-m.nec>span,.mt-m.nec>span b{color:var(--ipn-acento)}
 .mt-m.max{border-color:var(--ipn-ok)}.mt-regla.supera .mt-m.nec{border-color:var(--ch-alert)}.mt-regla.supera .mt-m.nec>span,.mt-regla.supera .mt-m.nec>span b{color:var(--ch-alert)}
 .mt-e{margin:0;font-size:var(--ipn-tamano-s)}
-.kpi-enlace{color:inherit;text-decoration-thickness:1px;text-underline-offset:.15em}
 .eqv-fichas{display:flex;flex-wrap:wrap;gap:var(--ipn-esp-2)}
 .eqv-f{display:inline-flex;flex-wrap:wrap;align-items:baseline;gap:var(--ipn-esp-1);padding:var(--ipn-esp-1) var(--ipn-esp-3);border:1px solid var(--ipn-linea);border-radius:var(--ipn-radio-control);background:var(--ipn-superficie);font-size:var(--ipn-tamano-s)}
 .eqv-f i{font-style:normal;color:var(--ipn-acento);margin:0 var(--ipn-esp-1)}.eqv-f.sin{border-style:dashed}.eqv-f em{font-style:normal;color:var(--ipn-tenue)}
@@ -952,44 +951,44 @@ html[data-vista=cupos] .brand h1{font-size:var(--ipn-tamano-l);line-height:1.25}
     <div class="est-eqv" id="est-eqv" hidden></div>
     <div id="hor-desfase"></div>
     <section class="filters filtros-d" id="filters" aria-label="Filtros">
-      <div class="filter-rows">
-      <button class="btn ftoggle" id="b-filt" type="button" aria-expanded="false" aria-controls="filters">Filtros</button>
-      <div class="field" id="sate-oferta-periodo"><span>Periodo de la oferta</span><div class="seg" role="group" aria-label="Periodo">
-        <button data-per="proximo">Próximo</button><button data-per="actual">Actual</button>
-      </div></div>
-      <div class="field"><span id="f-turno-l" data-htexto="d_turno_titulo">Turno</span><div class="seg" id="f-turno" role="group" aria-labelledby="f-turno-l"></div></div>
-      <div class="field"><span>Nivel</span><div class="chips" id="f-nivel"></div></div>
-      <div class="field"><span>Ver por</span><div class="seg" role="group" aria-label="Agrupar oferta">
-        <button data-view="materia">Materia</button><button data-view="grupo">Grupo</button>
-      </div></div>
-      <div class="filter-options">
-      <div class="field"><span data-htexto="d_dia_titulo">Día</span><div class="chips" id="f-dia" role="group"></div></div>
-      <div class="field" id="g-window"><div class="trange"><label class="field"><span data-htexto="d_entrada"></span><select id="g-from" aria-label="Llegar desde"></select></label><label class="field"><span data-htexto="d_salida"></span><select id="g-to" aria-label="Salir a más tardar"></select></label></div></div>
-      <label class="field"><span>Excluir profesores</span><input type="text" id="g-avoid" list="proflist" autocomplete="off"></label>
-      <label class="check"><input type="checkbox" id="f-curs"> <span data-htexto="d_cursables">Solo cursables</span></label>
-      <label class="check"><input type="checkbox" id="f-want"> <span id="f-want-l">Solo las elegidas en el Mapa curricular</span></label>
-      <div class="filter-check-pair">
-        <label class="check"><input type="checkbox" id="f-cupo"> <span data-htexto="solo_cupo">Solo con cupo</span></label>
-        <label class="check"><input type="checkbox" id="f-done" checked> <span data-htexto="ocultar_acreditadas">Ocultar las ya acreditadas</span></label>
-      </div><small id="f-cupo-ayuda" aria-live="polite"></small>
-      <div hidden>
-        <input type="checkbox" id="f-hide"><input type="checkbox" id="f-fit">
-        <button type="button" id="b-reset" title="Regresa a su valor inicial los filtros de la oferta, los profesores excluidos, el horario en la escuela y las preferencias del generador, y quita las marcas «Sí / Quizá / No». No borra tus horarios.">Restablecer filtros</button>
+      <button class="btn ftoggle" id="b-filt" type="button" aria-expanded="false" aria-controls="filtros-panel">Filtros</button>
+      <div class="filtros-panel" id="filtros-panel">
+        <div class="filtros-bloque">
+          <div class="field" id="sate-oferta-periodo"><span>Periodo de la oferta</span><div class="seg" role="group" aria-label="Periodo">
+            <button data-per="proximo">Próximo</button><button data-per="actual">Actual</button>
+          </div></div>
+          <div class="field"><span id="f-turno-l" data-htexto="d_turno_titulo">Turno</span><div class="seg" id="f-turno" role="group" aria-labelledby="f-turno-l"></div></div>
+        </div>
+        <div class="filtros-bloque"><div class="field"><span id="f-nivel-l">Nivel</span><div class="chips filtros-matriz" id="f-nivel" role="group" aria-labelledby="f-nivel-l"></div></div></div>
+        <div class="filtros-bloque"><div class="field"><span id="f-dia-l" data-htexto="d_dia_titulo">Día</span><div class="chips filtros-matriz" id="f-dia" role="group" aria-labelledby="f-dia-l"></div></div></div>
+        <div class="filtros-bloque">
+          <div class="field" id="g-window"><div class="trange"><label class="field"><span data-htexto="d_entrada"></span><select id="g-from"></select></label><label class="field"><span data-htexto="d_salida"></span><select id="g-to"></select></label></div></div>
+          <label class="field"><span>Excluir profesores</span><input type="text" id="g-avoid" list="proflist" autocomplete="off"></label>
+        </div>
+        <div class="filtros-bloque"><div class="field" role="group" aria-labelledby="f-otros-l"><span id="f-otros-l" data-htexto="d_otros_titulo">Otros criterios</span><div class="filtros-checks">
+          <label class="check"><input type="checkbox" id="f-want"> <span id="f-want-l">Solo las elegidas en el Mapa curricular</span></label>
+          <label class="check"><input type="checkbox" id="f-done" checked> <span data-htexto="ocultar_acreditadas">Ocultar las ya acreditadas</span></label>
+          <label class="check"><input type="checkbox" id="f-curs"> <span data-htexto="d_cursables">Solo cursables</span></label>
+          <label class="check"><input type="checkbox" id="f-cupo" aria-describedby="f-cupo-ayuda"> <span data-htexto="solo_cupo">Solo con cupo</span></label>
+          <small id="f-cupo-ayuda" aria-live="polite"></small>
+        </div></div></div>
+        <div hidden>
+          <input type="checkbox" id="f-hide"><input type="checkbox" id="f-fit">
+          <button type="button" id="b-reset" title="Regresa a su valor inicial los filtros de la oferta, los profesores excluidos, el horario en la escuela y las preferencias del generador, y quita las marcas «Sí / Quizá / No». No borra tus horarios.">Restablecer filtros</button>
+        </div>
       </div>
-      </div>
-      </div>
-      <div class="field search filter-search">
-        <span id="q-lbl">Buscar materias, grupos o profesores</span>
+      <div class="field search filtros-buscar">
+        <span id="q-lbl">Buscar</span>
         <input id="f-q" type="search" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="ac" aria-labelledby="q-lbl" placeholder="Materia, clave, profesor o grupo" autocomplete="off">
         <ul class="ac" id="ac" role="listbox" hidden></ul>
       </div>
       <div class="active" id="active"></div>
     </section>
-    <div class="hor-oferta-acciones"><button class="btn primary" type="button" id="b-traer-inscrito" data-htexto="traer_inscrito"></button><span id="hor-inscrito-msg" role="status"></span><details><summary data-htexto="datos_oferta"></summary><div class="notice" id="notice"></div></details></div>
     <section class="filtros-d-impacto" aria-label="Resultado de los filtros">
-      <div class="filtros-d-resumen"><strong id="d-cuenta" role="status"></strong><button type="button" class="link" id="d-traslapes" aria-expanded="false" aria-controls="d-traslape-lista" hidden></button><button type="button" class="link" id="d-no-ocultos" hidden></button></div>
+      <div class="filtros-d-resumen"><strong id="d-cuenta" role="status"></strong><button type="button" class="link" id="d-traslapes" aria-expanded="false" aria-controls="d-traslape-lista" hidden></button><button type="button" class="link" id="d-no-ocultos" hidden></button>
+        <details><summary data-htexto="d_por_que">¿Por qué veo estos grupos?</summary><ul id="d-reglas"></ul></details>
+        <details><summary data-htexto="datos_oferta"></summary><div class="notice" id="notice"></div></details></div>
       <ul id="d-traslape-lista" class="filtros-d-traslapes" hidden></ul>
-      <details><summary data-htexto="d_por_que">¿Por qué veo estos grupos?</summary><ul id="d-reglas"></ul></details>
       <div id="d-activos" class="active"></div>
     </section>
 
@@ -1044,7 +1043,8 @@ html[data-vista=cupos] .brand h1{font-size:var(--ipn-tamano-l);line-height:1.25}
           <summary>Ver equivalencias con otras carreras de tu unidad académica</summary>
           <div id="equiv-body"></div>
         </details>
-        <div class="colhead"><h2 id="h-offer">Oferta</h2><span class="count" id="offer-count"></span></div>
+        <div class="colhead"><h2 id="h-offer">Oferta</h2><span class="count" id="offer-count"></span>
+          <div class="seg" role="group" aria-label="Agrupar oferta por"><button type="button" data-view="materia">Por materia</button><button type="button" data-view="grupo">Por grupo</button></div></div>
         <div class="cupos-cabecera"><span id="cupos-estado" role="status"></span><button class="btn sate-cupos-consultar" type="button" data-cupos-ayuda><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h16v16H4zM4 10h16M10 10v10"/></svg><span data-cupos-etiqueta></span></button></div>
         <div class="offer" id="offer"></div>
       </section>
@@ -1057,12 +1057,11 @@ html[data-vista=cupos] .brand h1{font-size:var(--ipn-tamano-l);line-height:1.25}
             <label class="check"><input type="checkbox" id="f-weekend"> Mostrar fin de semana</label>
             <button class="btn" id="b-export" type="button" aria-haspopup="dialog">Exportar horario</button>
             <button class="btn" id="b-propuestas" type="button" aria-haspopup="dialog"><span class="sate-pestana__icono" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><span data-htexto="d_propuestas"></span></button>
-            <button class="btn" id="b-saeshor" hidden title="Carga en la versión seleccionada el horario inscrito según el SAES">Traer horario inscrito (SAES)</button>
             <button class="btn" id="b-clear">Vaciar</button>
           </div>
         </div>
         <p class="muted" id="exp-msg" aria-live="polite" style="margin:0 0 var(--ipn-esp-2);font-size:var(--ipn-tamano-s);min-height:1.3em"></p>
-        <div class="plans" id="plans" role="group" aria-label="Versiones de horario"></div>
+        <div class="plans-fila"><div class="plans" id="plans" role="group" aria-label="Versiones de horario"></div><button class="btn" id="b-saeshor" hidden title="Carga en la versión seleccionada el horario inscrito según el SAES">Traer horario inscrito (SAES)</button><button class="btn" type="button" id="b-traer-inscrito" data-htexto="traer_inscrito"></button></div>
         <div class="calwrap"><div class="cal" id="cal"></div></div>
         <div class="agenda" id="agenda" hidden></div>
         <div class="summary">

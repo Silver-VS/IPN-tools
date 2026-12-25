@@ -440,13 +440,7 @@ textarea.paste{width:100%;min-height:5rem;font-family:var(--f-mono);font-size:va
 .legend i.ol-l-off{border:1.5px dashed var(--edge)}
 
 /* ---------- horario ---------- */
-.filters{display:grid;grid-template-columns:minmax(0,1fr);gap:var(--ipn-esp-3);padding-block:var(--ipn-esp-3);position:relative;background:var(--bg);border-bottom:1px solid var(--line)}
-.filter-rows{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1.15fr);grid-template-rows:repeat(2,minmax(3.25rem,1fr));gap:var(--ipn-esp-3) var(--ipn-esp-4);align-items:stretch}
-.filter-rows>.field,.filter-rows>.check{min-width:0;align-self:center}
-.filter-options{grid-column:3;grid-row:1 / span 2;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(2,minmax(0,1fr));gap:var(--ipn-esp-2) var(--ipn-esp-3);align-items:center;padding:var(--ipn-esp-2);border:1px solid var(--line);border-radius:var(--ipn-radio-superficie);background:var(--surface)}
-.filter-options>*{min-width:0}
-.filter-options .field>span{line-height:1.2}
-.filter-search{width:min(42rem,100%);padding-top:var(--ipn-esp-2);border-top:1px solid var(--line)}
+.filters{display:flex;flex-wrap:wrap;gap:var(--ipn-esp-3) var(--ipn-esp-5);align-items:flex-end;padding-block:var(--ipn-esp-3);position:relative;background:var(--bg);border-bottom:1px solid var(--line)}
 .search{position:relative;width:min(360px,100%)}
 .search input{width:100%}
 .ac{position:absolute;left:0;right:0;top:calc(100% + 4px);background:var(--surface);border:1px solid var(--line);border-radius:var(--ipn-radio-control);box-shadow:0 8px 24px rgb(0 0 0 / .14);list-style:none;margin:0;padding:var(--ipn-esp-1);max-height:320px;overflow:auto;z-index:20}
@@ -622,20 +616,12 @@ footer{margin-top:var(--ipn-esp-6);padding-top:var(--ipn-esp-4);border-top:1px s
   .gapcell::after{content:"+";position:absolute;inset:0;display:grid;place-items:center;font-size:var(--ipn-tamano-xs);color:var(--accent);opacity:.35}
   .opt:hover{background:none}
 }
-@media (max-width:1024px){
-  .filter-rows{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(2,minmax(3.25rem,auto))}
-  .filter-options{grid-column:1/-1;grid-row:auto;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(2,minmax(2.5rem,auto))}
-}
 @media (max-width:720px){
   .mobnote:not([hidden]){display:flex;gap:var(--ipn-esp-3);align-items:flex-start;justify-content:space-between;background:var(--accent-soft);border:1px solid var(--line);border-radius:var(--ipn-radio-superficie);padding:var(--ipn-esp-3) var(--ipn-esp-3);margin:var(--ipn-esp-3) 0 0;font-size:var(--ipn-tamano-s);line-height:1.5}
   .brand p{font-size:var(--ipn-tamano-s)}
   .tabs button{padding:var(--ipn-esp-2) var(--ipn-esp-3);font-size:var(--ipn-tamano-s)}
-  .ftoggle{display:inline-flex;justify-self:start}
-  .filter-rows{grid-template-columns:minmax(0,1fr);grid-template-rows:none}
-  .filter-rows:not(.open)>:not(.ftoggle){display:none}
-  .filter-rows.open{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .filter-options{grid-column:1/-1;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:none}
-  .filter-search{width:100%}
+  .ftoggle{display:inline-flex}
+  .filters:not(.open)>*:not(.search):not(.ftoggle):not(.active){display:none}
   .calview{display:inline-flex}
   .colhead .actions{flex-wrap:wrap}
   /* tarjetas de la oferta: acciones en una fila propia para no comprimir profesor y horario */
@@ -646,6 +632,7 @@ footer{margin-top:var(--ipn-esp-6);padding-top:var(--ipn-esp-4);border-top:1px s
   .brand p{display:none}
   .mapwrap{max-height:calc(100vh - 24px)}
   .ftoggle{display:inline-flex}
+  .filters:not(.open)>*:not(.search):not(.ftoggle):not(.active){display:none}
 }
 /* Los bloques fijos (filtros y panel del horario) solo se fijan si hay pantalla suficiente; en pantallas bajas o
    angostas ocupaban casi toda la altura y dejaban un espacio mínimo para desplazarse */
@@ -732,28 +719,24 @@ footer{margin-top:var(--ipn-esp-6);padding-top:var(--ipn-esp-4);border-top:1px s
   <section id="v-hor" data-view-panel="hor" role="tabpanel" aria-labelledby="t-hor" hidden>
     <section class="card cal" id="hor-cal" aria-label="Calendario de reinscripción" hidden></section>
     <section class="filters" aria-label="Filtros">
-      <div class="filter-rows">
       <button class="btn ftoggle" id="b-filt" type="button" aria-expanded="false" aria-controls="v-hor">Filtros</button>
       <div class="field"><span>Turno</span><div class="chips" id="f-turno"></div></div>
       <div class="field"><span>Nivel</span><div class="chips" id="f-nivel"></div></div>
+      <div class="field search">
+        <span id="q-lbl">Buscar</span>
+        <input id="f-q" type="search" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="ac" aria-labelledby="q-lbl" placeholder="Materia, clave, profesor o grupo" autocomplete="off">
+        <ul class="ac" id="ac" role="listbox" hidden></ul>
+      </div>
       <div class="field"><span>Ver por</span><div class="seg" role="group" aria-label="Agrupar oferta">
         <button data-view="materia">Materia</button><button data-view="grupo">Grupo</button>
       </div></div>
-      <div class="filter-options">
       <label class="check"><input type="checkbox" id="f-want"> <span id="f-want-l">Solo las elegidas en el mapa</span></label>
       <label class="check"><input type="checkbox" id="f-hide"> Ocultar las marcadas como No</label>
       <label class="check" title="Muestra los grupos de la carrera compatibles con el horario actual"><input type="checkbox" id="f-fit"> Solo lo que cabe en mi horario</label>
       <div class="field"><span>En la escuela</span><div class="trange"><input type="time" id="g-from" step="1800" aria-label="Llegar desde"><span>a</span><input type="time" id="g-to" step="1800" aria-label="Salir a más tardar"></div></div>
       <label class="field"><span>Excluir profesores</span><input type="text" id="g-avoid" list="proflist" autocomplete="off"></label>
-      <button type="button" class="btn" id="b-reset" title="Regresa a su valor inicial los filtros de la oferta, los profesores excluidos, el horario en la escuela y las preferencias del generador, y quita las marcas «Sí / Quizá / No». No borra tus horarios.">Restablecer filtros</button>
-      </div>
-      </div>
-      <div class="field search filter-search">
-        <span id="q-lbl">Buscar materias, grupos o profesores</span>
-        <input id="f-q" type="search" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="ac" aria-labelledby="q-lbl" placeholder="Materia, clave, profesor o grupo" autocomplete="off">
-        <ul class="ac" id="ac" role="listbox" hidden></ul>
-      </div>
       <div class="active" id="active"></div>
+      <button type="button" class="btn" id="b-reset" title="Regresa a su valor inicial los filtros de la oferta, los profesores excluidos, el horario en la escuela y las preferencias del generador, y quita las marcas «Sí / Quizá / No». No borra tus horarios.">Restablecer filtros</button>
     </section>
 
     <div class="hlayout">
@@ -2546,7 +2529,7 @@ document.addEventListener('click',e=>{
   if(d.fclose){S.mapFocus=false;S.mapHover=null;renderMap();return}
   if(d.mview){S.mview=d.mview;store.set('mview',S.mview);renderTray();return}
   if(d.cview){S.cview=d.cview;store.set('cview',S.cview);renderCal();return}
-  if(t.id==='b-filt'){const f=t.closest('.filter-rows');f.classList.toggle('open');t.setAttribute('aria-expanded',String(f.classList.contains('open')));return}
+  if(t.id==='b-filt'){const f=t.closest('.filters');f.classList.toggle('open');t.setAttribute('aria-expanded',String(f.classList.contains('open')));return}
   if(t.id==='b-mobnote'){store.set('mobnote',1);$('#mobnote').hidden=true;return}
   if(d.tab){S.tab=d.tab;store.set('tab',S.tab);S.hover=null;render()}
   else if(d.per){S.per=d.per;store.set('per',S.per);S.hover=null;S.chips=[];S.gen=null;render()}

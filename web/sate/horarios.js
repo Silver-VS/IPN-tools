@@ -305,8 +305,12 @@ function renderHFilters(){
   $('#f-turno').innerHTML=[...turs,'*'].map(v=>[v,v==='*'?txH('todos'):TURNOS[v]||v]).map(([v,l])=>`<button type="button" data-tur="${esc(v)}" aria-pressed="${v===S.tur}">${esc(l)}</button>`).join('');
   const nivs=[...new Set(mine.map(c=>c[2]))].sort((a,b)=>a-b);
   if(S.niv!=='*'&&!nivs.includes(S.niv)) S.niv='*';
+  // Nivel y Día se reparten siempre en dos renglones para medir lo mismo que los bloques vecinos.
+  const matriz=(sel,n)=>{$(sel).style.setProperty('--filtros-columnas',Math.max(1,Math.ceil(n/2)));$(sel).classList.toggle('filtros-matriz--ancha',n>6)};
+  matriz('#f-nivel',nivs.length+1);
   $('#f-nivel').innerHTML=[['*',txH('todos')],...nivs.map(n=>[n,n])].map(([v,l])=>`<button class="chip" data-niv="${esc(v)}" aria-pressed="${v===S.niv}">${esc(l)}</button>`).join('');
   const dias=[...new Set(mine.flatMap(c=>c[6].map(b=>b[0])))].sort((x,y)=>x-y);
+  matriz('#f-dia',dias.length);
   $('#f-dia').innerHTML=dias.map(d=>`<button class="chip" type="button" data-dia="${d}" aria-pressed="${S.dias.includes(d)}" aria-label="${esc(DAYN[d])}">${esc(DAYS[d])}</button>`).join('');
   $('#proflist').innerHTML=[...new Set(mine.flatMap(c=>c[5]))].map(i=>`<option value="${esc(DATA.prof[i])}">`).join('');
   renderActive();renderGPrefs();
@@ -929,7 +933,6 @@ function loadInscrito(){
   const p=estadoPeriodoOferta(per);
   $('#exp-msg').textContent=txH('inscrito_cargado',{version:ws().plan,periodo:txH('oferta_'+p.estado,{periodo:p.periodo||''})})+
     (sinOferta?' '+txH('inscrito_sin_oferta',{n:sinOferta}):'');
-  $('#hor-inscrito-msg').textContent=$('#exp-msg').textContent;
   console.info('SATE: horario inscrito cargado',{periodo:estadoPeriodoOferta(per).periodo,version:ws().plan,grupos:pl.sel.length,sinOferta});
 }
 // El periodo actual ya está inscrito; en otros periodos solo la versión cargada desde SAES.
