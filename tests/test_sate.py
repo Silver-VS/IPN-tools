@@ -15,7 +15,7 @@ class SateBuild(unittest.TestCase):
     def test_ritmo_y_citas_reglamento(self):
         resultado = subprocess.run([r'D:\Tools\nodejs\node.exe', 'tests/qa_sate_ritmo.mjs'], cwd=ROOT,
                                    text=True, capture_output=True, check=True)
-        self.assertIn('4 casos', resultado.stdout)
+        self.assertIn('Ritmo: escenarios', resultado.stdout)
 
     def test_fragmentos_guia_conservan_contenido(self):
         """Recomponer los fragmentos recupera literalmente cada campo del agregado."""

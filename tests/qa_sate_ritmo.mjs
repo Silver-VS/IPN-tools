@@ -1,3 +1,4 @@
+// Tu ritmo: escenarios de egreso y citas del RGE, en memoria y sin navegador.
 import vm from 'node:vm';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
@@ -10,34 +11,33 @@ const contexto=vm.createContext({});
 vm.runInContext(componentes.slice(inicio,fin)+'\nglobalThis.calcularRitmo=calcularRitmo;',contexto);
 const calcular=contexto.calcularRitmo;
 
-let r=calcular([],100,2,12);
-assert.equal(r.ritmo,null,'Sin periodos no se inventa un promedio');
-assert.equal(r.nper,null,'Sin periodos no se proyecta fecha');
-r=calcular([{cr:null}],100,2,12);
-assert.equal(r.ritmo,null,'Un periodo sin dato no se cuenta como cero');
+// 54 = 27/1 en curso. El periodo en curso es el primero que se cuenta.
+let e=calcular({falta:100,meta:54,ritmo:null});
+assert.equal(e.ritmo,null,'Sin historial no se proyecta fecha');
+assert.equal(e.mantiene,null);assert.equal(e.aprueba,null);
+assert.equal(calcular({falta:100,meta:54,ritmo:0}).ritmo,null,'El ritmo cero no produce una fecha');
+assert.equal(calcular({falta:0,meta:54,ritmo:40}).ritmo,null,'Sin créditos pendientes no hay proyección');
 
-r=calcular([{cr:20}],100,2,12);
-assert.equal(r.ritmo,20,'Un periodo es el promedio disponible');
-assert.equal(r.nper,5,'100 créditos a 20 por periodo requieren cinco periodos');
+e=calcular({falta:211.5,meta:54,ritmo:40,historicos:[41,40.5,38.5],enCurso:43.5,carga:60,limite:63});
+assert.deepEqual([e.ritmo.n,e.ritmo.fin],[6,59],'Misma fecha que la barra de créditos: meta + n − 1');
+assert.equal(e.aprueba.restan,168);
+assert.equal(e.aprueba.n,1+e.aprueba.mas,'La carga actual ocupa el primer periodo');
+assert.equal(e.aprueba.fin,54+e.aprueba.mas);
+assert.deepEqual([e.mantiene.n,e.mantiene.fin],[5,58]);
+assert.deepEqual([e.control.n,e.control.fin],[4,57]);
 
-r=calcular([{cr:0}],100,2,12);
-assert.equal(r.ritmo,0,'El ritmo cero se conserva como dato');
-assert.equal(r.nper,null,'El ritmo cero no produce una fecha finita');
-assert.equal(calcular([{cr:0}],100,2,null).rebasa,false,'Sin plazo no se afirma que se rebasa');
-
-r=calcular([{cr:10}],100,10,12);
-assert.equal(r.nper,10);
-assert.equal(r.rebasa,true,'La proyección excede la duración máxima disponible');
+// Límite inclusivo: terminar en el último periodo del plazo no lo rebasa; uno después, sí.
+assert.equal(calcular({falta:100,meta:54,ritmo:20,limite:58}).ritmo.rebasa,false);
+assert.equal(calcular({falta:101,meta:54,ritmo:20,limite:58}).ritmo.rebasa,true);
+assert.equal(calcular({falta:500,meta:54,ritmo:20}).ritmo.rebasa,false,'Sin plazo no se afirma que se rebasa');
+// La carga actual cubre todo lo pendiente.
+e=calcular({falta:15,meta:54,ritmo:40,historicos:[40],enCurso:15});
+assert.deepEqual([e.aprueba.n,e.aprueba.mas,e.aprueba.fin],[1,0,54]);
+assert.equal(calcular({falta:0.3,meta:54,ritmo:0.1}).ritmo.n,3,'Los decimales no agregan un periodo');
 
 const reglamento=JSON.parse(readFileSync('data/reglamentos/rge.json','utf8'));
-const art48=reglamento.articulos.find(a=>a.n==='48');
-const art52=reglamento.articulos.find(a=>a.n==='52');
-const cita48=art48.fracciones.find(f=>f.fr==='I').texto;
-const cita52=art52.texto.split(/(?<=\.)\s/)[0];
+const cita48=reglamento.articulos.find(a=>a.n==='48').fracciones.find(f=>f.fr==='I').texto;
+const cita52=reglamento.articulos.find(a=>a.n==='52').texto.split(/(?<=\.)\s/)[0];
 assert.ok(cita48.includes('Optar por acreditarlas mediante evaluación a título de suficiencia'));
 assert.ok(cita52.includes('dividir el total de los créditos faltantes'));
-const desempeno=readFileSync('web/sate/desempeno.js','utf8');
-assert.match(desempeno,/find\(a=>a\.n==='48'\)/);
-assert.match(desempeno,/find\(a=>a\.n==='52'\)/);
-assert.match(desempeno,/find\(f=>f\.fr==='I'\)/);
-console.log('Ritmo: 4 casos de cálculo y citas RGE 48/52 verificadas contra data/reglamentos/rge.json');
+console.log('Ritmo: escenarios, límite inclusivo y citas RGE 48/52 verificados contra data/reglamentos/rge.json');
