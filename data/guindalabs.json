@@ -1,0 +1,73 @@
+{
+  "aula": "/prueba/aula-c/",
+  "unidades": ["UPIITA", "UPIBI"],
+  "productos": [
+    {
+      "id": "sate",
+      "nombre": "SATE",
+      "url": "../sate/index.html",
+      "figura": "diorama-sate.svg",
+      "texto": "Consulta tu mapa curricular y arma horarios para {unidades}.",
+      "captura": "captura-sate.png"
+    },
+    {
+      "id": "aula",
+      "nombre": "AULA-C",
+      "url": "aula",
+      "figura": "diorama-lab-fisicoquimica.svg",
+      "texto": "Aprende haciendo: explora el laboratorio, calcula y compara en el navegador.",
+      "captura": "captura-aula-c.png"
+    },
+    {
+      "id": "folio",
+      "nombre": "Folio",
+      "url": "folio-doc/",
+      "figura": "diorama-folio.svg",
+      "texto": "Redacta reportes científicos en un documento tipo Word con cálculos y citas.",
+      "captura": "captura-folio.png"
+    }
+  ],
+  "estudios": [
+    {
+      "nombre": "Laboratorios",
+      "url": "lab/",
+      "texto": "Simula circuitos y explora mediciones en el laboratorio.",
+      "figura": "diorama-escritorio-ingenieria.svg"
+    },
+    {
+      "nombre": "Estudio LaTeX",
+      "url": "folio/",
+      "texto": "Escribe y compila documentos LaTeX en el navegador.",
+      "figura": "diorama-latex.svg"
+    },
+    {
+      "nombre": "Estudio Octave",
+      "url": "octave/",
+      "texto": "Calcula con Octave directamente en el navegador.",
+      "figura": "diorama-octave.svg"
+    },
+    {
+      "nombre": "Clases",
+      "url": "index.html#clases",
+      "texto": "Explora Equilibrio químico y Amplificadores operacionales.",
+      "figura": "diorama-clases.svg"
+    }
+  ],
+  "sate": [
+    {
+      "nombre": "Horarios",
+      "url": "../horarios.html",
+      "texto": "Elige unidad y arma una semana sin traslapes"
+    },
+    {
+      "nombre": "Cupos",
+      "url": "../sate/index.html?vista=cupos",
+      "texto": "Consulta lugares disponibles"
+    },
+    {
+      "nombre": "Guía",
+      "url": "../sate/index.html?sateGuia=1#/upiita/guia",
+      "texto": "Encuentra orientación y trámites"
+    }
+  ]
+}

@@ -1,0 +1,177 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" id="clases-root">
+  <!-- Ground Drop Shadow -->
+  <polygon id="clases-ground-shadow-outer" points="400,565 110,418 400,275 690,418" fill="#2B2B2B" fill-opacity="0.14"/>
+  <polygon id="clases-ground-shadow-inner" points="400,552 130,416 400,285 670,416" fill="#2B2B2B" fill-opacity="0.10"/>
+
+  <!-- Isometric Cutaway Block: Bottom Layer (Tinta #2B2B2B) -->
+  <polygon id="clases-strata-b-l1" points="130,382 400,518 400,545 130,409" fill="#2B2B2B"/>
+  <polygon id="clases-strata-b-l2" points="130,382 265,450 265,477 130,409" fill="#232323"/>
+  <polygon id="clases-strata-b-l3" points="265,450 400,518 400,545 265,477" fill="#323232"/>
+  <polygon id="clases-strata-b-r1" points="400,518 670,382 670,409 400,545" fill="#1E1E1E"/>
+  <polygon id="clases-strata-b-r2" points="400,518 535,450 535,477 400,545" fill="#252525"/>
+
+  <!-- Isometric Cutaway Block: Middle Layer (Guinda #7A1F45) -->
+  <polygon id="clases-strata-m-l1" points="130,352 400,488 400,518 130,382" fill="#7A1F45"/>
+  <polygon id="clases-strata-m-l2" points="130,352 220,397 220,427 130,382" fill="#68193A"/>
+  <polygon id="clases-strata-m-l3" points="220,397 310,442 310,472 220,427" fill="#7A1F45"/>
+  <polygon id="clases-strata-m-l4" points="310,442 400,488 400,518 310,472" fill="#88244E"/>
+  <polygon id="clases-strata-m-r1" points="400,488 670,352 670,382 400,518" fill="#5A1532"/>
+  <polygon id="clases-strata-m-r2" points="490,442 580,397 580,427 490,472" fill="#661839"/>
+
+  <!-- Isometric Cutaway Block: Sub-Surface Layer (Gris Piedra #8E8A84) -->
+  <polygon id="clases-strata-s-l1" points="130,330 400,466 400,488 130,352" fill="#8E8A84"/>
+  <polygon id="clases-strata-s-l2" points="130,330 265,398 265,420 130,352" fill="#9A9690"/>
+  <polygon id="clases-strata-s-r1" points="400,466 670,330 670,352 400,488" fill="#75716C"/>
+  <polygon id="clases-strata-s-r2" points="535,398 670,330 670,352 535,420" fill="#6B6863"/>
+
+  <!-- Embedded Accent Traces in Strata -->
+  <polygon id="clases-strata-acc-1" points="180,377 195,385 195,391 180,383" fill="#C98A2B"/>
+  <polygon id="clases-strata-acc-2" points="245,410 285,430 285,435 245,415" fill="#C98A2B"/>
+  <polygon id="clases-strata-acc-3" points="455,460 505,435 505,441 455,466" fill="#C98A84" fill-opacity="0.35"/>
+  <polygon id="clases-strata-acc-4" points="545,415 575,400 575,406 545,421" fill="#C98A2B"/>
+
+  <!-- Isometric Cutaway Block: Desk Top Slab (Arena #E9DCC6 Low-Poly Facets) -->
+  <polygon id="clases-slab-base" points="130,312 400,176 670,312 400,448" fill="#E9DCC6"/>
+  <polygon id="clases-slab-f1" points="130,312 265,244 400,312 265,380" fill="#EFE4D2"/>
+  <polygon id="clases-slab-f2" points="265,244 400,176 535,244 400,312" fill="#F3E9D8"/>
+  <polygon id="clases-slab-f3" points="400,312 535,244 670,312 535,380" fill="#E5D7BF"/>
+  <polygon id="clases-slab-f4" points="265,380 400,312 535,380 400,448" fill="#DFD0B7"/>
+  <!-- Top Slab Rim -->
+  <polygon id="clases-slab-rim-l" points="130,312 400,448 400,466 130,330" fill="#D8C8AE"/>
+  <polygon id="clases-slab-rim-r" points="400,448 670,312 670,330 400,466" fill="#C4B399"/>
+
+  <!-- Lab Mat Area -->
+  <polygon id="clases-mat-outer" points="245,346 400,268 530,333 375,411" fill="#8E8A84" fill-opacity="0.14"/>
+  <polygon id="clases-mat-inner" points="251,346 400,271 524,333 375,408" fill="#E9DCC6" fill-opacity="0.45"/>
+
+  <!-- ==================== 1. SMALL CHALKBOARD / PIZARRÓN PEQUEÑO (Back-Right) ==================== -->
+  <!-- Chalkboard Shadow -->
+  <polygon id="clases-board-shadow" points="370,272 512,201 555,222 413,293" fill="#2B2B2B" fill-opacity="0.18"/>
+  <!-- Rear Easel Leg -->
+  <polygon id="clases-easel-leg" points="444,178 456,172 478,236 466,242" fill="#5A1532"/>
+
+  <!-- Wooden / Guinda Frame Back & Rim -->
+  <polygon id="clases-frm-back" points="372,196 502,131 518,215 388,280" fill="#5A1532"/>
+  <polygon id="clases-frm-top" points="372,196 502,131 508,134 378,199" fill="#88244E"/>
+  <polygon id="clases-frm-left" points="372,196 378,199 394,283 388,280" fill="#68193A"/>
+  <!-- Front Frame Face -->
+  <polygon id="clases-frm-front" points="378,199 508,134 524,218 394,283" fill="#7A1F45"/>
+
+  <!-- Slate Surface (Matte Tinta Facets) -->
+  <polygon id="clases-slate-1" points="386,203 502,145 516,214 400,272" fill="#2B2B2B"/>
+  <polygon id="clases-slate-2" points="386,203 444,174 458,243 400,272" fill="#242424"/>
+
+  <!-- Chalk Axes & Grid Ticks -->
+  <polyline id="clases-chk-axes" points="396,212 407,260 504,211" fill="none" stroke="#8E8A84" stroke-width="1.5" stroke-linecap="round"/>
+  <line id="clases-chk-grid-1" x1="402" y1="236" x2="498" y2="188" stroke="#8E8A84" stroke-width="0.8" stroke-opacity="0.35"/>
+  <line id="clases-chk-grid-2" x1="448" y1="186" x2="459" y2="234" stroke="#8E8A84" stroke-width="0.8" stroke-opacity="0.35"/>
+
+  <!-- Titration / Lesson S-Curve on Chalkboard (Ámbar & Arena Chalk) -->
+  <polyline id="clases-chk-curve" points="410,252 428,242 444,230 453,208 462,186 478,175 495,167" fill="none" stroke="#C98A2B" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Equivalence Point Marker Dot (Faceted Diamond) -->
+  <polygon id="clases-chk-pt" points="453,203 458,207 453,213 448,209" fill="#FAF3E6"/>
+
+  <!-- Chalk Ledge & Pieces of Chalk -->
+  <polygon id="clases-ledge-top" points="394,283 524,218 532,222 402,287" fill="#C98A2B"/>
+  <polygon id="clases-ledge-side" points="402,287 532,222 532,227 402,292" fill="#9E6A1E"/>
+  <!-- White & Pink Chalk Sticks on Ledge -->
+  <polygon id="clases-chalk-1" points="424,273 438,266 441,268 427,275" fill="#FAF3E6"/>
+  <polygon id="clases-chalk-2" points="452,259 464,253 467,255 455,261" fill="#D46A8C"/>
+
+  <!-- ==================== 2. BEAKER WITH HALF-PINK / HALF-BLUE LIQUID (Center-Left) ==================== -->
+  <!-- Beaker Shadow & Coaster Pad -->
+  <polygon id="clases-bkr-shadow" points="218,322 288,287 344,315 274,350" fill="#2B2B2B" fill-opacity="0.18"/>
+  <polygon id="clases-bkr-coaster" points="224,315 276,289 328,315 276,341" fill="#8E8A84"/>
+  <polygon id="clases-bkr-coaster-top" points="228,314 276,290 324,314 276,338" fill="#9E9A94"/>
+
+  <!-- Glass Back Wall (Subtle Translucent Arena-Grey) -->
+  <polygon id="clases-bkr-back" points="236,228 260,216 292,216 316,228 316,312 292,324 260,324 236,312" fill="#FAF3E6" fill-opacity="0.38"/>
+
+  <!-- ===== Liquid Bottom Half: Matte Slate-Blue (#3B6E8C / #2F5A73 / #4A82A3) ===== -->
+  <!-- Left Front Facet (Blue) -->
+  <polygon id="clases-liq-blue-l" points="240,280 262,291 262,316 240,305" fill="#4A82A3"/>
+  <!-- Center Front Facet (Blue) -->
+  <polygon id="clases-liq-blue-c" points="262,291 290,291 290,316 262,316" fill="#3B6E8C"/>
+  <!-- Right Front Facet (Blue) -->
+  <polygon id="clases-liq-blue-r" points="290,291 312,280 312,305 290,316" fill="#2C556E"/>
+
+  <!-- ===== Liquid Top Half: Matte Rose-Pink (#D46A8C / #C2577A / #E07D9D) ===== -->
+  <!-- Interface Plane Between Pink & Blue -->
+  <polygon id="clases-liq-mid" points="240,280 262,269 290,269 312,280 290,291 262,291" fill="#8A5F88"/>
+  <!-- Left Front Facet (Pink) -->
+  <polygon id="clases-liq-pink-l" points="240,254 262,265 262,291 240,280" fill="#E07D9D"/>
+  <!-- Center Front Facet (Pink) -->
+  <polygon id="clases-liq-pink-c" points="262,265 290,265 290,291 262,291" fill="#CE5D82"/>
+  <!-- Right Front Facet (Pink) -->
+  <polygon id="clases-liq-pink-r" points="290,265 312,254 312,280 290,291" fill="#AD496A"/>
+  <!-- Top Meniscus Surface (Pink) -->
+  <polygon id="clases-liq-top" points="240,254 262,243 290,243 312,254 290,265 262,265" fill="#EA94B0"/>
+
+  <!-- Glass Front Facet Highlights & Graduation Marks -->
+  <polygon id="clases-glass-hl-l" points="244,234 252,238 252,312 244,308" fill="#FFFFFF" fill-opacity="0.28"/>
+  <polygon id="clases-glass-rim-back" points="236,228 260,216 292,216 316,228 310,231 290,221 262,221 242,231" fill="#EFE4D2"/>
+  <!-- Pouring Spout Lip on Left -->
+  <polygon id="clases-spout" points="230,226 240,222 242,231 234,232" fill="#FAF3E6"/>
+  <!-- Front Rim Lip -->
+  <polygon id="clases-glass-rim-front" points="234,232 260,240 292,240 316,228 310,226 290,235 262,235 240,228" fill="#FAF3E6"/>
+  <!-- Glass Outline & Volume Tick Marks (No Text) -->
+  <polyline id="clases-glass-edge-l" points="236,232 236,312 260,324 292,324 316,312 316,228" fill="none" stroke="#8E8A84" stroke-width="1.4"/>
+  <line id="clases-tick-1" x1="296" y1="254" x2="305" y2="249" stroke="#FAF3E6" stroke-width="1.5"/>
+  <line id="clases-tick-2" x1="296" y1="270" x2="303" y2="266" stroke="#FAF3E6" stroke-width="1.2"/>
+  <line id="clases-tick-3" x1="296" y1="286" x2="305" y2="281" stroke="#FAF3E6" stroke-width="1.5"/>
+  <line id="clases-tick-4" x1="296" y1="302" x2="303" y2="298" stroke="#FAF3E6" stroke-width="1.2"/>
+
+  <!-- ==================== 3. LESSON CARDS WITH BEAKER DRAWINGS (Foreground Center) ==================== -->
+  <!-- Card 1 (Left-Center Card) -->
+  <polygon id="clases-card1-sh" points="292,368 352,338 398,361 338,391" fill="#2B2B2B" fill-opacity="0.16"/>
+  <polygon id="clases-card1-base" points="290,364 350,334 396,357 336,387" fill="#FAF3E6"/>
+  <polygon id="clases-card1-hdr" points="342,338 350,334 396,357 388,361" fill="#7A1F45"/>
+  <!-- Mini Beaker Icon Drawn on Card 1 (Pink Fill) -->
+  <polygon id="clases-c1-bkr-outline" points="324,361 344,351 362,360 342,370" fill="#EFE4D2"/>
+  <polygon id="clases-c1-bkr-liq" points="327,363 341,356 353,362 339,369" fill="#CE5D82"/>
+  <polyline id="clases-c1-bkr-rim" points="343,350 324,360 341,369 360,359" fill="none" stroke="#2B2B2B" stroke-width="1.3"/>
+
+  <!-- Card 2 (Center Overlapping Card) -->
+  <polygon id="clases-card2-sh" points="354,386 414,356 460,379 400,409" fill="#2B2B2B" fill-opacity="0.16"/>
+  <polygon id="clases-card2-base" points="352,382 412,352 458,375 398,405" fill="#FAF3E6"/>
+  <polygon id="clases-card2-hdr" points="404,356 412,352 458,375 450,379" fill="#C98A2B"/>
+  <!-- Mini Beaker Icon Drawn on Card 2 (Blue Fill) -->
+  <polygon id="clases-c2-bkr-outline" points="386,379 406,369 424,378 404,388" fill="#EFE4D2"/>
+  <polygon id="clases-c2-bkr-liq" points="389,381 403,374 415,380 401,387" fill="#3B6E8C"/>
+  <polyline id="clases-c2-bkr-rim" points="405,368 386,378 403,387 422,377" fill="none" stroke="#2B2B2B" stroke-width="1.3"/>
+
+  <!-- Card 3 (Right Card) -->
+  <polygon id="clases-card3-sh" points="418,354 478,324 524,347 464,377" fill="#2B2B2B" fill-opacity="0.16"/>
+  <polygon id="clases-card3-base" points="416,350 476,320 522,343 462,373" fill="#F4EAD8"/>
+  <polygon id="clases-card3-hdr" points="468,324 476,320 522,343 514,347" fill="#2B2B2B"/>
+  <!-- Mini Beaker Icon Drawn on Card 3 (Split Pink & Blue Fill) -->
+  <polygon id="clases-c3-bkr-pink" points="458,342 470,336 480,341 468,347" fill="#CE5D82"/>
+  <polygon id="clases-c3-bkr-blue" points="449,347 458,342 468,347 459,352" fill="#3B6E8C"/>
+  <polyline id="clases-c3-bkr-rim" points="469,335 449,345 466,354 486,344" fill="none" stroke="#2B2B2B" stroke-width="1.3"/>
+
+  <!-- ==================== 4. MAGNIFYING GLASS / LUPA (Foreground Right) ==================== -->
+  <!-- Magnifying Glass Shadow -->
+  <polygon id="clases-lupa-shadow" points="476,360 546,325 604,358 534,393" fill="#2B2B2B" fill-opacity="0.18"/>
+
+  <!-- Octagonal Low-Poly Lens Rim (Outer & Side Depth in Tinta & Ámbar) -->
+  <!-- Rim Bottom Thickness -->
+  <polygon id="clases-rim-depth" points="474,342 494,356 524,356 544,342 544,350 524,364 494,364 474,350" fill="#1E1E1E"/>
+  <!-- Rim Top Bezel (Tinta) -->
+  <polygon id="clases-rim-top" points="474,334 494,320 524,320 544,334 544,342 524,356 494,356 474,342" fill="#2B2B2B"/>
+  <!-- Inner Brass / Ámbar Bezel Ring -->
+  <polygon id="clases-rim-brass" points="480,335 496,324 522,324 538,335 538,341 522,352 496,352 480,341" fill="#C98A2B"/>
+
+  <!-- Magnifier Glass Lens (Translucent Light Facets) -->
+  <polygon id="clases-lupa-glass" points="484,336 498,327 520,327 534,336 534,340 520,349 498,349 484,340" fill="#FAF3E6" fill-opacity="0.78"/>
+  <polygon id="clases-lupa-glint-1" points="490,334 504,328 512,330 496,340" fill="#FFFFFF" fill-opacity="0.55"/>
+  <polygon id="clases-lupa-glint-2" points="510,346 524,338 528,340 516,347" fill="#D46A8C" fill-opacity="0.25"/>
+
+  <!-- Brass Ferrule Collar Connecting Rim to Handle -->
+  <polygon id="clases-ferrule-top" points="538,348 546,344 556,349 548,353" fill="#E3A842"/>
+  <polygon id="clases-ferrule-side" points="548,353 556,349 556,355 548,359" fill="#C98A2B"/>
+
+  <!-- Faceted Guinda Handle Extending Down-Right -->
+  <polygon id="clases-handle-top" points="548,353 556,349 598,370 590,374" fill="#88244E"/>
+  <polygon id="clases-handle-side-l" points="548,353 590,374 590,382 548,361" fill="#7A1F45"/>
+  <polygon id="clases-handle-end" points="590,374 598,370 598,378 590,382" fill="#5A1532"/>
+</svg>

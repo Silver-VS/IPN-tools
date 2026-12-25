@@ -1,0 +1,250 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <!-- Ground Drop Shadow -->
+  <polygon points="400,566 112,420 400,276 688,420" fill="#2B2B2B" fill-opacity="0.15"/>
+  <polygon points="400,552 132,416 400,286 668,416" fill="#2B2B2B" fill-opacity="0.10"/>
+
+  <!-- ==================== ISOMETRIC CUTAWAY BLOCK ==================== -->
+  <!-- Strata Layer 4 (Bottom - Tinta #2B2B2B Printer's Lead Base) -->
+  <polygon points="130,384 400,520 400,548 130,412" fill="#2B2B2B"/>
+  <polygon points="130,384 265,452 265,480 130,412" fill="#242424"/>
+  <polygon points="400,520 670,384 670,412 400,548" fill="#1C1C1C"/>
+
+  <!-- Strata Layer 3 (Gris Piedra #8E8A84 Litho Stone Layer) -->
+  <polygon points="130,356 400,492 400,520 130,384" fill="#8E8A84"/>
+  <polygon points="220,401 310,446 310,474 220,429" fill="#9A9690"/>
+  <polygon points="400,492 670,356 670,384 400,520" fill="#706D68"/>
+  <polygon points="490,446 580,401 580,429 490,474" fill="#66635E"/>
+
+  <!-- Strata Layer 2 (Guinda #7A1F45 Bookbinding Cloth Layer) -->
+  <polygon points="130,332 400,468 400,492 130,356" fill="#7A1F45"/>
+  <polygon points="130,332 265,400 265,424 130,356" fill="#87234D"/>
+  <polygon points="400,468 670,332 670,356 400,492" fill="#591532"/>
+  <!-- Brass Bookmark Accent Embedded in Cutaway -->
+  <polygon points="335,436 355,446 355,476 345,470 335,476" fill="#C98A2B"/>
+
+  <!-- Strata Layer 1 & Top Editorial Table Surface (Arena #E9DCC6) -->
+  <polygon points="130,310 400,174 670,310 400,446" fill="#E9DCC6"/>
+  <polygon points="130,310 265,242 400,310 265,378" fill="#EFE4D2"/>
+  <polygon points="265,242 400,174 535,242 400,310" fill="#F5EBDC"/>
+  <polygon points="400,310 535,242 670,310 535,378" fill="#E3D4BC"/>
+  <polygon points="265,378 400,310 535,378 400,446" fill="#DDD0B8"/>
+  <!-- Top Slab Bevel Rim -->
+  <polygon points="130,310 400,446 400,468 130,332" fill="#D5C5AC"/>
+  <polygon points="400,446 670,310 670,332 400,468" fill="#BFB097"/>
+
+  <!-- ==================== 1. SMALL TYPOGRAPHIC PRINTING PRESS (Back-Center / Right) ==================== -->
+  <!-- Press Base Shadow -->
+  <polygon points="335,270 435,220 530,268 430,318" fill="#2B2B2B" fill-opacity="0.20"/>
+  <!-- Heavy Cast-Iron Press Bed (Tinta #2B2B2B) -->
+  <polygon points="345,258 435,213 515,253 425,298" fill="#343434"/>
+  <polygon points="345,258 425,298 425,314 345,274" fill="#2B2B2B"/>
+  <polygon points="425,298 515,253 515,269 425,314" fill="#1C1C1C"/>
+  <!-- Inner Type Bed Forme (Gris Piedra Chase + Guinda Inked Plate) -->
+  <polygon points="365,258 435,223 495,253 425,288" fill="#8E8A84"/>
+  <polygon points="377,258 435,229 483,253 425,282" fill="#7A1F45"/>
+  <!-- Fresh Sheet Partially Pulled Under Platen -->
+  <polygon points="360,266 425,234 475,259 410,291" fill="#FAF3E6"/>
+
+  <!-- Left Vertical Cast-Iron Frame Column -->
+  <polygon points="372,268 386,261 398,267 384,274" fill="#3A3A3A"/>
+  <polygon points="372,174 384,180 384,274 372,268" fill="#2B2B2B"/>
+  <polygon points="384,180 398,173 398,267 384,274" fill="#1E1E1E"/>
+  <polygon points="372,174 386,167 398,173 384,180" fill="#424242"/>
+
+  <!-- Right Vertical Cast-Iron Frame Column -->
+  <polygon points="462,223 476,216 488,222 474,229" fill="#3A3A3A"/>
+  <polygon points="462,129 474,135 474,229 462,223" fill="#2B2B2B"/>
+  <polygon points="474,135 488,128 488,222 474,229" fill="#1E1E1E"/>
+  <polygon points="462,129 476,122 488,128 474,135" fill="#424242"/>
+
+  <!-- Top Arch Crossbeam (Guinda #7A1F45 & Tinta Trim) -->
+  <polygon points="366,168 478,112 496,121 384,177" fill="#8C2450"/>
+  <polygon points="366,168 384,177 384,193 366,184" fill="#7A1F45"/>
+  <polygon points="384,177 496,121 496,137 384,193" fill="#5A1532"/>
+  <!-- Brass Center Boss on Crossbeam (Ámbar #C98A2B) -->
+  <polygon points="418,136 436,127 448,133 430,142" fill="#D89B3E"/>
+  <polygon points="418,136 430,142 430,162 418,156" fill="#C98A2B"/>
+  <polygon points="430,142 448,133 448,153 430,162" fill="#9E6A1E"/>
+
+  <!-- Central Threaded Lead Screw (Vertical Faceted Column with Screw Threads) -->
+  <polygon points="425,158 433,154 439,157 431,161" fill="#8E8A84"/>
+  <polygon points="425,158 431,161 431,232 425,229" fill="#9E9A94"/>
+  <polygon points="431,161 439,157 439,228 431,232" fill="#6E6B66"/>
+  <!-- Diagonal Screw Thread Grooves -->
+  <line x1="425" y1="168" x2="439" y2="163" stroke="#2B2B2B" stroke-width="1.4"/>
+  <line x1="425" y1="178" x2="439" y2="173" stroke="#2B2B2B" stroke-width="1.4"/>
+  <line x1="425" y1="188" x2="439" y2="183" stroke="#2B2B2B" stroke-width="1.4"/>
+  <line x1="425" y1="198" x2="439" y2="193" stroke="#2B2B2B" stroke-width="1.4"/>
+  <line x1="425" y1="208" x2="439" y2="203" stroke="#2B2B2B" stroke-width="1.4"/>
+  <line x1="425" y1="218" x2="439" y2="213" stroke="#2B2B2B" stroke-width="1.4"/>
+
+  <!-- Suspended Heavy Platen Plate -->
+  <polygon points="385,236 435,211 477,232 427,257" fill="#3A3A3A"/>
+  <polygon points="385,236 427,257 427,265 385,244" fill="#2B2B2B"/>
+  <polygon points="427,257 477,232 477,240 427,265" fill="#1A1A1A"/>
+  <!-- Guide Rods on Platen -->
+  <line x1="405" y1="236" x2="405" y2="183" stroke="#8E8A84" stroke-width="2.5"/>
+  <line x1="457" y1="210" x2="457" y2="157" stroke="#8E8A84" stroke-width="2.5"/>
+
+  <!-- Top Screw Handle Bar & Brass Counterweight Spheres (Ámbar #C98A2B) -->
+  <!-- Screw Cap Hub -->
+  <polygon points="422,114 434,108 442,112 430,118" fill="#3A3A3A"/>
+  <polygon points="422,114 430,118 430,132 422,128" fill="#2B2B2B"/>
+  <polygon points="430,118 442,112 442,126 430,132" fill="#1A1A1A"/>
+  <!-- Horizontal Lever Bar -->
+  <line x1="378" y1="102" x2="486" y2="138" stroke="#C98A2B" stroke-width="4.5" stroke-linecap="round"/>
+  <!-- Left Faceted Brass Ball -->
+  <polygon points="368,94 378,90 385,98 380,108 370,109 364,101" fill="#C98A2B"/>
+  <polygon points="368,94 378,90 376,99" fill="#E9DCC6"/>
+  <!-- Right Faceted Brass Ball -->
+  <polygon points="482,131 492,128 499,136 494,146 484,147 478,139" fill="#C98A2B"/>
+  <polygon points="482,131 492,128 490,137" fill="#E9DCC6"/>
+
+  <!-- ==================== 2. STACKED PAPER REAMS / PLIEGOS APILADOS (Left) ==================== -->
+  <!-- Stack Shadow -->
+  <polygon points="185,310 270,268 345,305 260,347" fill="#2B2B2B" fill-opacity="0.18"/>
+
+  <!-- Bottom Paper Ream Block (5 Layered Striations) -->
+  <polygon points="190,298 268,259 334,292 256,331" fill="#EFE4D2"/>
+  <polygon points="190,298 256,331 256,343 190,310" fill="#D5C5AC"/>
+  <polygon points="256,331 334,292 334,304 256,343" fill="#B8A890"/>
+  <!-- Sheet Edge Striation Lines -->
+  <line x1="190" y1="304" x2="256" y2="337" stroke="#8E8A84" stroke-width="0.9"/>
+  <line x1="256" y1="337" x2="334" y2="298" stroke="#8E8A84" stroke-width="0.9"/>
+
+  <!-- Guinda Belly-Band Wrapping Middle Ream -->
+  <polygon points="194,284 272,245 338,278 260,317" fill="#F5EBDC"/>
+  <polygon points="194,284 260,317 260,330 194,297" fill="#DFD0B7"/>
+  <polygon points="260,317 338,278 338,291 260,330" fill="#C4B399"/>
+  <!-- Wrapper Band -->
+  <polygon points="222,270 242,260 308,293 288,303" fill="#7A1F45"/>
+  <polygon points="288,303 308,293 308,306 288,316" fill="#5A1532"/>
+  <polygon points="218,296 238,306 238,319 218,309" fill="#7A1F45"/>
+
+  <!-- Upper Slightly Rotated/Offset Paper Pliego Stack -->
+  <polygon points="188,271 266,232 332,265 254,304" fill="#FAF3E6"/>
+  <polygon points="188,271 254,304 254,315 188,282" fill="#E3D4BC"/>
+  <polygon points="254,304 332,265 332,276 254,315" fill="#C7B69C"/>
+  <line x1="188" y1="276" x2="254" y2="309" stroke="#8E8A84" stroke-width="0.8"/>
+  <line x1="254" y1="309" x2="332" y2="270" stroke="#8E8A84" stroke-width="0.8"/>
+
+  <!-- Top Folded Signature Pliego (Crisp Editorial Margin Rule) -->
+  <polygon points="196,264 268,228 328,258 256,294" fill="#FFF9EE"/>
+  <polygon points="232,282 268,228 328,258 256,294" fill="#F6ECDC"/>
+  <!-- Red/Guinda Editorial Margin Frame on Top Sheet -->
+  <polygon points="210,264 268,235 314,258 256,287" fill="none" stroke="#7A1F45" stroke-width="1" stroke-opacity="0.55"/>
+
+  <!-- ==================== 3. MOVABLE METAL TYPES / TIPOS MÓVILES (Center-Right & Tray) ==================== -->
+  <!-- Composing Stick / Type Case Tray -->
+  <polygon points="485,305 550,272 602,298 537,331" fill="#2B2B2B"/>
+  <polygon points="485,305 537,331 537,340 485,314" fill="#3A3A3A"/>
+  <polygon points="537,331 602,298 602,307 537,340" fill="#1A1A1A"/>
+  <!-- Compartments Inside Type Tray -->
+  <polygon points="493,305 549,277 593,299 537,327" fill="#8E8A84"/>
+  <line x1="521" y1="291" x2="565" y2="313" stroke="#2B2B2B" stroke-width="2"/>
+  <line x1="515" y1="316" x2="571" y2="288" stroke="#2B2B2B" stroke-width="2"/>
+
+  <!-- Upright Movable Lead Type Sort 1 (Tall Rectangular Prism with Raised Relief Glyph) -->
+  <polygon points="512,272 524,266 536,272 524,278" fill="#2B2B2B"/>
+  <polygon points="512,272 524,278 524,306 512,300" fill="#8E8A84"/>
+  <polygon points="524,278 536,272 536,300 524,306" fill="#686560"/>
+  <!-- Typographic Nick Groove on Front Belly -->
+  <polygon points="512,289 524,295 524,298 512,292" fill="#2B2B2B"/>
+  <!-- Raised Brass Relief Stroke on Top Face (Geometric Integral/Serif Bar, No <text>) -->
+  <polyline points="517,272 524,269 531,272" fill="none" stroke="#C98A2B" stroke-width="2.2" stroke-linecap="round"/>
+  <line x1="524" y1="269" x2="524" y2="275" stroke="#C98A2B" stroke-width="2.2" stroke-linecap="round"/>
+
+  <!-- Upright Movable Lead Type Sort 2 (Taller Adjacent Sort) -->
+  <polygon points="534,264 546,258 558,264 546,270" fill="#2B2B2B"/>
+  <polygon points="534,264 546,270 546,300 534,294" fill="#9A9690"/>
+  <polygon points="546,270 558,264 558,294 546,300" fill="#706D68"/>
+  <polygon points="534,282 546,288 546,291 534,285" fill="#2B2B2B"/>
+  <!-- Raised Relief Geometric Sigma-like Polylines -->
+  <polyline points="541,262 547,261 544,264 549,266 543,267" fill="none" stroke="#C98A2B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Upright Movable Lead Type Sort 3 (Guinda Inked Sort) -->
+  <polygon points="552,277 564,271 576,277 564,283" fill="#7A1F45"/>
+  <polygon points="552,277 564,283 564,310 552,304" fill="#8E8A84"/>
+  <polygon points="564,283 576,277 576,304 564,310" fill="#5E5B57"/>
+  <line x1="558" y1="277" x2="570" y2="277" stroke="#E9DCC6" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Loose Standing & Resting Lead Type Blocks Outside Tray (Front-Right) -->
+  <!-- Standing Sort 4 -->
+  <polygon points="468,318 479,312 490,318 479,324" fill="#2B2B2B"/>
+  <polygon points="468,318 479,324 479,349 468,343" fill="#8E8A84"/>
+  <polygon points="479,324 490,318 490,343 479,349" fill="#686560"/>
+  <polygon points="468,334 479,340 479,342 468,336" fill="#2B2B2B"/>
+  <polygon points="474,318 479,315 484,318 479,321" fill="none" stroke="#C98A2B" stroke-width="1.6"/>
+
+  <!-- Lying Horizontal Lead Type Sort 5 -->
+  <polygon points="494,344 518,332 527,337 503,349" fill="#9A9690"/>
+  <polygon points="494,344 503,349 503,357 494,352" fill="#2B2B2B"/>
+  <polygon points="503,349 527,337 527,345 503,357" fill="#6E6B66"/>
+  <polygon points="497,348 500,350 500,354 497,352" fill="#C98A2B"/>
+
+  <!-- ==================== 4. TYPESET PAGE WITH INTEGRAL EQUATION DRAWN AS LINES (Foreground Center) ==================== -->
+  <!-- Page Shadow -->
+  <polygon points="282,364 394,308 498,360 386,416" fill="#2B2B2B" fill-opacity="0.17"/>
+  <!-- Typeset Manuscript Page (Crisp Bright Cream-Arena) -->
+  <polygon points="280,358 392,302 496,354 384,410" fill="#FFF9EE"/>
+  <polygon points="332,384 392,302 496,354 384,410" fill="#F6EDDD"/>
+  <!-- Subtle Paper Thickness Edge -->
+  <polygon points="280,358 384,410 384,414 280,362" fill="#D8C8AE"/>
+  <polygon points="384,410 496,354 496,358 384,414" fill="#BFB097"/>
+
+  <!-- LaTeX Top Section Heading Rule & Abstract Text Bars -->
+  <polygon points="376,319 392,311 464,347 448,355" fill="#7A1F45"/>
+  <polygon points="366,326 426,356 423,358 363,328" fill="#8E8A84"/>
+  <polygon points="359,330 405,353 402,355 356,332" fill="#8E8A84"/>
+
+  <!-- ===== DRAWN INTEGRAL EQUATION (Pure Geometric Vector Paths & Strokes — Zero <text>) ===== -->
+  <!-- Equation Display Box Highlight -->
+  <polygon points="326,354 374,330 448,367 400,391" fill="#EFE4D2" fill-opacity="0.65"/>
+
+  <!-- 1. Large Elongated Integral Sign (∫) Drawn with Bezier Path in Guinda #7A1F45 -->
+  <path d="M 366,342 C 362,339 357,341 355,346 L 347,361 C 345,366 340,368 336,365" fill="none" stroke="#7A1F45" stroke-width="2.8" stroke-linecap="round"/>
+  <!-- Integral Terminal Serif Dots -->
+  <polygon points="364,341 368,341 368,344 364,344" fill="#7A1F45"/>
+  <polygon points="334,363 338,363 338,366 334,366" fill="#7A1F45"/>
+  <!-- Upper & Lower Limit Micro-Marks (Geometric Strokes) -->
+  <line x1="370" y1="338" x2="376" y2="341" stroke="#2B2B2B" stroke-width="1.5" stroke-linecap="round"/>
+  <polygon points="339,369 343,367 346,369 342,371" fill="none" stroke="#2B2B2B" stroke-width="1.3"/>
+
+  <!-- 2. Fraction Bar & Numerator / Denominator Geometric Terms -->
+  <!-- Main Horizontal/Isometric Fraction Line -->
+  <line x1="364" y1="355" x2="394" y2="370" stroke="#2B2B2B" stroke-width="2" stroke-linecap="round"/>
+  <!-- Numerator Geometric Curves/Bars Above Fraction Line -->
+  <polyline points="373,351 380,348 387,355" fill="none" stroke="#2B2B2B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="386" y1="351" x2="393" y2="355" stroke="#C98A2B" stroke-width="1.8" stroke-linecap="round"/>
+  <!-- Denominator Radical / Bracket Geometry Below Fraction Line -->
+  <polyline points="365,361 369,365 375,362 385,367" fill="none" stroke="#2B2B2B" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- 3. Differential Term Stroke + Equals Parallel Lines + Result Term -->
+  <!-- Differential Dot & Vertical Stem -->
+  <line x1="398" y1="372" x2="405" y2="368" stroke="#2B2B2B" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="402" y1="374" x2="408" y2="371" stroke="#2B2B2B" stroke-width="1.8" stroke-linecap="round"/>
+  <!-- Equals Sign (=) Two Parallel Isometric Strokes -->
+  <line x1="412" y1="375" x2="420" y2="379" stroke="#7A1F45" stroke-width="2" stroke-linecap="round"/>
+  <line x1="409" y1="378" x2="417" y2="382" stroke="#7A1F45" stroke-width="2" stroke-linecap="round"/>
+  <!-- Right-Hand Side Geometric Term (Pi-like Arch / Square Bracket) -->
+  <line x1="425" y1="379" x2="436" y2="385" stroke="#C98A2B" stroke-width="2.2" stroke-linecap="round"/>
+  <line x1="427" y1="381" x2="422" y2="386" stroke="#2B2B2B" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="433" y1="384" x2="428" y2="389" stroke="#2B2B2B" stroke-width="1.8" stroke-linecap="round"/>
+
+  <!-- Equation Numbering Tag on Right Margin "(1)" as Geometric Brackets -->
+  <polygon points="436,389 442,392 440,394 434,391" fill="#8E8A84"/>
+
+  <!-- Lower Two-Column LaTeX Paragraph Ruling Lines -->
+  <!-- Left Column -->
+  <polygon points="308,360 342,377 339,379 305,362" fill="#8E8A84"/>
+  <polygon points="301,364 335,381 332,383 298,366" fill="#8E8A84"/>
+  <polygon points="294,368 322,382 319,384 291,370" fill="#8E8A84"/>
+  <!-- Right Column -->
+  <polygon points="354,383 388,400 385,402 351,385" fill="#8E8A84"/>
+  <polygon points="347,387 381,404 378,406 344,389" fill="#8E8A84"/>
+
+  <!-- Typographic Proportion Divider / Brass Caliper Resting on Left Forefront -->
+  <line x1="238" y1="348" x2="278" y2="338" stroke="#C98A2B" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="238" y1="348" x2="262" y2="366" stroke="#C98A2B" stroke-width="2.5" stroke-linecap="round"/>
+  <polygon points="234,346 240,344 242,349 236,351" fill="#2B2B2B"/>
+</svg>

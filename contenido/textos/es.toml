@@ -4,6 +4,11 @@
 # Al cambiar un texto: sube `version` y valida con `python tools/contenido.py`.
 version = "2026.10.30"
 
+[guindalabs]
+frase = "Herramientas para planear tu trayectoria, escribir tus reportes y aprender haciendo, sin instalar nada"
+privacidad = "Tus datos del SAES se quedan en tu navegador."
+independencia = "GuindaLabs es independiente y no es un sitio oficial del IPN. SATE está en fase de prueba, sin validez oficial."
+
 [sate.creditos]
 rotulo = "créditos"
 escala = "Créditos TEPIC, la escala que usa el SAES"

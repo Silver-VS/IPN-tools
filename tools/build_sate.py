@@ -895,6 +895,22 @@ def main(solo_datos=False):
     idx = idx.replace('/*__SATE_ENTRADA_ABRIR__*/', contenido.objeto_t()['sate.entrada.abrir'])
     idx = idx.replace("/*__UNIDADES__*/[]", json.dumps(cuenta.config()['unidades'], ensure_ascii=False), 1)
     (ROOT / "web" / "dist" / "index.html").write_text(aplicar(idx, "index"), encoding="utf-8")   # página principal con inicio de sesión
+    # Portada GuindaLabs independiente: la raíz sigue siendo la entrada existente de SATE.
+    landing = ROOT / "web" / "guindalabs"
+    destino_landing = ROOT / "web" / "dist" / "guindalabs"
+    destino_landing.mkdir(parents=True, exist_ok=True)
+    datos_landing = json.loads((ROOT / "data" / "guindalabs.json").read_text(encoding="utf-8"))
+    pagina_landing = (landing / "index.html").read_text(encoding="utf-8")
+    for clave, texto in contenido.objeto_t().items():
+        if clave.startswith("guindalabs."):
+            pagina_landing = pagina_landing.replace("{{" + clave + "}}", _html.escape(texto))
+    pagina_landing = pagina_landing.replace("__GUINDALABS_DATOS__", json.dumps(datos_landing, ensure_ascii=False, separators=(",", ":")))
+    (destino_landing / "index.html").write_text(aplicar(pagina_landing, "guindalabs/index"), encoding="utf-8")
+    recursos_landing = destino_landing / "recursos"
+    recursos_landing.mkdir(exist_ok=True)
+    for figura in (landing / "recursos").iterdir():
+        if figura.is_file() and figura.suffix.lower() in (".svg", ".png", ".webp"):
+            shutil.copy(figura, recursos_landing / figura.name)
     for f in ("revision.html", "privacidad.html", "condiciones.html", "migrar.html"):
         pagina = (ROOT / "web" / f).read_text(encoding="utf-8")
         pagina = sin_indexar(pagina) if f in ("revision.html", "migrar.html") else aplicar(pagina, f)

@@ -1,0 +1,406 @@
+<svg viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diorama low poly de un laboratorio de fisicoquímica">
+  <defs>
+    <radialGradient id="fq-sh" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.16"/>
+      <stop offset="70%" stop-color="#000000" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Sombra elíptica suave bajo la loseta -->
+  <ellipse cx="400" cy="515" rx="285" ry="56" fill="#000000" opacity="0.11"/>
+  <ellipse cx="400" cy="515" rx="220" ry="40" fill="url(#fq-sh)"/>
+
+  <!-- CORTE LATERAL IZQUIERDO (iluminado desde arriba-izquierda) -->
+  <!-- Rombo base superior: (120,335) -> (400,485) | fondo: +95px (120,430) -> (400,580) -->
+  <g id="fq-corte-izq" stroke-width="0.7" stroke-linejoin="round">
+    <!-- Estrato 1: Losa de terrazo claro (offset 0..16) -->
+    <polygon points="120,335 190,372.5 120,351" fill="#EDEAE2" stroke="#EDEAE2"/>
+    <polygon points="190,372.5 120,351 190,388.5" fill="#E0DCD2" stroke="#E0DCD2"/>
+    <polygon points="190,372.5 260,410 190,388.5" fill="#EDEAE2" stroke="#EDEAE2"/>
+    <polygon points="260,410 190,388.5 260,426" fill="#D5D0C5" stroke="#D5D0C5"/>
+    <polygon points="260,410 330,447.5 260,426" fill="#E0DCD2" stroke="#E0DCD2"/>
+    <polygon points="330,447.5 260,426 330,463.5" fill="#D5D0C5" stroke="#D5D0C5"/>
+    <polygon points="330,447.5 400,485 330,463.5" fill="#EDEAE2" stroke="#EDEAE2"/>
+    <polygon points="400,485 330,463.5 400,501" fill="#D5D0C5" stroke="#D5D0C5"/>
+
+    <!-- Estrato 2: Concreto estructural / instalaciones (offset 16..46) -->
+    <polygon points="120,351 190,388.5 120,381" fill="#C4BFB6" stroke="#C4BFB6"/>
+    <polygon points="190,388.5 120,381 190,418.5" fill="#B5B0A6" stroke="#B5B0A6"/>
+    <polygon points="190,388.5 260,426 190,418.5" fill="#C4BFB6" stroke="#C4BFB6"/>
+    <polygon points="260,426 190,418.5 260,456" fill="#A8A298" stroke="#A8A298"/>
+    <polygon points="260,426 330,463.5 260,456" fill="#B5B0A6" stroke="#B5B0A6"/>
+    <polygon points="330,463.5 260,456 330,493.5" fill="#A8A298" stroke="#A8A298"/>
+    <polygon points="330,463.5 400,501 330,493.5" fill="#C4BFB6" stroke="#C4BFB6"/>
+    <polygon points="400,501 330,493.5 400,531" fill="#A8A298" stroke="#A8A298"/>
+    <!-- Tubería de cobre y drenaje en corte -->
+    <polygon points="212,408 220,404 226,412 218,417" fill="#C87D55" stroke="#C87D55"/>
+    <polygon points="220,404 226,412 224,405" fill="#DF956B" stroke="#DF956B"/>
+    <polygon points="302,456 312,451 318,461 308,467" fill="#5D747E" stroke="#5D747E"/>
+
+    <!-- Estrato 3: Subbase de grava rojiza (offset 46..68) -->
+    <polygon points="120,381 190,418.5 120,403" fill="#B98462" stroke="#B98462"/>
+    <polygon points="190,418.5 120,403 190,440.5" fill="#A67252" stroke="#A67252"/>
+    <polygon points="190,418.5 260,456 190,440.5" fill="#B98462" stroke="#B98462"/>
+    <polygon points="260,456 190,440.5 260,478" fill="#966345" stroke="#966345"/>
+    <polygon points="260,456 330,493.5 260,478" fill="#A67252" stroke="#A67252"/>
+    <polygon points="330,493.5 260,478 330,515.5" fill="#966345" stroke="#966345"/>
+    <polygon points="330,493.5 400,531 330,515.5" fill="#B98462" stroke="#B98462"/>
+    <polygon points="400,531 330,515.5 400,553" fill="#966345" stroke="#966345"/>
+
+    <!-- Estrato 4: Roca basal (offset 68..95) -->
+    <polygon points="120,403 190,440.5 120,430" fill="#7D756D" stroke="#7D756D"/>
+    <polygon points="190,440.5 120,430 190,467.5" fill="#6E665F" stroke="#6E665F"/>
+    <polygon points="190,440.5 260,478 190,467.5" fill="#7D756D" stroke="#7D756D"/>
+    <polygon points="260,478 190,467.5 260,505" fill="#5F5852" stroke="#5F5852"/>
+    <polygon points="260,478 330,515.5 260,505" fill="#6E665F" stroke="#6E665F"/>
+    <polygon points="330,515.5 260,505 330,542.5" fill="#5F5852" stroke="#5F5852"/>
+    <polygon points="330,515.5 400,553 330,542.5" fill="#7D756D" stroke="#7D756D"/>
+    <polygon points="400,553 330,542.5 400,580" fill="#5F5852" stroke="#5F5852"/>
+  </g>
+
+  <!-- CORTE LATERAL DERECHO (en sombra) -->
+  <!-- Rombo base superior: (400,485) -> (680,335) | fondo: (400,580) -> (680,430) -->
+  <g id="fq-corte-der" stroke-width="0.7" stroke-linejoin="round">
+    <!-- Estrato 1: Terrazo en sombra -->
+    <polygon points="400,485 470,447.5 400,501" fill="#C7C2B6" stroke="#C7C2B6"/>
+    <polygon points="470,447.5 400,501 470,463.5" fill="#B8B3A7" stroke="#B8B3A7"/>
+    <polygon points="470,447.5 540,410 470,463.5" fill="#C7C2B6" stroke="#C7C2B6"/>
+    <polygon points="540,410 470,463.5 540,426" fill="#ABA69A" stroke="#ABA69A"/>
+    <polygon points="540,410 610,372.5 540,426" fill="#B8B3A7" stroke="#B8B3A7"/>
+    <polygon points="610,372.5 540,426 610,388.5" fill="#ABA69A" stroke="#ABA69A"/>
+    <polygon points="610,372.5 680,335 610,388.5" fill="#C7C2B6" stroke="#C7C2B6"/>
+    <polygon points="680,335 610,388.5 680,351" fill="#ABA69A" stroke="#ABA69A"/>
+
+    <!-- Estrato 2: Concreto en sombra -->
+    <polygon points="400,501 470,463.5 400,531" fill="#99948B" stroke="#99948B"/>
+    <polygon points="470,463.5 400,531 470,493.5" fill="#8C877E" stroke="#8C877E"/>
+    <polygon points="470,463.5 540,426 470,493.5" fill="#99948B" stroke="#99948B"/>
+    <polygon points="540,426 470,493.5 540,456" fill="#7F7A72" stroke="#7F7A72"/>
+    <polygon points="540,426 610,388.5 540,456" fill="#8C877E" stroke="#8C877E"/>
+    <polygon points="610,388.5 540,456 610,418.5" fill="#7F7A72" stroke="#7F7A72"/>
+    <polygon points="610,388.5 680,351 610,418.5" fill="#99948B" stroke="#99948B"/>
+    <polygon points="680,351 610,418.5 680,381" fill="#7F7A72" stroke="#7F7A72"/>
+
+    <!-- Estrato 3: Grava rojiza en sombra -->
+    <polygon points="400,531 470,493.5 400,553" fill="#8A5A3E" stroke="#8A5A3E"/>
+    <polygon points="470,493.5 400,553 470,515.5" fill="#7A4E35" stroke="#7A4E35"/>
+    <polygon points="470,493.5 540,456 470,515.5" fill="#8A5A3E" stroke="#8A5A3E"/>
+    <polygon points="540,456 470,515.5 540,478" fill="#6B432C" stroke="#6B432C"/>
+    <polygon points="540,456 610,418.5 540,478" fill="#7A4E35" stroke="#7A4E35"/>
+    <polygon points="610,418.5 540,478 610,440.5" fill="#6B432C" stroke="#6B432C"/>
+    <polygon points="610,418.5 680,381 610,440.5" fill="#8A5A3E" stroke="#8A5A3E"/>
+    <polygon points="680,381 610,440.5 680,403" fill="#6B432C" stroke="#6B432C"/>
+
+    <!-- Estrato 4: Roca basal en sombra -->
+    <polygon points="400,553 470,515.5 400,580" fill="#524C46" stroke="#524C46"/>
+    <polygon points="470,515.5 400,580 470,542.5" fill="#46413C" stroke="#46413C"/>
+    <polygon points="470,515.5 540,478 470,542.5" fill="#524C46" stroke="#524C46"/>
+    <polygon points="540,478 470,542.5 540,505" fill="#3B3632" stroke="#3B3632"/>
+    <polygon points="540,478 610,440.5 540,505" fill="#46413C" stroke="#46413C"/>
+    <polygon points="610,440.5 540,505 610,467.5" fill="#3B3632" stroke="#3B3632"/>
+    <polygon points="610,440.5 680,403 610,467.5" fill="#524C46" stroke="#524C46"/>
+    <polygon points="680,403 610,467.5 680,430" fill="#3B3632" stroke="#3B3632"/>
+  </g>
+
+  <!-- PISO SUPERIOR DE BALDOSAS DE LABORATORIO (400,185)-(680,335)-(400,485)-(120,335) -->
+  <g id="fq-piso" stroke-width="0.7" stroke-linejoin="round">
+    <!-- Cuadrícula 4x4 facetada en tonos crema-gris mate -->
+    <!-- Fila Norte -->
+    <polygon points="400,185 470,222.5 400,260" fill="#F2EFE8" stroke="#E5E1D8"/>
+    <polygon points="400,185 400,260 330,222.5" fill="#F7F4EE" stroke="#E5E1D8"/>
+    <polygon points="470,222.5 540,260 470,297.5" fill="#ECE8DF" stroke="#E5E1D8"/>
+    <polygon points="470,222.5 470,297.5 400,260" fill="#F2EFE8" stroke="#E5E1D8"/>
+    <polygon points="540,260 610,297.5 540,335" fill="#E6E2D8" stroke="#DCD8CE"/>
+    <polygon points="540,260 540,335 470,297.5" fill="#ECE8DF" stroke="#DCD8CE"/>
+    <polygon points="610,297.5 680,335 610,372.5" fill="#E0DCD1" stroke="#D5D0C5"/>
+    <polygon points="610,297.5 610,372.5 540,335" fill="#E6E2D8" stroke="#D5D0C5"/>
+
+    <!-- Fila 2 -->
+    <polygon points="330,222.5 400,260 330,297.5" fill="#F2EFE8" stroke="#E5E1D8"/>
+    <polygon points="330,222.5 330,297.5 260,260" fill="#F7F4EE" stroke="#E5E1D8"/>
+    <polygon points="400,260 470,297.5 400,335" fill="#ECE8DF" stroke="#DCD8CE"/>
+    <polygon points="400,260 400,335 330,297.5" fill="#F2EFE8" stroke="#DCD8CE"/>
+    <polygon points="470,297.5 540,335 470,372.5" fill="#E6E2D8" stroke="#DCD8CE"/>
+    <polygon points="470,297.5 470,372.5 400,335" fill="#ECE8DF" stroke="#DCD8CE"/>
+    <polygon points="540,335 610,372.5 540,410" fill="#E0DCD1" stroke="#D5D0C5"/>
+    <polygon points="540,335 540,410 470,372.5" fill="#E6E2D8" stroke="#D5D0C5"/>
+
+    <!-- Fila 3 -->
+    <polygon points="260,260 330,297.5 260,335" fill="#F2EFE8" stroke="#E5E1D8"/>
+    <polygon points="260,260 260,335 190,297.5" fill="#F7F4EE" stroke="#E5E1D8"/>
+    <polygon points="330,297.5 400,335 330,372.5" fill="#ECE8DF" stroke="#DCD8CE"/>
+    <polygon points="330,297.5 330,372.5 260,335" fill="#F2EFE8" stroke="#DCD8CE"/>
+    <polygon points="400,335 470,372.5 400,410" fill="#E6E2D8" stroke="#DCD8CE"/>
+    <polygon points="400,335 400,410 330,372.5" fill="#ECE8DF" stroke="#DCD8CE"/>
+    <polygon points="470,372.5 540,410 470,447.5" fill="#E0DCD1" stroke="#D5D0C5"/>
+    <polygon points="470,372.5 470,447.5 400,410" fill="#E6E2D8" stroke="#D5D0C5"/>
+
+    <!-- Fila Sur -->
+    <polygon points="190,297.5 260,335 190,372.5" fill="#ECE8DF" stroke="#DCD8CE"/>
+    <polygon points="190,297.5 190,372.5 120,335" fill="#F2EFE8" stroke="#DCD8CE"/>
+    <polygon points="260,335 330,372.5 260,410" fill="#E6E2D8" stroke="#DCD8CE"/>
+    <polygon points="260,335 260,410 190,372.5" fill="#ECE8DF" stroke="#DCD8CE"/>
+    <polygon points="330,372.5 400,410 330,447.5" fill="#E0DCD1" stroke="#D5D0C5"/>
+    <polygon points="330,372.5 330,447.5 260,410" fill="#E6E2D8" stroke="#D5D0C5"/>
+    <polygon points="400,410 470,447.5 400,485" fill="#DAD5CA" stroke="#CFCAC0"/>
+    <polygon points="400,410 400,485 330,447.5" fill="#E0DCD1" stroke="#CFCAC0"/>
+
+    <!-- Rejilla de drenaje de piso en primer plano -->
+    <polygon points="384,436 404,425 424,436 404,447" fill="#8C8881" stroke="#7A7670"/>
+    <polygon points="390,436 404,428.5 418,436 404,443.5" fill="#5E5B56" stroke="#5E5B56"/>
+  </g>
+
+  <!-- Sombra proyectada de la mesa sobre el piso (hacia abajo-derecha) -->
+  <polygon points="235,342 440,452 595,369 390,259" fill="#000000" opacity="0.10"/>
+
+  <!-- MESA DE LABORATORIO DE FISICOQUÍMICA (gabinete madera clara + cubierta pizarra gris oscuro) -->
+  <!-- Base piso mesa: NW(365,244) NE(575,356.5) SE(435,431.5) SW(225,319) | Altura gabinete: 74px -->
+  <g id="fq-mesa" stroke-width="0.7" stroke-linejoin="round">
+    <!-- Zoclo oscuro inferior (altura 10px) -->
+    <polygon points="225,319 435,431.5 435,421.5 225,309" fill="#3C3A38" stroke="#3C3A38"/>
+    <polygon points="435,431.5 575,356.5 575,346.5 435,421.5" fill="#2A2826" stroke="#2A2826"/>
+
+    <!-- Cuerpo frontal-izquierdo del gabinete (iluminado, madera abedul/acero mate) -->
+    <polygon points="225,309 330,365.2 225,249" fill="#DFC8A7" stroke="#DFC8A7"/>
+    <polygon points="330,365.2 225,249 330,305.2" fill="#D4BC99" stroke="#D4BC99"/>
+    <polygon points="330,365.2 435,421.5 330,305.2" fill="#DFC8A7" stroke="#DFC8A7"/>
+    <polygon points="435,421.5 330,305.2 435,361.5" fill="#C9B08C" stroke="#C9B08C"/>
+
+    <!-- Divisiones de cajones y puertas frontales -->
+    <polygon points="236,298 296,330 296,290 236,258" fill="#E8D3B5" stroke="#C2A883"/>
+    <polygon points="258,284 274,292.5 274,288.5 258,280" fill="#7D848A" stroke="#7D848A"/>
+    <polygon points="306,335.5 366,367.5 366,327.5 306,295.5" fill="#E8D3B5" stroke="#C2A883"/>
+    <polygon points="328,321.5 344,330 344,326 328,317.5" fill="#7D848A" stroke="#7D848A"/>
+    <polygon points="376,373 426,400 426,360 376,333" fill="#DEC6A4" stroke="#B89E7A"/>
+    <polygon points="394,358 408,365.5 408,361.5 394,354" fill="#7D848A" stroke="#7D848A"/>
+
+    <!-- Cuerpo lateral-derecho del gabinete (en sombra) -->
+    <polygon points="435,421.5 505,384 435,361.5" fill="#B09876" stroke="#B09876"/>
+    <polygon points="505,384 435,361.5 505,324" fill="#A38B6A" stroke="#A38B6A"/>
+    <polygon points="505,384 575,346.5 505,324" fill="#B09876" stroke="#B09876"/>
+    <polygon points="575,346.5 505,324 575,286.5" fill="#967E5E" stroke="#967E5E"/>
+    <!-- Panel hundido lateral -->
+    <polygon points="452,400 558,343 558,303 452,360" fill="#9E8665" stroke="#8C7556"/>
+
+    <!-- CUBIERTA DE PIZARRA QUÍMICA (sobresale 8px; grosor 12px) -->
+    <!-- Borde inferior cubierta: NW(365,172) NE(583,288.5) SE(435,368) SW(217,251.5) -->
+    <!-- Borde superior cubierta: NW(365,160) NE(583,276.5) SE(435,356) SW(217,239.5) -->
+    <!-- Canto izquierdo cubierta -->
+    <polygon points="217,251.5 326,309.8 217,239.5" fill="#4B5258" stroke="#4B5258"/>
+    <polygon points="326,309.8 217,239.5 326,297.8" fill="#42494F" stroke="#42494F"/>
+    <polygon points="326,309.8 435,368 326,297.8" fill="#4B5258" stroke="#4B5258"/>
+    <polygon points="435,368 326,297.8 435,356" fill="#3B4147" stroke="#3B4147"/>
+    <!-- Canto derecho cubierta (sombra) -->
+    <polygon points="435,368 509,328.2 435,356" fill="#32373C" stroke="#32373C"/>
+    <polygon points="509,328.2 435,356 509,316.2" fill="#2B3035" stroke="#2B3035"/>
+    <polygon points="509,328.2 583,288.5 509,316.2" fill="#32373C" stroke="#32373C"/>
+    <polygon points="583,288.5 509,316.2 583,276.5" fill="#25292E" stroke="#25292E"/>
+
+    <!-- Superficie superior de la mesa (facetada mate pizarra) -->
+    <polygon points="365,160 474,218.2 391,262.8" fill="#5D656C" stroke="#5D656C"/>
+    <polygon points="365,160 391,262.8 291,200" fill="#646D74" stroke="#646D74"/>
+    <polygon points="291,200 391,262.8 217,239.5" fill="#606870" stroke="#606870"/>
+    <polygon points="474,218.2 583,276.5 509,316.2" fill="#545C63" stroke="#545C63"/>
+    <polygon points="474,218.2 509,316.2 391,262.8" fill="#596168" stroke="#596168"/>
+    <polygon points="217,239.5 391,262.8 326,297.8" fill="#5A6269" stroke="#5A6269"/>
+    <polygon points="326,297.8 391,262.8 435,356" fill="#555D64" stroke="#555D64"/>
+    <polygon points="391,262.8 509,316.2 435,356" fill="#50585F" stroke="#50585F"/>
+
+    <!-- Tarja pequeña empotrada y llave cuello de ganso al extremo norte-centro -->
+    <polygon points="402,196 442,217.5 418,230.5 378,209" fill="#32383D" stroke="#32383D"/>
+    <polygon points="402,196 442,217.5 437,220 402,201" fill="#252A2E" stroke="#252A2E"/>
+    <polyline points="426,202 426,178 415,173 415,181" fill="none" stroke="#B8C0C6" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+
+  <!-- 1. PISTÓN CON MANÓMETRO (zona noroeste de la mesa, x≈350, y≈205) -->
+  <g id="fq-piston" stroke-width="0.7" stroke-linejoin="round">
+    <!-- Sombra en mesa -->
+    <polygon points="338,218 378,236 392,226 354,208" fill="#000000" opacity="0.18"/>
+    <!-- Base metálica hexagonal -->
+    <polygon points="332,208 352,198 372,208 352,218" fill="#8C969E" stroke="#8C969E"/>
+    <polygon points="332,208 352,218 352,225 332,215" fill="#757F87" stroke="#757F87"/>
+    <polygon points="352,218 372,208 372,215 352,225" fill="#59626A" stroke="#59626A"/>
+
+    <!-- Cilindro de cámara de gas (facetado vertical, cristal grueso azulado y gas comprimido) -->
+    <polygon points="337,206 352,213 352,162 337,155" fill="#B8D0DC" stroke="#A6C0CE" opacity="0.88"/>
+    <polygon points="352,213 367,206 367,155 352,162" fill="#95B2C2" stroke="#85A3B4" opacity="0.88"/>
+    <!-- Gas comprimido cálido/ámbar suave en la mitad inferior del cilindro -->
+    <polygon points="339,204 352,210 352,182 339,176" fill="#E8B878" stroke="#E8B878" opacity="0.65"/>
+    <polygon points="352,210 365,204 365,176 352,182" fill="#CF9E5E" stroke="#CF9E5E" opacity="0.65"/>
+
+    <!-- Émbolo interior (disco metálico a media altura y≈176) -->
+    <polygon points="338,176 352,169 366,176 352,183" fill="#6D767E" stroke="#6D767E"/>
+    <polygon points="338,176 352,183 352,188 338,181" fill="#5A626A" stroke="#5A626A"/>
+    <polygon points="352,183 366,176 366,181 352,188" fill="#434A50" stroke="#434A50"/>
+
+    <!-- Tapa superior del cilindro -->
+    <polygon points="336,155 352,147 368,155 352,163" fill="#9AA4AC" stroke="#9AA4AC"/>
+    <polygon points="336,155 352,163 352,167 336,159" fill="#7B858D" stroke="#7B858D"/>
+    <polygon points="352,163 368,155 368,159 352,167" fill="#5E676E" stroke="#5E676E"/>
+
+    <!-- Vástago y manija en T del pistón -->
+    <polygon points="349,174 355,174 355,126 349,126" fill="#C4CCD2" stroke="#9FA8B0"/>
+    <polygon points="336,124 352,116 368,124 352,132" fill="#D96B43" stroke="#D96B43"/>
+    <polygon points="336,124 352,132 352,137 336,129" fill="#C05832" stroke="#C05832"/>
+    <polygon points="352,132 368,124 368,129 352,137" fill="#9E4525" stroke="#9E4525"/>
+
+    <!-- Tubo lateral y Manómetro (carátula octogonal facetada) -->
+    <polyline points="366,192 382,184 382,166" fill="none" stroke="#B88B4A" stroke-width="3.5" stroke-linejoin="round"/>
+    <!-- Cuerpo bronce trasero del manómetro -->
+    <polygon points="376,149 387,144 396,151 396,164 385,169 376,162" fill="#9C7338" stroke="#9C7338"/>
+    <!-- Carátula blanca octogonal -->
+    <polygon points="373,152 384,147 393,154 393,167 382,172 373,165" fill="#F5F3EE" stroke="#B88B4A" stroke-width="1.5"/>
+    <!-- Aguja roja indicadora de presión -->
+    <polyline points="383,160 389,153" fill="none" stroke="#C94A38" stroke-width="1.8" stroke-linecap="round"/>
+    <circle cx="383" cy="160" r="1.8" fill="#3A3A3A"/>
+  </g>
+
+  <!-- 2. CALORÍMETRO DE BOMBA (izquierda-centro de la mesa, x≈288, y≈245) -->
+  <g id="fq-calorimetro" stroke-width="0.7" stroke-linejoin="round">
+    <!-- Sombra en mesa -->
+    <polygon points="268,260 318,285 338,272 292,248" fill="#000000" opacity="0.20"/>
+
+    <!-- Chaqueta adiabática cilíndrica (3 caras frontales visibles de prisma octogonal) -->
+    <!-- Cara izq (muy iluminada) -->
+    <polygon points="264,248 278,260 278,205 264,193" fill="#DCE2E6" stroke="#DCE2E6"/>
+    <!-- Cara central -->
+    <polygon points="278,260 298,262 298,207 278,205" fill="#C4CCD2" stroke="#C4CCD2"/>
+    <!-- Cara der (sombra) -->
+    <polygon points="298,262 312,250 312,195 298,207" fill="#9DA7AE" stroke="#9DA7AE"/>
+
+    <!-- Anillo negro aislante superior -->
+    <polygon points="262,193 278,183 298,183 314,195 298,207 278,205" fill="#3B4045" stroke="#3B4045"/>
+    <polygon points="268,193 280,186 296,186 308,195 296,203 280,202" fill="#52585E" stroke="#52585E"/>
+
+    <!-- Cabeza de la bomba interna y bornes eléctricos de ignición -->
+    <polygon points="277,194 288,188 299,194 288,200" fill="#8C959C" stroke="#8C959C"/>
+    <!-- Bornes rojo y negro -->
+    <polygon points="281,192 285,192 285,179 281,179" fill="#C94A38" stroke="#A83828"/>
+    <polygon points="291,193 295,193 295,180 291,180" fill="#2B2E31" stroke="#1E2022"/>
+
+    <!-- Sonda termométrica vertical alta -->
+    <polygon points="272,192 276,192 276,144 272,144" fill="#E6ECEF" stroke="#9DA7AE"/>
+    <polygon points="272,175 276,175 276,156 272,156" fill="#D9534F" stroke="#D9534F"/>
+
+    <!-- Agitador motorizado con polea -->
+    <polygon points="298,190 303,190 303,158 298,158" fill="#7E878E" stroke="#636B72"/>
+    <polygon points="294,158 302,153 310,158 302,163" fill="#D4A44C" stroke="#B58938"/>
+  </g>
+
+  <!-- 3. ESPECTROFOTÓMETRO SIMPLE (centro-este de la mesa, x≈475, y≈272) -->
+  <g id="fq-espectrofotometro" stroke-width="0.7" stroke-linejoin="round">
+    <!-- Sombra en mesa -->
+    <polygon points="435,286 508,325 548,303 475,264" fill="#000000" opacity="0.18"/>
+
+    <!-- Carcasa base crema-grisácea científica (caja isométrica con frente inclinado) -->
+    <!-- Lateral izquierdo iluminado -->
+    <polygon points="432,276 488,306 488,284 452,256 432,258" fill="#EAE6DC" stroke="#DCD7CC"/>
+    <!-- Frente inclinado de lectura/control (mira hacia SW) -->
+    <polygon points="432,258 488,288 504,268 448,238" fill="#F4F1E8" stroke="#E2DDD2"/>
+    <!-- Cubierta superior horizontal -->
+    <polygon points="448,238 504,268 538,250 482,220" fill="#FAF8F2" stroke="#E6E2D8"/>
+    <!-- Lateral derecho en sombra -->
+    <polygon points="488,306 538,279 538,250 504,268 488,288" fill="#C4BFB3" stroke="#B5B0A4"/>
+
+    <!-- Compartimento porta-celdas (tapa oscura abierta/relevada en cubierta superior) -->
+    <polygon points="472,238 502,254 518,245 488,229" fill="#3B4248" stroke="#2D3338"/>
+    <!-- Cubeta de cuarzo asomando con muestra azul cobalto iluminada por haz -->
+    <polygon points="488,243 496,247 496,233 488,229" fill="#2E6FBE" stroke="#85B8F0"/>
+    <polygon points="496,247 503,243 503,229 496,233" fill="#1E5294" stroke="#6CA2E0"/>
+    <!-- Pequeño prisma de luz verde-cian indicando el haz monocromático -->
+    <polygon points="478,236 488,239 488,235 481,233" fill="#5ED4B8" stroke="#5ED4B8" opacity="0.85"/>
+
+    <!-- Pantalla visor oblicua (verde oscuro fosforescente sin texto, solo trazo espectral geométrico) -->
+    <polygon points="444,256 474,272 483,261 453,245" fill="#233836" stroke="#3D5654"/>
+    <polyline points="449,255 456,258 463,251 469,263 477,266" fill="none" stroke="#6CE0B6" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+
+    <!-- Dos perillas cilíndricas (ajuste de longitud de onda y cero) -->
+    <circle cx="487" cy="274" r="4.5" fill="#5A626A" stroke="#3E444A"/>
+    <circle cx="486" cy="273" r="2.8" fill="#8C969E"/>
+    <circle cx="497" cy="266" r="3.8" fill="#D96B43" stroke="#A64B2A"/>
+  </g>
+
+  <!-- 4. RECIPIENTE CERRADO CON GAS PARDO ROJIZO NO2 (norte-centro de la mesa, x≈438, y≈226) -->
+  <g id="fq-gas-no2" stroke-width="0.7" stroke-linejoin="round">
+    <!-- Sombra parda traslúcida proyectada -->
+    <polygon points="424,233 456,249 468,240 438,224" fill="#4A2012" opacity="0.18"/>
+
+    <!-- Matraz/ampolla cilíndrica de vidrio sellado con llave superior -->
+    <!-- Base del cilindro -->
+    <polygon points="418,224 436,215 454,224 436,233" fill="#9E472A" stroke="#8C3D22"/>
+
+    <!-- Volumen facetado del gas NO2 pardo rojizo en el interior -->
+    <polygon points="418,224 436,233 436,179 418,170" fill="#B85330" stroke="#A84828" opacity="0.86"/>
+    <polygon points="436,233 454,224 454,170 436,179" fill="#913B1E" stroke="#803218" opacity="0.88"/>
+    <!-- Facetas internas diagonales para dar sensación cristalina/volumétrica al gas -->
+    <polygon points="418,196 436,205 436,179 418,170" fill="#C9623D" stroke="#C9623D" opacity="0.55"/>
+    <polygon points="418,170 436,161 454,170 436,179" fill="#D4724E" stroke="#B85835" opacity="0.85"/>
+
+    <!-- Brillo facetado del vidrio envolvente -->
+    <polygon points="421,222 426,225 426,173 421,170" fill="#FFFFFF" opacity="0.28"/>
+
+    <!-- Cuello estrecho y llave de paso (stopcock de teflón/vidrio) -->
+    <polygon points="432,166 440,166 440,148 432,148" fill="#C76A4A" stroke="#A88A7E" opacity="0.85"/>
+    <!-- Cuerpo horizontal de la llave -->
+    <polygon points="425,155 447,155 447,150 425,150" fill="#DCE4E8" stroke="#9BA8B0"/>
+    <!-- Mariposa naranja/roja de cierre -->
+    <polygon points="445,157 453,152.5 445,148" fill="#D96B43" stroke="#AD4E2C"/>
+  </g>
+
+  <!-- 5. MATRACES CON LÍQUIDO ROSA Y AZUL COBALTO (frente-sur de la mesa, primer plano) -->
+  <g id="fq-matraces" stroke-width="0.7" stroke-linejoin="round">
+    <!-- MATRAZ ERLENMEYER CON COMPLEJO ROSA [Co(H2O)6]2+ (x≈362, y≈295) -->
+    <!-- Sombra rosada/oscura -->
+    <polygon points="346,304 384,322 396,312 360,295" fill="#3B1522" opacity="0.16"/>
+    <!-- Líquido rosa facetado (cono truncado) -->
+    <polygon points="340,296 362,307 357,278 349,274" fill="#E87A96" stroke="#E87A96"/>
+    <polygon points="362,307 384,296 375,274 357,278" fill="#C95B78" stroke="#C95B78"/>
+    <!-- Superficie superior del líquido rosa -->
+    <polygon points="349,274 362,268 375,274 357,278" fill="#F49CB2" stroke="#E87A96"/>
+    <!-- Paredes superiores de vidrio del Erlenmeyer -->
+    <polygon points="349,274 357,278 359,258 356,256" fill="#DCEAF2" stroke="#B4C8D4" opacity="0.62"/>
+    <polygon points="357,278 375,274 368,256 359,258" fill="#C2D6E2" stroke="#9EB4C2" opacity="0.62"/>
+    <!-- Cuello cilíndrico y labio del Erlenmeyer -->
+    <polygon points="356,256 362,259 362,243 356,240" fill="#E4EFF5" stroke="#B4C8D4" opacity="0.72"/>
+    <polygon points="362,259 368,256 368,240 362,243" fill="#C5D8E4" stroke="#9EB4C2" opacity="0.72"/>
+    <polygon points="354,240 362,236 370,240 362,244" fill="#F0F7FA" stroke="#A6BCC8"/>
+
+    <!-- MATRAZ AFORADO / BALÓN CON LÍQUIDO AZUL COBALTO [CoCl4]2- (x≈412, y≈318) -->
+    <!-- Sombra azulada/oscura -->
+    <polygon points="396,328 434,346 446,336 410,318" fill="#0E1E38" opacity="0.18"/>
+    <!-- Bulbo facetado inferior lleno de líquido azul cobalto intenso -->
+    <polygon points="390,314 412,326 412,302 394,296" fill="#2B6CB8" stroke="#2B6CB8"/>
+    <polygon points="412,326 434,314 430,296 412,302" fill="#1D4E8C" stroke="#1D4E8C"/>
+    <polygon points="390,314 402,327 412,326" fill="#225A9E" stroke="#225A9E"/>
+    <polygon points="434,314 422,327 412,326" fill="#163D70" stroke="#163D70"/>
+    <!-- Superficie menisco azul cobalto brillante -->
+    <polygon points="394,296 412,288 430,296 412,302" fill="#4689D6" stroke="#2B6CB8"/>
+    <!-- Hombros superiores de vidrio del balón -->
+    <polygon points="394,296 412,302 412,282 407,279" fill="#DCEAF2" stroke="#B4C8D4" opacity="0.60"/>
+    <polygon points="412,302 430,296 417,279 412,282" fill="#C0D4E0" stroke="#9EB4C2" opacity="0.60"/>
+    <!-- Cuello largo aforado y tapón esmerilado facetado -->
+    <polygon points="408,280 412,282 412,250 408,248" fill="#E4EFF5" stroke="#ACC2CE" opacity="0.78"/>
+    <polygon points="412,282 416,280 416,248 412,250" fill="#C4D7E3" stroke="#98B0BE" opacity="0.78"/>
+    <!-- Línea de aforo blanca/gris -->
+    <line x1="408" y1="264" x2="416" y2="264" stroke="#5D87B8" stroke-width="1.2"/>
+    <!-- Tapón poligonal blanco esmerilado -->
+    <polygon points="406,248 412,245 418,248 415,240 409,240" fill="#F2F5F7" stroke="#B0BEC6"/>
+  </g>
+
+  <!-- BANCO DE LABORATORIO LOW POLY (junto al frente izquierdo de la mesa, x≈245, y≈365) -->
+  <g id="fq-banco" stroke-width="0.7" stroke-linejoin="round">
+    <ellipse cx="252" cy="382" rx="26" ry="13" fill="#000000" opacity="0.12"/>
+    <!-- Patas tubulares metálicas -->
+    <line x1="244" y1="336" x2="234" y2="378" stroke="#6E7780" stroke-width="3.5" stroke-linecap="round"/>
+    <line x1="258" y1="336" x2="268" y2="378" stroke="#4D545B" stroke-width="3.5" stroke-linecap="round"/>
+    <line x1="250" y1="334" x2="250" y2="385" stroke="#5C646C" stroke-width="3.5" stroke-linecap="round"/>
+    <!-- Aro reposapiés -->
+    <polygon points="237,364 250,358 264,364 250,371" fill="none" stroke="#7D868F" stroke-width="2.2"/>
+    <!-- Asiento circular/octogonal de madera cálida -->
+    <polygon points="232,330 245,323 259,323 270,330 258,338 244,338" fill="#D99B52" stroke="#D99B52"/>
+    <polygon points="232,330 244,338 244,344 232,336" fill="#BF833E" stroke="#BF833E"/>
+    <polygon points="244,338 258,338 258,344 244,344" fill="#AD7433" stroke="#AD7433"/>
+    <polygon points="258,338 270,330 270,336 258,344" fill="#8F5D25" stroke="#8F5D25"/>
+  </g>
+</svg>

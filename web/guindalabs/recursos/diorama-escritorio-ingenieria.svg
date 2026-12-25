@@ -1,0 +1,255 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <!-- Ground Drop Shadow -->
+  <polygon points="400,565 110,418 400,275 690,418" fill="#2B2B2B" fill-opacity="0.14"/>
+  <polygon points="400,552 130,416 400,285 670,416" fill="#2B2B2B" fill-opacity="0.10"/>
+
+  <!-- Isometric Cutaway Block: Bottom Layer (Tinta #2B2B2B) -->
+  <!-- Left Cutaway Strata 3 -->
+  <polygon points="130,382 400,518 400,545 130,409" fill="#2B2B2B"/>
+  <polygon points="130,382 265,450 265,477 130,409" fill="#232323"/>
+  <polygon points="265,450 400,518 400,545 265,477" fill="#323232"/>
+  <!-- Right Cutaway Strata 3 -->
+  <polygon points="400,518 670,382 670,409 400,545" fill="#1E1E1E"/>
+  <polygon points="400,518 535,450 535,477 400,545" fill="#252525"/>
+
+  <!-- Isometric Cutaway Block: Middle Layer (Guinda #7A1F45 & Gris Piedra #8E8A84) -->
+  <!-- Left Cutaway Strata 2 -->
+  <polygon points="130,352 400,488 400,518 130,382" fill="#7A1F45"/>
+  <polygon points="130,352 220,397 220,427 130,382" fill="#68193A"/>
+  <polygon points="220,397 310,442 310,472 220,427" fill="#7A1F45"/>
+  <polygon points="310,442 400,488 400,518 310,472" fill="#88244E"/>
+  <!-- Right Cutaway Strata 2 -->
+  <polygon points="400,488 670,352 670,382 400,518" fill="#5A1532"/>
+  <polygon points="490,442 580,397 580,427 490,472" fill="#661839"/>
+
+  <!-- Isometric Cutaway Block: Sub-Surface Layer (Gris Piedra #8E8A84) -->
+  <polygon points="130,330 400,466 400,488 130,352" fill="#8E8A84"/>
+  <polygon points="130,330 265,398 265,420 130,352" fill="#9A9690"/>
+  <polygon points="400,466 670,330 670,352 400,488" fill="#75716C"/>
+  <polygon points="535,398 670,330 670,352 535,420" fill="#6B6863"/>
+
+  <!-- Embedded Circuit Trace Accent in Strata -->
+  <polygon points="180,377 195,385 195,391 180,383" fill="#C98A2B"/>
+  <polygon points="245,410 285,430 285,435 245,415" fill="#C98A2B"/>
+  <polygon points="455,460 505,435 505,441 455,466" fill="#C98A84" fill-opacity="0.35"/>
+  <polygon points="545,415 575,400 575,406 545,421" fill="#C98A2B"/>
+
+  <!-- Isometric Cutaway Block: Desk Top Slab (Arena #E9DCC6 Low-Poly Facets) -->
+  <polygon points="130,312 400,176 670,312 400,448" fill="#E9DCC6"/>
+  <!-- Low-poly facets on desk top -->
+  <polygon points="130,312 265,244 400,312 265,380" fill="#EFE4D2"/>
+  <polygon points="265,244 400,176 535,244 400,312" fill="#F3E9D8"/>
+  <polygon points="400,312 535,244 670,312 535,380" fill="#E5D7BF"/>
+  <polygon points="265,380 400,312 535,380 400,448" fill="#DFD0B7"/>
+  <!-- Top Slab Rim -->
+  <polygon points="130,312 400,448 400,466 130,330" fill="#D8C8AE"/>
+  <polygon points="400,448 670,312 670,330 400,466" fill="#C4B399"/>
+
+  <!-- Desk Cutting Mat Grid Lines (Subtle Low-Poly Strips) -->
+  <polygon points="250,350 390,280 510,340 370,410" fill="#8E8A84" fill-opacity="0.14"/>
+  <polygon points="256,350 390,283 504,340 370,407" fill="#E9DCC6" fill-opacity="0.45"/>
+
+  <!-- ==================== 1. OSCILLOSCOPE (Back-Left) ==================== -->
+  <!-- Shadow -->
+  <polygon points="205,295 285,255 348,287 268,327" fill="#2B2B2B" fill-opacity="0.18"/>
+  <!-- Chassis Base / Body -->
+  <!-- Back-top face -->
+  <polygon points="205,235 280,197 335,225 260,263" fill="#9B9791"/>
+  <polygon points="205,235 242,216 297,244 260,263" fill="#A5A19B"/>
+  <!-- Left side face -->
+  <polygon points="205,235 260,263 260,320 205,292" fill="#8E8A84"/>
+  <polygon points="205,235 232,249 232,306 205,292" fill="#837F79"/>
+  <!-- Front face (facing down-right) -->
+  <polygon points="260,263 335,225 335,282 260,320" fill="#6F6C67"/>
+  <!-- Bezel Frame -->
+  <polygon points="264,265 331,231 331,278 264,312" fill="#E9DCC6"/>
+  <!-- CRT Screen (Recessed Tinta) -->
+  <polygon points="268,268 310,247 310,281 268,302" fill="#2B2B2B"/>
+  <polygon points="268,268 289,257 289,291 268,302" fill="#232323"/>
+  <!-- Screen Grid Lines -->
+  <line x1="268" y1="285" x2="310" y2="264" stroke="#8E8A84" stroke-width="0.8" stroke-opacity="0.45"/>
+  <line x1="289" y1="258" x2="289" y2="291" stroke="#8E8A84" stroke-width="0.8" stroke-opacity="0.45"/>
+  <line x1="278" y1="263" x2="278" y2="297" stroke="#8E8A84" stroke-width="0.5" stroke-opacity="0.3"/>
+  <line x1="300" y1="252" x2="300" y2="286" stroke="#8E8A84" stroke-width="0.5" stroke-opacity="0.3"/>
+  <!-- Oscilloscope Sine/Damped Wave (Ámbar #C98A2B) -->
+  <polyline points="270,286 274,274 278,271 282,284 286,290 290,275 294,264 298,274 302,280 306,267 309,264" fill="none" stroke="#C98A2B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Second Reference Wave (Guinda) -->
+  <polyline points="270,290 276,283 283,285 289,276 296,278 302,269 309,270" fill="none" stroke="#7A1F45" stroke-width="1.4" stroke-linecap="round"/>
+  <!-- Control Panel Right Side of Oscilloscope -->
+  <polygon points="313,245 328,237 328,275 313,283" fill="#8E8A84"/>
+  <!-- Rotary Knobs (Hexagonal Low-Poly) -->
+  <polygon points="317,250 323,247 325,251 321,255 316,254" fill="#2B2B2B"/>
+  <polygon points="319,250 323,248 324,251 320,253" fill="#C98A2B"/>
+  <polygon points="317,262 323,259 325,263 321,267 316,266" fill="#2B2B2B"/>
+  <polygon points="319,262 323,260 324,263 320,265" fill="#E9DCC6"/>
+  <!-- BNC Connectors -->
+  <polygon points="316,274 320,272 320,276 316,278" fill="#7A1F45"/>
+  <polygon points="323,271 327,269 327,273 323,275" fill="#2B2B2B"/>
+  <!-- Oscilloscope Top Handle -->
+  <polygon points="238,224 278,204 285,208 245,228" fill="#7A1F45"/>
+  <polygon points="242,226 282,206 285,208 245,228" fill="#5A1532"/>
+
+  <!-- ==================== 2. OPEN LAPTOP (Back-Right) ==================== -->
+  <!-- Shadow -->
+  <polygon points="370,262 465,215 545,255 450,302" fill="#2B2B2B" fill-opacity="0.18"/>
+  <!-- Laptop Base Bottom -->
+  <polygon points="375,255 455,215 518,247 438,287" fill="#8E8A84"/>
+  <polygon points="375,255 438,287 438,293 375,261" fill="#75716C"/>
+  <polygon points="438,287 518,247 518,253 438,293" fill="#5E5B57"/>
+  <!-- Laptop Keyboard Deck -->
+  <polygon points="379,254 455,216 513,245 437,283" fill="#9E9A94"/>
+  <!-- Recessed Keyboard Matrix (Tinta) -->
+  <polygon points="398,248 456,219 492,237 434,266" fill="#2B2B2B"/>
+  <!-- Individual Key Rows (Faceted Strips) -->
+  <polygon points="403,247 455,221 460,224 408,250" fill="#3B3B3B"/>
+  <polygon points="411,251 463,225 468,228 416,254" fill="#383838"/>
+  <polygon points="419,255 471,229 476,232 424,258" fill="#3B3B3B"/>
+  <polygon points="427,259 479,233 484,236 432,262" fill="#353535"/>
+  <!-- Accent Enter Key -->
+  <polygon points="468,233 476,229 480,231 472,235" fill="#7A1F45"/>
+  <!-- Trackpad -->
+  <polygon points="418,266 438,256 452,263 432,273" fill="#837F79"/>
+
+  <!-- Laptop Screen Assembly (Tilted Up at Back-Right) -->
+  <!-- Back Shell Peek -->
+  <polygon points="455,215 518,247 528,176 465,144" fill="#2B2B2B"/>
+  <!-- Screen Front Frame -->
+  <polygon points="453,216 516,248 525,178 462,146" fill="#2B2B2B"/>
+  <polygon points="462,146 525,178 528,176 465,144" fill="#424242"/>
+  <polygon points="516,248 518,247 528,176 525,178" fill="#1A1A1A"/>
+  <!-- Display Panel (Arena Light Mode Folio UI) -->
+  <polygon points="457,211 512,239 520,181 465,153" fill="#E9DCC6"/>
+  <polygon points="465,153 492,167 485,225 457,211" fill="#EFE4D2"/>
+  <!-- UI Sidebar (Guinda) -->
+  <polygon points="465,153 476,159 469,217 457,211" fill="#7A1F45"/>
+  <!-- UI Chart Card inside Laptop Screen -->
+  <polygon points="478,166 515,185 512,208 475,189" fill="#F6EFE2"/>
+  <!-- Mini Bode Plot on Laptop Screen -->
+  <polyline points="479,175 491,181 499,189 510,202" fill="none" stroke="#7A1F45" stroke-width="2"/>
+  <polyline points="479,185 492,188 502,197 510,204" fill="none" stroke="#C98A2B" stroke-width="1.6"/>
+  <!-- UI Document Lines below Chart -->
+  <polygon points="474,196 502,210 501,214 473,200" fill="#8E8A84"/>
+  <polygon points="473,203 508,221 507,225 472,207" fill="#8E8A84"/>
+  <polygon points="472,210 495,222 494,225 471,213" fill="#C98A2B"/>
+
+  <!-- ==================== 3. PROTOBOARD WITH RLC CIRCUIT (Center-Left) ==================== -->
+  <!-- Shadow -->
+  <polygon points="242,352 325,310 385,340 302,382" fill="#2B2B2B" fill-opacity="0.18"/>
+  <!-- Breadboard Body -->
+  <polygon points="245,342 325,302 377,328 297,368" fill="#F5EBDD"/>
+  <polygon points="245,342 285,322 337,348 297,368" fill="#EFE3D0"/>
+  <!-- Breadboard Left & Right Sides -->
+  <polygon points="245,342 297,368 297,377 245,351" fill="#D5C5AC"/>
+  <polygon points="297,368 377,328 377,337 297,377" fill="#B8A890"/>
+  <!-- Center Divider Groove -->
+  <polygon points="268,351 348,311 353,314 273,354" fill="#C4B399"/>
+  <!-- Power Rails (Guinda + and Tinta -) -->
+  <line x1="253" y1="343" x2="328" y2="306" stroke="#7A1F45" stroke-width="1.5"/>
+  <line x1="291" y1="362" x2="366" y2="325" stroke="#2B2B2B" stroke-width="1.5"/>
+  <!-- Pin Hole Matrix Dots (Represented as crisp isometric micro-facets) -->
+  <polygon points="264,344 334,309 337,311 267,346" fill="#8E8A84" fill-opacity="0.45"/>
+  <polygon points="279,356 349,321 352,323 282,358" fill="#8E8A84" fill-opacity="0.45"/>
+
+  <!-- RLC Component 1: Resistor (R) - Faceted Cylinder -->
+  <line x1="278" y1="341" x2="278" y2="331" stroke="#8E8A84" stroke-width="1.8"/>
+  <line x1="302" y1="329" x2="302" y2="319" stroke="#8E8A84" stroke-width="1.8"/>
+  <polygon points="278,329 298,319 303,322 283,332" fill="#E9DCC6"/>
+  <polygon points="280,331 300,321 303,324 283,334" fill="#C98A2B"/>
+  <!-- Resistor Color Bands -->
+  <polygon points="283,327 286,325 289,329 286,331" fill="#7A1F45"/>
+  <polygon points="289,324 292,322 295,326 292,328" fill="#2B2B2B"/>
+  <polygon points="294,321 297,320 300,324 297,325" fill="#7A1F45"/>
+
+  <!-- RLC Component 2: Inductor Toroid / Coil (L) - Faceted Copper Coil -->
+  <polygon points="308,325 325,317 333,321 316,329" fill="#2B2B2B"/>
+  <polygon points="308,320 325,312 333,316 316,324" fill="#3A3A3A"/>
+  <!-- Copper Windings (Ámbar #C98A2B) -->
+  <line x1="311" y1="324" x2="314" y2="317" stroke="#C98A2B" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="316" y1="322" x2="319" y2="315" stroke="#C98A2B" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="321" y1="319" x2="324" y2="312" stroke="#C98A2B" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="326" y1="317" x2="329" y2="310" stroke="#C98A2B" stroke-width="2.4" stroke-linecap="round"/>
+
+  <!-- RLC Component 3: Electrolytic/Ceramic Capacitor (C) - Upright Faceted Prism -->
+  <line x1="336" y1="331" x2="336" y2="322" stroke="#8E8A84" stroke-width="1.6"/>
+  <line x1="343" y1="328" x2="343" y2="319" stroke="#8E8A84" stroke-width="1.6"/>
+  <!-- Capacitor Cylinder Facets -->
+  <polygon points="331,304 339,300 347,304 339,308" fill="#8E8A84"/>
+  <polygon points="331,304 339,308 339,323 331,319" fill="#7A1F45"/>
+  <polygon points="339,308 347,304 347,319 339,323" fill="#5A1532"/>
+  <!-- Polarity Stripe -->
+  <polygon points="343,306 347,304 347,319 343,321" fill="#E9DCC6"/>
+
+  <!-- Jumper Wires Connecting Oscilloscope Probe & RLC Nodes -->
+  <!-- Probe Cable from Scope to Protoboard (Guinda) -->
+  <polyline points="318,276 318,292 292,306 278,332" fill="none" stroke="#7A1F45" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Ground Lead (Tinta) -->
+  <polyline points="325,273 338,286 355,305 355,322" fill="none" stroke="#2B2B2B" stroke-width="2.2" stroke-linejoin="round"/>
+  <!-- On-board Jumper Arch (Ámbar) -->
+  <polyline points="302,320 302,310 314,304 314,317" fill="none" stroke="#C98A2B" stroke-width="2" stroke-linejoin="round"/>
+  <polyline points="328,318 328,308 338,313 338,322" fill="none" stroke="#C98A2B" stroke-width="2" stroke-linejoin="round"/>
+
+  <!-- ==================== 4. REPORT SHEET WITH BODE PLOT (Foreground Center-Right) ==================== -->
+  <!-- Shadow -->
+  <polygon points="342,374 445,322 538,368 435,420" fill="#2B2B2B" fill-opacity="0.16"/>
+  <!-- Bottom Paper Sheet (Slightly Offset Stack) -->
+  <polygon points="344,370 444,320 532,364 432,414" fill="#DFD0B7"/>
+  <!-- Top Report Sheet (Crisp Light Arena) -->
+  <polygon points="340,366 440,316 528,360 428,410" fill="#FAF3E6"/>
+  <polygon points="384,388 440,316 528,360 428,410" fill="#F4EAD8"/>
+  <!-- Report Header Bar (Guinda Accent) -->
+  <polygon points="424,332 442,323 512,358 494,367" fill="#7A1F45"/>
+  <!-- Abstract Title Lines (No Text) -->
+  <polygon points="413,339 452,358 448,360 409,341" fill="#2B2B2B"/>
+  <polygon points="406,343 434,357 431,359 403,345" fill="#8E8A84"/>
+
+  <!-- Bode Plot Frame on Report Sheet (Isometric Coordinate Box) -->
+  <polygon points="374,364 422,340 478,368 430,392" fill="#EFE4D2"/>
+  <!-- Bode Axes (Tinta) -->
+  <polyline points="421,343 378,365 429,390" fill="none" stroke="#2B2B2B" stroke-width="1.6" stroke-linecap="round"/>
+  <!-- Logarithmic Decade Grid Lines -->
+  <line x1="392" y1="358" x2="443" y2="383" stroke="#8E8A84" stroke-width="0.7" stroke-opacity="0.6"/>
+  <line x1="406" y1="351" x2="457" y2="376" stroke="#8E8A84" stroke-width="0.7" stroke-opacity="0.6"/>
+  <line x1="395" y1="373" x2="438" y2="351" stroke="#8E8A84" stroke-width="0.7" stroke-opacity="0.6"/>
+  <line x1="412" y1="382" x2="455" y2="360" stroke="#8E8A84" stroke-width="0.7" stroke-opacity="0.6"/>
+  <!-- Bode Magnitude Curve (Resonant RLC Peak + -40dB/dec Roll-off in Guinda #7A1F45) -->
+  <polyline points="386,363 402,355 415,347 424,346 432,354 446,369 462,377" fill="none" stroke="#7A1F45" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Bode Phase Curve (S-curve Shift in Ámbar #C98A2B) -->
+  <polyline points="383,367 401,361 418,364 434,373 454,375" fill="none" stroke="#C98A2B" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Report Paragraph Ruling Lines Below Graph -->
+  <polygon points="363,371 398,388 395,390 360,373" fill="#8E8A84"/>
+  <polygon points="356,375 408,401 405,403 353,377" fill="#8E8A84"/>
+  <polygon points="402,391 424,402 421,404 399,393" fill="#C98A2B"/>
+
+  <!-- Drafting Pen Resting Beside Report -->
+  <polygon points="462,402 512,377 516,379 466,404" fill="#2B2B2B"/>
+  <polygon points="462,402 475,395 479,397 466,404" fill="#C98A2B"/>
+  <polygon points="457,405 462,402 466,404" fill="#7A1F45"/>
+
+  <!-- ==================== 5. CERAMIC MUG (Right Corner) ==================== -->
+  <!-- Shadow -->
+  <polygon points="535,318 575,298 605,313 565,333" fill="#2B2B2B" fill-opacity="0.18"/>
+  <!-- Mug Handle (Right Side Loop) -->
+  <polygon points="578,288 591,282 595,286 595,302 589,308 578,306 578,300 587,301 587,290 578,294" fill="#5A1532"/>
+  <!-- Mug Faceted Hexagonal Body (Guinda #7A1F45) -->
+  <!-- Left Front Facet -->
+  <polygon points="538,286 552,295 552,321 538,312" fill="#8B244F"/>
+  <!-- Center Front Facet -->
+  <polygon points="552,295 568,295 568,321 552,321" fill="#7A1F45"/>
+  <!-- Right Front Facet -->
+  <polygon points="568,295 582,286 582,312 568,321" fill="#5E1634"/>
+  <!-- Mug Rim Top (Arena Ceramic Lip) -->
+  <polygon points="538,286 552,277 568,277 582,286 568,295 552,295" fill="#E9DCC6"/>
+  <!-- Coffee Surface Inside -->
+  <polygon points="543,286 553,280 567,280 577,286 567,292 553,292" fill="#2B2B2B"/>
+  <polygon points="546,286 554,282 564,282 560,287" fill="#C98A2B" fill-opacity="0.45"/>
+  <!-- Low-Poly Steam Wisps (Faceted Triangles) -->
+  <polygon points="554,271 560,261 563,268" fill="#E9DCC6" fill-opacity="0.65"/>
+  <polygon points="561,263 557,251 565,256" fill="#E9DCC6" fill-opacity="0.50"/>
+  <polygon points="552,255 558,244 559,252" fill="#E9DCC6" fill-opacity="0.35"/>
+
+  <!-- Foreground Micro-Details: Loose Resistor & Metric Scale Ruler -->
+  <polygon points="188,312 246,341 238,345 180,316" fill="#8E8A84"/>
+  <polygon points="190,313 244,340 242,341 188,314" fill="#E9DCC6"/>
+  <polygon points="366,418 378,412 381,414 369,420" fill="#C98A2B"/>
+</svg>
