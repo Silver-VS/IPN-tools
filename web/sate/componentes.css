@@ -1471,3 +1471,5 @@ html[data-vista=guia-vinculada] #sate-nombre{display:none}
 @media(hover:hover) and (pointer:fine){.inv-fraccion>button[aria-pressed=false]{opacity:0}.rgl-fr:hover>.inv-fraccion>button,.rgl-fr:hover>div>.inv-fraccion>button,.rgl-inc:hover>div>.inv-fraccion>button,.inv-fraccion:focus-within>button{opacity:1}}
 @media(max-width:768.98px){.inv-vista,.inv-cita{grid-template-columns:minmax(0,1fr)}.inv-proyectos{position:static}.inv-proyectos__lista{display:none}.inv-resumen-articulo:not(:empty){display:block}.rgl:has(.rgl-investigacion){padding-bottom:calc(var(--ipn-control-alto) + var(--ipn-esp-6))}}
 @media(max-width:479.98px){.inv-filtros{grid-template-columns:minmax(0,1fr)}.rgl-mapa__barra{grid-template-columns:minmax(0,1fr)}}
+/* La Guía abre sin cargar el catálogo: un selector de carrera sin opciones no se muestra. */
+#f-carrera:not(:has(option)){display:none}
