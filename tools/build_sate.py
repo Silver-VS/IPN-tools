@@ -762,6 +762,23 @@ def load_maps(offer, upiita=True, extra=None):
     return maps
 
 
+def publicar_manuales(origen, destino):
+    """Publica los manuales sin las copias de cotejo: el texto literal con sus cortes de renglón solo sirve a las pruebas."""
+    def ligero(v):
+        if isinstance(v, list):
+            return [ligero(x) for x in v]
+        if not isinstance(v, dict):
+            return v
+        r = {k: ligero(x) for k, x in v.items() if k not in ('literal', 'nombre_literal')}
+        if 't' in r and r.get('texto_limpio'):
+            r['t'] = r.pop('texto_limpio')
+        return r
+    destino.mkdir(parents=True, exist_ok=True)
+    for ruta in origen.glob('*.json'):
+        datos = ligero(json.loads(ruta.read_text(encoding='utf-8')))
+        (destino / ruta.name).write_text(json.dumps(datos, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
+
+
 def main(solo_datos=False):
     """Compila la unidad; `solo_datos` regenera JSON de SATE y Grupos, sin páginas, JS ni CSS."""
     import sys
@@ -1277,7 +1294,7 @@ def escribir_datos(data):
     import shutil
     reglamentos = ROOT / 'web/dist/sate/datos/reglamentos'
     shutil.copytree(ROOT / 'data/reglamentos', reglamentos, dirs_exist_ok=True)
-    shutil.copytree(ROOT / 'data/manuales', ROOT / 'web/dist/sate/datos/manuales', dirs_exist_ok=True)
+    publicar_manuales(ROOT / 'data/manuales', ROOT / 'web/dist/sate/datos/manuales')
     # --solo-datos debe producir los mismos bytes públicos que el build completo.
     for archivo in reglamentos.rglob('*.json'):
         documento = json.loads(archivo.read_text(encoding='utf-8'))
