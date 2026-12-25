@@ -923,7 +923,7 @@
     raizGuia.classList.add('guia-nueva');
     raizGuia.appendChild(buscador.cab);raizGuia.appendChild(contenido);
     if(s){
-      const proxima=SATE.calendario?.proximos?.(Infinity)?.find(e=>!e.personal) || SATE.calendario?.recorte('guia')?.[0];
+      const proxima=SATE.calendario?.proximos?.(Infinity)?.find(e=>!e.personal && e.desde>=SATE.calendario.hoy()) || SATE.calendario?.recorte('guia')?.[0];
       const ets=s.adeudos.length?SATE.calendario?.proximos?.(1,['ets','inscripcion_ets'])?.[0]:null;
       contenido.appendChild(h('section',{'class':'guia-hoy','aria-label':tx('hoy')},[
         h('a',{href:rutaGuia('ruta',elegida),texto:t('sate.puentes.ruta')+' ›'}),
