@@ -186,13 +186,14 @@ assert.match(css,/\.sate-controles select\{field-sizing:content;min-width:0;max-
 const catalogo=leer('contenido/textos/es.toml');
 for(const clave of ['lead_temporal','aviso_temporal_1']){
   const linea=catalogo.split('\n').find(l=>l.startsWith(clave+' ='));
-  assert.match(linea,/dos periodos semestrales completos/);
-  assert.match(linea,/no tienen que ser seguidos/);
+  assert.match(linea,/por escrito.*dos periodos escolares/);
+  if(clave==='lead_temporal')assert.doesNotMatch(linea,/no tienen que ser seguidos/);
+  else assert.match(linea,/no tienen que ser seguidos; el reglamento no lo establece, confírmalo en Gestión Escolar/);
   assert.doesNotMatch(linea,/un año|consecutivos/);
 }
 assert.match(catalogo.split('\n').find(l=>l.startsWith('periodos_ayuda =')),/Elige uno o dos periodos\..*consulta tu saldo con Gestión Escolar/);
 const baja=JSON.parse(leer('web/dist/sate/datos/upiita/guia.json'));
-assert.ok(JSON.stringify(baja).includes('dos periodos semestrales completos en toda tu trayectoria; no tienen que ser seguidos'));
+assert.ok(JSON.stringify(baja).includes('El reglamento no establece ese cómputo; confírmalo en Gestión Escolar'));
 assert.match(acciones,/class="sate-texto-corto">Traer datos/,'H: etiqueta móvil inicial en catálogo');
 assert.match(css,/#sate-avisos-globales \.sate-chips\{flex-wrap:nowrap/);
 assert.match(css,/\.bar-top\{border-bottom:0/);

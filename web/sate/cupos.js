@@ -35,11 +35,13 @@ const CUPOS=(()=>{
   window.addEventListener('ipnt-cuenta',nube);
   if(canal)canal.onmessage=e=>{if(e.data?.unidad===UNIDAD){if(e.data.tipo==='consulta'&&e.data.datos)aceptar(e.data.datos);else leer()}};
   function montar(){const op=$('#cupos-omitir');if(!op)return;
+    $('#cupos-instalar').addEventListener('click',e=>e.preventDefault());
     op.onchange=()=>{omitir=op.checked;if(S.gen){S.gen=generate();renderGen()}};
     $('#cupos-instalar').textContent=tx('marcador');$('#cupos-omitir-texto').textContent=tx('omitir');
     $('#cupos-alternativas').textContent=tx('alternativas');$('#cupos-alternativas').onclick=()=>{omitir=true;op.checked=true;$('#gen').open=true;S.gen=generate([...new Set(selected().map(c=>c[8]))]);renderGen();$('#cupos-omitir').scrollIntoView({block:'center'})};
     for(const n of document.querySelectorAll('[data-cupos-ayuda]'))n.onclick=()=>{
       const cuerpo=document.createElement('div'),enlace=$('#cupos-instalar').cloneNode(true);enlace.removeAttribute('id');
+      enlace.addEventListener('click',e=>e.preventDefault());
       const p=document.createElement('p');p.textContent=tx('que_hace');cuerpo.appendChild(p);
       const mismo=document.createElement('p');mismo.textContent=SATE.texto('sate.lector.mismo_marcador');cuerpo.appendChild(mismo);
       const pasos=document.createElement('ol');for(const k of ['paso_instalar','paso_saes','paso_consultar']){const li=document.createElement('li');li.textContent=tx(k);if(k==='paso_instalar')li.appendChild(enlace);pasos.appendChild(li)}cuerpo.appendChild(pasos);

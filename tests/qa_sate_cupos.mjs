@@ -85,7 +85,7 @@ assert.equal(C.limpiar({...payload,identidad:'dato inventado'}).identidad,undefi
 for(const unidad of ['upiita','escom','upibi']){
   const prefix=unidad==='upiita'?'hu.':'hu.'+unidad+'.',origin=new URL(config.unidades[unidad].saes).origin;
   const eventos={},storage=new Map(),difundidos=[],enviados=[],graph=[],nodos=new Map(),modales=[];
-  const nuevo=tag=>({tagName:tag?.toUpperCase(),hijos:[],appendChild(n){this.hijos.push(n)},closest(){return this},removeAttribute(){},cloneNode(){return nuevo(this.tagName)}});
+  const nuevo=tag=>({tagName:tag?.toUpperCase(),hijos:[],eventos:{},addEventListener(k,f){this.eventos[k]=f},appendChild(n){this.hijos.push(n)},closest(){return this},removeAttribute(){},cloneNode(){return nuevo(this.tagName)}});
   const nodo=id=>{if(!nodos.has(id))nodos.set(id,{...nuevo(),value:'',checked:true,innerHTML:'',querySelector:nodo,textContent:'',classList:{toggle(){}},focus(){},scrollIntoView(){throw Error('Cupos no debe desplazar la página')}});return nodos.get(id)};
   const opener={postMessage:(d,o)=>enviados.push({d,o})};let sesion=false,nube=null;
   const ipnt={get cuenta(){return sesion?{}:null},get proveedor(){return sesion?'ms':null},set:(k,v)=>storage.set(k,v),cupos:async(u,d)=>{graph.push({u,d});if(d)nube=d;return nube}};
@@ -171,9 +171,14 @@ for(const unidad of ['upiita','escom','upibi']){
   ctx.addEventListener=(k,f)=>handlers[k]=f;
   vm.runInContext(leer('web/sate/cupos.js')+';globalThis.cupos=CUPOS',ctx);
   ctx.cupos.montar();await new Promise(ok=>setImmediate(ok));
+  let prevenido=false;nodo('#cupos-instalar').eventos.click({preventDefault(){prevenido=true}});
+  assert.equal(prevenido,true,'El marcador no se ejecuta al pulsarlo dentro de SATE');
   nodo('ayuda-cupos').onclick();assert.equal(modales.at(-1)[0],'Consultar cupos');
   const cuerpo=modales.at(-1)[1];
   assert.equal(cuerpo.hijos.find(n=>n.tagName==='OL').hijos.length,3);
+  const clon=cuerpo.hijos.find(n=>n.tagName==='OL').hijos[0].hijos[0];
+  prevenido=false;clon.eventos.click({preventDefault(){prevenido=true}});
+  assert.equal(prevenido,true,'El clon del modal también evita ejecutar el marcador');
   assert.equal(cuerpo.hijos[1].textContent,config.textos['sate.lector.mismo_marcador']);
   assert.match(nodo('#cupos-estado').textContent,/Última consulta:/);assert.equal(nodo('#cupos-omitir').checked,true);
   nube={...d,hora:new Date(t+2000).toISOString()};await handlers['ipnt-sincronizado']();

@@ -200,6 +200,7 @@ function desfaseLimpiarHorario(k){
   }
 }
 function desfaseAcciones(k){
+  if(!isPersonal())return '';
   const b=conPlan(()=>tr(),0);if(!b.adeudos.includes(k))return '';
   const tx=(s,v)=>SATE.texto('sate.planeacion.desfase_'+s,v), e=desfaseEleccion(k,b), siguiente=desfaseSiguiente(k,b);
   const aviso=!siguiente?'sin_plazo':planInicio()+1>b.failP[k]+2?'siguiente_desfase':'plazo';
@@ -211,6 +212,7 @@ function desfaseAcciones(k){
     acciones:['actual',...(siguiente?['siguiente']:[]),'ets'].map(o=>({opcion:o,texto:tx(o==='actual'&&!siguiente?'actual_autorizada':o),elegida:e===o}))});
 }
 function desfaseAvisos(omitir=new Set()){
+  if(!isPersonal())return '';
   return conPlan(()=>tr(),0).adeudos.filter(k=>!omitir.has(k)).map(k=>`<section class="sate-materia-decision">${desfaseAcciones(k)}</section>`).join('');
 }
 /* "dd/mm/aaaa hh:mm:ss p. m." del SAES → ¿la cita (fin) ya pasó? */
@@ -1233,7 +1235,7 @@ document.addEventListener('click',e=>{
   else if(d.zoom!==undefined){const L=MAP().layout, base=$('#map').offsetWidth/(L?.w||$('#map').offsetWidth);ZOOM=d.zoom==='0'?null:Math.min(2,Math.max(.4,(ZOOM??base)*(d.zoom==='1'?1.2:1/1.2)));renderMap()}
   else if(d.view){S.view=d.view;store.set('view',S.view);renderHFilters();renderOffer()}
   else if(d.tur){S.tur=d.tur;store.set('tur',S.tur);renderHFilters();renderOffer()}
-  else if(d.dia!==undefined){const n=+d.dia;S.dias=S.dias.includes(n)?S.dias.filter(x=>x!==n):[...S.dias,n].sort();store.set('dias',S.dias);renderHFilters();renderOffer()}
+  else if(d.dia!==undefined){const n=+d.dia;S.dias=d.dia==='*'?[]:S.dias.includes(n)?S.dias.filter(x=>x!==n):[...S.dias,n].sort();store.set('dias',S.dias);renderHFilters();renderOffer()}
   else if(d.niv){S.niv=d.niv==='*'?'*':+d.niv;store.set('niv',S.niv);renderHFilters();renderOffer()}
   else if(d.ungap){S.gap=null;renderActive();renderOffer();renderCal()}
   else if(d.unchip){if(d.unchip==='all')S.chips=[];else S.chips.splice(+d.unchip,1);renderActive();renderOffer()}

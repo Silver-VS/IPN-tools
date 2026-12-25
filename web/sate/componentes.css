@@ -1182,7 +1182,8 @@ body.sate-flotante #v-tray{padding-bottom:calc(var(--sate-plan-alto,var(--ipn-es
 .kpi-enlace{color:inherit;text-decoration-thickness:1px;text-underline-offset:.15em}
 .ch-wide>#ritmo-contenedor{min-width:0}
 .ritmo-resumen{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:var(--ipn-esp-5) var(--ipn-esp-7);align-items:center}
-.ritmo-fecha{display:grid;gap:var(--ipn-esp-1);min-width:0;font-size:var(--ipn-tamano-s);color:var(--ipn-tenue)}
+/* Conservar la escala XXL del catálogo: la densidad de escritorio la reduce a XL en el resto de SATE. */
+.ritmo-fecha{--ipn-tamano-xxl:2rem;display:grid;gap:var(--ipn-esp-1);min-width:0;font-size:var(--ipn-tamano-s);color:var(--ipn-tenue)}
 .ritmo-fecha>span{font-weight:600}
 .ritmo-fecha strong{font-size:var(--ipn-tamano-xxl);line-height:1.15;font-variant-numeric:tabular-nums;color:var(--ipn-acento);overflow-wrap:anywhere}
 .ritmo-fecha small{font-size:inherit}
@@ -1209,7 +1210,7 @@ body.sate-flotante #v-tray{padding-bottom:calc(var(--sate-plan-alto,var(--ipn-es
 .ritmo-citas{gap:var(--ipn-esp-3)}
 .ritmo-citas q{color:var(--ipn-tenue)}
 @media(max-width:899.98px){.ritmo-resumen{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:639.98px){.ritmo-fecha strong{font-size:var(--ipn-tamano-xl)}.ritmo-opciones .btn{flex:1 1 100%}}
+@media(max-width:639.98px){.ritmo-opciones .btn{flex:1 1 100%}.ritmo-control{grid-template-columns:minmax(0,1fr)}}
 
 /* Ventanilla: tarjetas de trámite como rectángulos contiguos en rejilla (líneas de 1 px compartidas) */
 .tramite-rejilla{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;margin-top:var(--ipn-esp-4);background:var(--ipn-linea);border:1px solid var(--ipn-linea);border-radius:var(--ipn-radio-superficie);overflow:hidden}
@@ -1258,9 +1259,9 @@ body.sate-flotante #v-tray{padding-bottom:calc(var(--sate-plan-alto,var(--ipn-es
 .filtros-bloque{display:grid;gap:var(--ipn-esp-3);align-content:space-between;min-width:0;padding:var(--ipn-esp-3) var(--ipn-esp-4) var(--ipn-esp-4);background:var(--ipn-superficie)}
 .filtros-bloque:has(>.field:only-child){align-content:stretch}
 .filtros-bloque .seg{display:flex}
-.filtros-bloque .seg button{flex:1 1 auto;padding-inline:var(--ipn-esp-2)}
+.filtros-bloque .seg button{flex:1 1 auto;height:var(--ipn-control-alto);padding-block:0;padding-inline:var(--ipn-esp-2)}
 .filtros-bloque :is(select,input[type=text]){width:100%;min-width:0;min-height:var(--ipn-control-alto)}
-.filtros-matriz{flex:1;display:grid;grid-template-columns:repeat(var(--filtros-columnas,3),minmax(max-content,1fr));grid-auto-rows:minmax(var(--ipn-control-alto),1fr);gap:var(--ipn-esp-2)}
+.filtros-matriz{flex:1;display:grid;grid-template-columns:repeat(var(--filtros-columnas,3),minmax(max-content,1fr));grid-auto-rows:var(--ipn-control-alto);align-content:center;gap:var(--ipn-esp-2)}
 .filtros-matriz .chip{min-width:0;padding-inline:var(--ipn-esp-1);text-align:center}
 .filtros-bloque .trange{align-items:end}
 .filtros-checks{display:grid;gap:0}

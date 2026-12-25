@@ -310,8 +310,8 @@ function renderHFilters(){
   matriz('#f-nivel',nivs.length+1);
   $('#f-nivel').innerHTML=[['*',txH('todos')],...nivs.map(n=>[n,n])].map(([v,l])=>`<button class="chip" data-niv="${esc(v)}" aria-pressed="${v===S.niv}">${esc(l)}</button>`).join('');
   const dias=[...new Set(mine.flatMap(c=>c[6].map(b=>b[0])))].sort((x,y)=>x-y);
-  matriz('#f-dia',dias.length);
-  $('#f-dia').innerHTML=dias.map(d=>`<button class="chip" type="button" data-dia="${d}" aria-pressed="${S.dias.includes(d)}" aria-label="${esc(DAYN[d])}">${esc(DAYS[d])}</button>`).join('');
+  matriz('#f-dia',dias.length+1);
+  $('#f-dia').innerHTML=`<button class="chip" type="button" data-dia="*" aria-pressed="${!S.dias.length}">${esc(txH('todos'))}</button>`+dias.map(d=>`<button class="chip" type="button" data-dia="${d}" aria-pressed="${S.dias.includes(d)}" aria-label="${esc(DAYN[d])}">${esc(DAYS[d])}</button>`).join('');
   $('#proflist').innerHTML=[...new Set(mine.flatMap(c=>c[5]))].map(i=>`<option value="${esc(DATA.prof[i])}">`).join('');
   renderActive();renderGPrefs();
   renderGTime();

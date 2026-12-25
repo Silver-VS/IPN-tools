@@ -872,7 +872,8 @@ function caminoTrayectoria(Dc,A,plazo,totalPer,{esc,fmtCr,perName,proyeccionCred
       const proy=proyeccionCreditos(Dc).slice(1), cursados=A.avance?.cursados;
       const inicio=Dc.actual!=null&&cursados!=null?Dc.actual-cursados+1:null, limite=plazo.max&&inicio!=null?inicio+plazo.max-1:null;
       const W=host.clientWidth||600;let ult=-1e9;
-      const marcas=(lst,cls)=>lst.map(d=>{const x=d.acum/tot*W, ver=x-ult>=46;if(ver)ult=x;
+      // Reservar el espacio del extremo evita perder la fecha final entre marcas próximas.
+      const marcas=(lst,cls)=>lst.map((d,i)=>{const x=d.acum/tot*W, cercaDelFin=cls==='fut'&&i<lst.length-1&&(lst.at(-1).acum-d.acum)/tot*W<46, ver=x-ult>=46&&!cercaDelFin;if(ver)ult=x;
         const pp=d.acum/tot*100;
         return `<span class="cm-m ${cls}${limite!=null&&d.per>limite?' fuera':''}${pp>94?' der':pp<6?' izq':''}" style="left:${pc(d.acum)}" title="${esc(perName(d.per))}: ${fmtCr(d.acum)} créditos${cls==='fut'?' (estimado)':''}">${ver?esc(perName(d.per)):''}</span>`}).join('');
       ult=-1e9;const pasado=marcas(Dc.curva.filter(d=>!d.sim),'pas');ult=-1e9;const futuro=marcas(proy,'fut');
