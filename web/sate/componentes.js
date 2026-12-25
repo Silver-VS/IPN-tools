@@ -274,8 +274,8 @@
   /* Una sola línea; el nombre accesible conserva el proceso y la fecha sin truncar. */
   function recorteCalendario(eventos) {
     if (!eventos.length) return null;
-    var e = eventos[0], fecha = new Date(e.desde + 'T00:00:00').toLocaleDateString('es-MX', {day:'numeric', month:'long', year:'numeric'});
-    var texto = traducir('sate.calendario.recorte', {proceso:e.titulo, fecha:fecha});
+    var e = eventos[0], enCurso = e.desde <= raiz.SATE.calendario.hoy(), fecha = new Date((enCurso ? e.hasta : e.desde) + 'T00:00:00').toLocaleDateString('es-MX', {day:'numeric', month:'long', year:'numeric'});
+    var texto = traducir(enCurso ? 'sate.calendario.recorte_ahora' : 'sate.calendario.recorte', {proceso:e.titulo, fecha:fecha});
     var b = el('button', {type:'button', class:'sate-recorte-calendario', 'aria-label':traducir('sate.calendario.recorte_abrir', {proceso:e.titulo, fecha:fecha}), title:texto}, [
       el('span', {class:'sate-recorte-calendario__texto', texto:texto})
     ]);
