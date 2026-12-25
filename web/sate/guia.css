@@ -98,6 +98,7 @@
 .guia-barra{display:flex;align-items:center;flex-wrap:wrap;gap:var(--ipn-esp-4)}
 .guia-barra>.sate-buscador{flex:1;min-width:min(100%,18rem)}
 .guia .sate-buscador__borrar{width:44px;height:44px}
+.guia-busqueda-ambito a{color:var(--ipn-acento)}
 .guia-ficha{display:grid;gap:var(--ipn-esp-3);overflow-wrap:anywhere}
 .guia-ficha dl{margin:0;display:grid;gap:var(--ipn-esp-4)}
 .guia-ficha dl>div{padding-top:var(--ipn-esp-3);border-top:1px solid var(--ipn-linea)}

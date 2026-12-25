@@ -1414,7 +1414,7 @@
    "id": "baja-temporal",
    "apartado": "tramites",
    "pregunta": "¿Cómo y cuándo tramito una baja temporal?",
-   "respuesta": "La [[g:baja_temporal|baja temporal]] suspende, con autorización, el programa en que estás inscrito. Puedes solicitarla por escrito hasta por dos periodos escolares: durante el primer mes del periodo o, en cualquier momento, por causa de fuerza mayor comprobada. El titular de tu unidad debe informarte dentro de los diez días hábiles siguientes ([[a:rge:55|art. 55 del RGE]]). Los periodos autorizados no cuentan para tu [[g:tiempo_maximo|tiempo máximo]] ([[a:rge:49|art. 49]]).\n\nEn la práctica del Instituto, según Gestión Escolar (2026-11-02), la baja se pide por periodo y puedes pedir hasta dos a lo largo de toda tu situación escolar, aunque no sean seguidos. El reglamento no establece ese cómputo ni exige o prohíbe que sean seguidos: es práctica institucional, no una regla escrita.",
+   "respuesta": "La [[g:baja_temporal|baja temporal]] suspende, con autorización, el programa en que estás inscrito. Puedes solicitarla por escrito hasta por dos periodos escolares: durante el primer mes del periodo o, en cualquier momento, por causa de fuerza mayor comprobada. El titular de tu unidad debe informarte dentro de los diez días hábiles siguientes ([[a:rge:55|art. 55 del RGE]]). Los periodos autorizados no cuentan para tu [[g:tiempo_maximo|tiempo máximo]] ([[a:rge:49|art. 49]]).\n\nEn la práctica del Instituto, la baja se pide por periodo: puedes pedir dos en toda tu trayectoria escolar y no tienen que ser seguidos. El reglamento no establece ese cómputo; confírmalo en Gestión Escolar antes de planear la segunda.",
    "pasos": [
     "Elige el periodo para el que la necesitas y revisa si estás dentro del primer mes o si tienes una causa de fuerza mayor con comprobante.",
     "Presenta tu solicitud por escrito en Gestión Escolar y conserva tu acuse.",
@@ -1766,7 +1766,7 @@
    "id": "titulacion",
    "apartado": "tramites",
    "pregunta": "¿Cómo me titulo?",
-   "respuesta": "Una vez que tengas la calidad de [[g:pasante|pasante]], puedes elegir entre las opciones de titulación del reglamento: proyecto de investigación, tesis, memoria de experiencia profesional, examen de conocimiento por áreas, créditos de posgrado, estudios de licenciatura, seminario de titulación, escolaridad, curricular, práctica profesional o programa especial ([[a:titulacion:5|art. 5 del Reglamento de Titulación Profesional]]). Confirma en tu unidad cuáles opciones corresponden a tu nivel y sus requisitos.",
+   "respuesta": "Una vez que tengas la calidad de [[g:pasante|pasante]], puedes elegir entre las opciones de titulación del reglamento: proyecto de investigación, tesis, memoria de experiencia profesional, examen de conocimiento por áreas, créditos de posgrado, estudios de licenciatura, seminario de titulación, escolaridad, curricular, práctica profesional o programa especial ([[a:titulacion:5|art. 5 del Reglamento de Titulación Profesional]]). Tienes un máximo de tres oportunidades para titularte, en una o en varias opciones ([[a:titulacion:18|art. 18]]). Confirma en tu unidad cuáles corresponden a tu nivel y sus requisitos.",
    "pasos": [
     "Verifica que ya acreditaste todas tus materias y que liberaste el servicio social.",
     "Elige la opción que se ajusta a tu caso.",
@@ -1808,7 +1808,7 @@
    "apartado": "situacion",
    "pregunta": "¿Qué es un tutor?",
    "respuesta": "El RGE define al tutor como personal académico asignado para acompañarte, orientarte y asesorarte durante tu trayectoria escolar, con la finalidad de que concluyas satisfactoriamente tus estudios ([[a:rge:3|art. 3 del RGE]]).",
-   "pasos": ["Consulta esta definición en el artículo 3 del RGE."],
+   "pasos": ["Pregunta en tu unidad académica quién es tu tutor asignado."],
    "fuentes": [{"doc": "rge", "articulo": "3", "arts": ["3"]}],
    "palabras": ["tutor", "tutoría", "tutorías", "acompañamiento"],
    "etapa": "1"

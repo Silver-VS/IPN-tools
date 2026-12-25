@@ -221,6 +221,7 @@ class TestPreguntas(unittest.TestCase):
         self.assertIn('art. 49', p['respuesta'])
         self.assertIn('En la práctica del Instituto', p['respuesta'])
         self.assertIn('El reglamento no establece ese cómputo', p['respuesta'])
+        self.assertNotIn('según Gestión Escolar', p['respuesta'], 'La práctica no se atribuye a un área sin documento')
         self.assertNotIn('hasta dos periodos semestrales completos en toda tu trayectoria; no tienen que ser seguidos', p['respuesta'])
 
 
